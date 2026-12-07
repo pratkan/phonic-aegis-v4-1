@@ -283,7 +283,7 @@ def build_portal(drc, erc, bom, manifest, ac):
   code.sha {{ font-size:0.75rem; color:var(--muted); word-break:break-all; }}
 </style>
 </head>
-<body>
+<body><div style="background:#0f172a;border-bottom:1px solid #1e293b;padding:8px 24px;display:flex;justify-content:flex-end;font-family:system-ui,sans-serif;font-size:13px"><a href="digital-twin.html" style="color:#38bdf8;text-decoration:none;font-weight:600">Open SPICE Digital Twin (ngspice BVD &amp; FMEA) &rarr;</a></div>
 <header>
   <div>
     <h1>Phonic Aegis v4.1 &mdash; Hardware &amp; Acoustic Verification Portal</h1>

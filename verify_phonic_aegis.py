@@ -344,7 +344,7 @@ show("nominal");
 const mc=D.sim.tests.monte_carlo;
 Plotly.newPlot("plot2",[{{x:mc.all_v_peaks,y:mc.all_ringdowns_us,mode:"markers",marker:{{size:10,color:"#34d399"}}}}],{{paper_bgcolor:"#1e293b",plot_bgcolor:"#0f172a",font:{{color:"#e2e8f0"}},xaxis:{{title:"Peak Transducer Voltage (V)",gridcolor:"#334155"}},yaxis:{{title:"5% Ringdown Settling (us)",gridcolor:"#334155"}}}},{{responsive:true}});
 </script></body></html>"""
-    out_html = DOCS_DIR / "index.html"
+    out_html = DOCS_DIR / "digital-twin.html"
     out_html.write_text(html, encoding="utf-8")
     print(f"[4/4 UI   ] Generated interactive Digital Twin -> {out_html}")
 
