@@ -39,10 +39,10 @@ jobs:
       - name: Run KiCad 9 PCB DRC
         run: |
           kicad-cli pcb drc --severity-all --units mm \
-            --output verification/results/DRC_FINAL.rpt phonic_aegis_v4_1.kicad_pcb
-          cat verification/results/DRC_FINAL.rpt
+            --output verification/results/DRC_WARNINGS.rpt phonic_aegis_v4_1.kicad_pcb
+          cat verification/results/DRC_WARNINGS.rpt
           kicad-cli pcb drc --severity-error --exit-code-violations --units mm \
-            phonic_aegis_v4_1.kicad_pcb
+            --output verification/results/DRC_FINAL.rpt phonic_aegis_v4_1.kicad_pcb
 
       - name: Run 3D Acoustic Beamforming Simulator
         run: python3 verification/acoustic_sim.py

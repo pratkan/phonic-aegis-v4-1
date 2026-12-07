@@ -47,7 +47,7 @@ def export_kicad_vectors(kcli):
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
 
     run_cmd([
-        kcli, "pcb", "drc", "--severity-all", "--units", "mm",
+        kcli, "pcb", "drc", "--severity-error", "--units", "mm",
         "--output", str(RESULTS_DIR / "DRC_FINAL.rpt"), str(PCB_FILE)
     ])
     if SCH_FILE.exists():
