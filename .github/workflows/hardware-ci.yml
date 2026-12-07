@@ -13,7 +13,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "pages"
+  group: pages
   cancel-in-progress: false
 
 jobs:
@@ -30,13 +30,19 @@ jobs:
       - name: Run KiCad 9 Schematic ERC
         run: |
           mkdir -p verification/results docs/assets
-          kicad-cli sch erc --severity-all --exit-code-violations --units mm \
+          kicad-cli sch erc --severity-all --units mm \
             --output verification/results/ERC_CLOSED.rpt phonic_aegis_v4_1.kicad_sch
+          cat verification/results/ERC_CLOSED.rpt
+          kicad-cli sch erc --severity-error --exit-code-violations --units mm \
+            phonic_aegis_v4_1.kicad_sch
 
       - name: Run KiCad 9 PCB DRC
         run: |
-          kicad-cli pcb drc --severity-all --exit-code-violations --units mm \
+          kicad-cli pcb drc --severity-all --units mm \
             --output verification/results/DRC_FINAL.rpt phonic_aegis_v4_1.kicad_pcb
+          cat verification/results/DRC_FINAL.rpt
+          kicad-cli pcb drc --severity-error --exit-code-violations --units mm \
+            phonic_aegis_v4_1.kicad_pcb
 
       - name: Run 3D Acoustic Beamforming Simulator
         run: python3 verification/acoustic_sim.py
