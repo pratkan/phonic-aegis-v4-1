@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "PhonicAegis")(type "KiCad")(uri "${KIPRJMOD}/PhonicAegis.kicad_sym")(options "")(descr ""))
+)

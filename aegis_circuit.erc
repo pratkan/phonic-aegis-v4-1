@@ -1,0 +1,35 @@
+ERC WARNING: Only one pin (PASSIVE pin 9/Pin_9 of Conn_01x22/J_MCU_R) attached to net VETO_INT.
+ERC WARNING: Unconnected pin: PASSIVE pin 13/Pin_13 of Conn_01x22/J_MCU_L.
+ERC WARNING: Unconnected pin: PASSIVE pin 14/Pin_14 of Conn_01x22/J_MCU_L.
+ERC WARNING: Unconnected pin: PASSIVE pin 15/Pin_15 of Conn_01x22/J_MCU_L.
+ERC WARNING: Unconnected pin: PASSIVE pin 16/Pin_16 of Conn_01x22/J_MCU_L.
+ERC WARNING: Unconnected pin: PASSIVE pin 17/Pin_17 of Conn_01x22/J_MCU_L.
+ERC WARNING: Unconnected pin: PASSIVE pin 18/Pin_18 of Conn_01x22/J_MCU_L.
+ERC WARNING: Unconnected pin: PASSIVE pin 19/Pin_19 of Conn_01x22/J_MCU_L.
+ERC WARNING: Unconnected pin: PASSIVE pin 2/Pin_2 of Conn_01x22/J_MCU_L.
+ERC WARNING: Unconnected pin: PASSIVE pin 20/Pin_20 of Conn_01x22/J_MCU_L.
+ERC WARNING: Unconnected pin: PASSIVE pin 21/Pin_21 of Conn_01x22/J_MCU_L.
+ERC WARNING: Unconnected pin: PASSIVE pin 17/Pin_17 of Conn_01x22/J_MCU_R.
+ERC WARNING: Unconnected pin: PASSIVE pin 18/Pin_18 of Conn_01x22/J_MCU_R.
+ERC WARNING: Unconnected pin: PASSIVE pin 19/Pin_19 of Conn_01x22/J_MCU_R.
+ERC WARNING: Unconnected pin: PASSIVE pin 2/Pin_2 of Conn_01x22/J_MCU_R.
+ERC WARNING: Unconnected pin: PASSIVE pin 20/Pin_20 of Conn_01x22/J_MCU_R.
+ERC WARNING: Unconnected pin: PASSIVE pin 21/Pin_21 of Conn_01x22/J_MCU_R.
+ERC WARNING: Unconnected pin: PASSIVE pin 3/Pin_3 of Conn_01x22/J_MCU_R.
+ERC WARNING: Unconnected pin: PASSIVE pin 4/Pin_4 of Conn_01x22/J_MCU_R.
+ERC WARNING: Unconnected pin: PASSIVE pin 5/Pin_5 of Conn_01x22/J_MCU_R.
+ERC WARNING: Unconnected pin: PASSIVE pin 6/Pin_6 of Conn_01x22/J_MCU_R.
+ERC WARNING: Unconnected pin: PASSIVE pin 7/Pin_7 of Conn_01x22/J_MCU_R.
+ERC WARNING: Unconnected pin: PASSIVE pin 8/Pin_8 of Conn_01x22/J_MCU_R.
+ERC WARNING: Unconnected pin: PASSIVE pin 4/Pin_4 of Conn_01x07/U_MAX98357A.
+ERC WARNING: Unconnected pin: PASSIVE pin 1/Pin_1 of Conn_01x08/U_DRV1.
+ERC WARNING: Unconnected pin: PASSIVE pin 8/Pin_8 of Conn_01x08/U_DRV1.
+ERC WARNING: Unconnected pin: PASSIVE pin 1/Pin_1 of Conn_01x08/U_DRV2.
+ERC WARNING: Unconnected pin: PASSIVE pin 8/Pin_8 of Conn_01x08/U_DRV2.
+ERC WARNING: Unconnected pin: PASSIVE pin 1/Pin_1 of Conn_01x08/U_DRV3.
+ERC WARNING: Unconnected pin: PASSIVE pin 8/Pin_8 of Conn_01x08/U_DRV3.
+ERC WARNING: Unconnected pin: PASSIVE pin 1/Pin_1 of Conn_01x08/U_DRV4.
+ERC WARNING: Unconnected pin: PASSIVE pin 8/Pin_8 of Conn_01x08/U_DRV4.
+ERC INFO: 32 warnings found while running ERC.
+ERC INFO: 0 errors found while running ERC.
+

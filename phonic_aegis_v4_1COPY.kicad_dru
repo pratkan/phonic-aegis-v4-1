@@ -1,0 +1,16 @@
+(version 1)
+
+(rule "HV_40KHZ_ISOLATION"
+  (constraint clearance (min 0.8mm))
+  (constraint track_width (min 0.5mm))
+  (condition "A.NetName.startsWith('HV_40KHZ')"))
+
+(rule "PWR_12V_CURRENT"
+  (constraint track_width (min 1.8mm))
+  (constraint clearance (min 0.35mm))
+  (condition "A.NetName == 'PWR_12V'"))
+
+(rule "I2S_BUS_INTEGRITY"
+  (constraint track_width (min 0.25mm))
+  (constraint clearance (min 0.30mm))
+  (condition "A.NetName.startsWith('I2S_')"))

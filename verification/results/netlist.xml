@@ -1,0 +1,3383 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>D:\CORTICAL EXOSLEEVE\CORTICAL EXOSLEEVE\phonic_aegis_v4_1\phonic_aegis_v4_1.kicad_sch</source>
+    <date>2026-12-07T15:42:54+0530</date>
+    <tool>Eeschema 9.0.2</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>phonic_aegis_v4_1</title>
+        <company/>
+        <rev>v4.5</rev>
+        <date>2026-12-06</date>
+        <source>phonic_aegis_v4_1.kicad_sch</source>
+        <comment number="1" value="Auto-generated from routed PCB for 100% Schematic-PCB Parity"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="CB_AFE1">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_CB_AFE" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>185b7f2c-1ff9-46d6-9b23-17b85de65457</tstamps>
+    </comp>
+    <comp ref="CB_DRV1">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_CB_DRV1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1a5a6e24-537a-45e0-b92f-d5c40cc9a920</tstamps>
+    </comp>
+    <comp ref="CB_DRV2">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_CB_DRV2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>68518da9-3796-4b2a-a50a-e78217123f1d</tstamps>
+    </comp>
+    <comp ref="CB_DRV3">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_CB_DRV3" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7be92494-e98e-48ef-8d14-bf837301c982</tstamps>
+    </comp>
+    <comp ref="CB_DRV4">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_CB_DRV4" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>72fe81ae-ed8a-4d96-847d-ef07607084db</tstamps>
+    </comp>
+    <comp ref="CB_MCU1">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_CB_MCU33" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>af28d573-f72c-4d26-b964-fb37bcb23f8b</tstamps>
+    </comp>
+    <comp ref="CB_PWR1">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_CB_PWR12" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1d7840b2-9052-4cae-b87d-8903bf026026</tstamps>
+    </comp>
+    <comp ref="CB_PWR2">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_CB_PWR5" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>80e0eece-9e14-4363-bb0e-c2a85f213460</tstamps>
+    </comp>
+    <comp ref="CH_AFE1">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_CH_AFE" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d163f9c7-7989-4b46-b070-8fab2dc14865</tstamps>
+    </comp>
+    <comp ref="CH_DRV1">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_CH_DRV1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3e5fe839-9634-4d65-a902-41c167d28003</tstamps>
+    </comp>
+    <comp ref="CH_DRV2">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_CH_DRV2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>57297f6d-5100-44f3-9b43-cbe877dfa389</tstamps>
+    </comp>
+    <comp ref="CH_DRV3">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_CH_DRV3" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>85b5b440-0969-4b8f-9444-2339618cfa35</tstamps>
+    </comp>
+    <comp ref="CH_DRV4">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_CH_DRV4" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0b18d478-e727-4462-996e-3f10772a0b02</tstamps>
+    </comp>
+    <comp ref="CH_MCU1">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_CH_MCU33" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>06110258-0a20-4e87-8097-a44574ef60c0</tstamps>
+    </comp>
+    <comp ref="CH_PWR1">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_CH_PWR12" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bd34f151-e7c6-4302-bc31-ffcc28b132a3</tstamps>
+    </comp>
+    <comp ref="CH_PWR2">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_CH_PWR5" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>61d19539-322f-44f0-957f-2b4dcc659800</tstamps>
+    </comp>
+    <comp ref="C_BLK1">
+      <value>1uF 100V</value>
+      <footprint>Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_C_BLK0" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d792eab6-5b7c-4c33-a6c6-43d9f6df66af</tstamps>
+    </comp>
+    <comp ref="C_BLK2">
+      <value>1uF 100V</value>
+      <footprint>Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_C_BLK1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ce1b4c5d-4768-4ddd-a5ec-a6f4cdff7a72</tstamps>
+    </comp>
+    <comp ref="C_BLK3">
+      <value>1uF 100V</value>
+      <footprint>Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_C_BLK2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b940bb19-ca4e-48ec-bee7-7b2be84c07d8</tstamps>
+    </comp>
+    <comp ref="C_BLK4">
+      <value>1uF 100V</value>
+      <footprint>Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_C_BLK3" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ea33ed21-6f9c-4b30-88ec-c1f0aa60b69e</tstamps>
+    </comp>
+    <comp ref="C_BLK5">
+      <value>1uF 100V</value>
+      <footprint>Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_C_BLK4" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fa5433fd-02bc-49ba-8f4e-601a1b009960</tstamps>
+    </comp>
+    <comp ref="C_BLK6">
+      <value>1uF 100V</value>
+      <footprint>Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_C_BLK5" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2a23f672-9745-48b4-a796-6851fc05ab71</tstamps>
+    </comp>
+    <comp ref="C_BLK7">
+      <value>1uF 100V</value>
+      <footprint>Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_C_BLK6" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>694708cd-e216-4469-a307-f19313c01cd4</tstamps>
+    </comp>
+    <comp ref="C_BLK8">
+      <value>1uF 100V</value>
+      <footprint>Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_C_BLK7" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fe80272b-8d0f-48c7-848b-2d38a881eb62</tstamps>
+    </comp>
+    <comp ref="C_HP1">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_C_HP1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bd8565bd-7668-461e-9d3d-39f8821524e3</tstamps>
+    </comp>
+    <comp ref="C_HP2">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_C_HP2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2d033482-14dd-4c9b-bbb6-ee399341968a</tstamps>
+    </comp>
+    <comp ref="J_AMB_MIC1">
+      <value>Conn_01x02</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_J_AMB_MIC" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>73fabb01-44fc-4244-b955-8449782b74c8</tstamps>
+    </comp>
+    <comp ref="J_MCU_L1">
+      <value>Conn_01x22</value>
+      <footprint>Connector_PinSocket_2.54mm:PinSocket_1x22_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinSocket_2.54mm:PinSocket_1x22_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_J_MCU_L" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4e811d00-49ce-4de2-8e16-d3f4d050fa9a</tstamps>
+    </comp>
+    <comp ref="J_MCU_R1">
+      <value>Conn_01x22</value>
+      <footprint>Connector_PinSocket_2.54mm:PinSocket_1x22_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinSocket_2.54mm:PinSocket_1x22_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_J_MCU_R" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a05d07ea-701b-4b88-b8a0-5564e76db52b</tstamps>
+    </comp>
+    <comp ref="J_PIEZO1">
+      <value>Conn_01x04</value>
+      <footprint>Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_J_PIEZO" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0a2a237b-566d-4008-b9f3-72ea670ca395</tstamps>
+    </comp>
+    <comp ref="J_PWR1">
+      <value>Barrel_Jack</value>
+      <footprint>Connector_BarrelJack:BarrelJack_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">Connector_BarrelJack:BarrelJack_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_J_PWR" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3a285b9b-ac19-4cc2-9095-9a987120973a</tstamps>
+    </comp>
+    <comp ref="R_B1">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_R_B1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6b5a83c2-746d-428f-aaaa-45c26ec9b87b</tstamps>
+    </comp>
+    <comp ref="R_B2">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_R_B2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>76577e29-3733-4b00-9f28-d2013534f9b0</tstamps>
+    </comp>
+    <comp ref="R_BCLK1">
+      <value>33</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_R_BCLK" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>af3b8d14-32ac-4be2-a6c1-04ce26912a9e</tstamps>
+    </comp>
+    <comp ref="R_DMP1">
+      <value>82</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_R_DMP0" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e3e96ddc-8700-4c42-b689-e3d8d1f58c25</tstamps>
+    </comp>
+    <comp ref="R_DMP2">
+      <value>82</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_R_DMP1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eb79573d-b76e-4b4f-96a2-0720c118a287</tstamps>
+    </comp>
+    <comp ref="R_DMP3">
+      <value>82</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_R_DMP2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5be11513-45a5-4bf6-94ba-a865f44af155</tstamps>
+    </comp>
+    <comp ref="R_DMP4">
+      <value>82</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_R_DMP3" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>01c9d1f6-9a88-4a52-9e56-ea76062580f7</tstamps>
+    </comp>
+    <comp ref="R_DMP5">
+      <value>82</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_R_DMP4" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>46ef217c-e606-4662-961a-5f5e8d87296c</tstamps>
+    </comp>
+    <comp ref="R_DMP6">
+      <value>82</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_R_DMP5" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>68c8d794-fbd4-405e-88e1-45a9228f7653</tstamps>
+    </comp>
+    <comp ref="R_DMP7">
+      <value>82</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_R_DMP6" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a266c38f-d9ff-4f3e-b241-3ed70b18afcb</tstamps>
+    </comp>
+    <comp ref="R_DMP8">
+      <value>82</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_R_DMP7" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5e7b2fbc-cdb1-4b7d-a60d-cefb69f4de87</tstamps>
+    </comp>
+    <comp ref="R_FB1">
+      <value>100k 1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_R_FB1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d22f022b-3bdb-489b-a0a3-845b03b66c8a</tstamps>
+    </comp>
+    <comp ref="R_FB2">
+      <value>100k 1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_R_FB2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7282eeec-a52e-4ca4-8253-1ffeb5ce37ea</tstamps>
+    </comp>
+    <comp ref="R_IN1">
+      <value>10k 1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_R_IN1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e093cf1f-614c-4ea3-98a1-805af09f869a</tstamps>
+    </comp>
+    <comp ref="R_IN2">
+      <value>10k 1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_R_IN2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>42b06051-35b6-4af9-9bfb-259cc829d611</tstamps>
+    </comp>
+    <comp ref="R_LRCK1">
+      <value>33</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_R_LRCK" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>57bb2ff3-4782-49f3-bc4d-e13fd04df22f</tstamps>
+    </comp>
+    <comp ref="R_MCLK1">
+      <value>33</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_R_MCLK" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cc9f8bcb-e2f5-466a-a6f8-d5cb7bf4ee15</tstamps>
+    </comp>
+    <comp ref="R_PU1">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_R_PU1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dbae80eb-5077-4c5a-b219-bc48b999df0f</tstamps>
+    </comp>
+    <comp ref="R_PU2">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_R_PU2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9036cff3-22fd-4a14-bbe4-9570990ab651</tstamps>
+    </comp>
+    <comp ref="R_PWM1">
+      <value>22</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_R_PWM0" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>12ec81d9-0136-43d7-ae26-853de63decc4</tstamps>
+    </comp>
+    <comp ref="R_PWM2">
+      <value>22</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_R_PWM1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>beae97b3-1370-4abb-bafc-8dd0b63045bc</tstamps>
+    </comp>
+    <comp ref="R_PWM3">
+      <value>22</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_R_PWM2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ca371081-07d5-48cf-b972-bb1d850b84e7</tstamps>
+    </comp>
+    <comp ref="R_PWM4">
+      <value>22</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_R_PWM3" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f4fb87f7-b767-457f-9d8d-ac280d29565b</tstamps>
+    </comp>
+    <comp ref="R_PWM5">
+      <value>22</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_R_PWM4" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b5f4d485-3333-425c-83be-bcb38acc7d33</tstamps>
+    </comp>
+    <comp ref="R_PWM6">
+      <value>22</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_R_PWM5" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fa39b359-f629-488d-bce0-ab51ceddc11f</tstamps>
+    </comp>
+    <comp ref="R_PWM7">
+      <value>22</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_R_PWM6" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2eb62f81-8d8f-4605-9d60-c7c6ea8bc995</tstamps>
+    </comp>
+    <comp ref="R_PWM8">
+      <value>22</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_R_PWM7" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fb49f751-0d1c-4918-ad68-daccb4b9886c</tstamps>
+    </comp>
+    <comp ref="TCT1">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>33f12050-c993-4807-934c-a58902d14964</tstamps>
+    </comp>
+    <comp ref="TCT2">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT9" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2ae88673-2500-4a42-98ec-c5f5c36e8ab9</tstamps>
+    </comp>
+    <comp ref="TCT3">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT17" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7fc2fbdf-3bfc-4ba7-87fc-63eea186ab01</tstamps>
+    </comp>
+    <comp ref="TCT4">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT25" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1048778a-2af8-45ea-b466-845288d86198</tstamps>
+    </comp>
+    <comp ref="TCT5">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>41ef2df0-cd47-4d6d-848e-e53f15dd3b60</tstamps>
+    </comp>
+    <comp ref="TCT6">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT10" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f99f3a33-4ba3-4746-9c5f-2bc0f7dbba0c</tstamps>
+    </comp>
+    <comp ref="TCT7">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT18" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>88b5db08-f40c-4625-9737-ac18624e2c34</tstamps>
+    </comp>
+    <comp ref="TCT8">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT26" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>132fca31-9a6d-425c-96e4-62215c728e66</tstamps>
+    </comp>
+    <comp ref="TCT9">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT3" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>56424906-7973-4de9-a0ab-2db54563e040</tstamps>
+    </comp>
+    <comp ref="TCT10">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT11" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>56b61a22-ebf5-4e48-93ca-7506a0dda324</tstamps>
+    </comp>
+    <comp ref="TCT11">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT19" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8284d7a2-571e-4f99-ba0e-b390e796662a</tstamps>
+    </comp>
+    <comp ref="TCT12">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT27" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>27364661-462f-4a7c-9124-6d1f3c00e853</tstamps>
+    </comp>
+    <comp ref="TCT13">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT4" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3d5972d4-8a78-4a44-9a2c-424f052c817c</tstamps>
+    </comp>
+    <comp ref="TCT14">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT12" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8b0193f1-882e-45c2-ae8c-772455a2264f</tstamps>
+    </comp>
+    <comp ref="TCT15">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT20" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>79924167-5c43-4131-98e6-2e95b0227eac</tstamps>
+    </comp>
+    <comp ref="TCT16">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT28" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>02a510aa-0602-4707-80c9-bda4105dbe6b</tstamps>
+    </comp>
+    <comp ref="TCT17">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT5" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>01188175-15db-46bb-9220-6a000a3cfe01</tstamps>
+    </comp>
+    <comp ref="TCT18">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT13" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>35da85a3-f6b7-4001-8a32-944e9c48c7e1</tstamps>
+    </comp>
+    <comp ref="TCT19">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT21" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7605666e-993c-467c-8925-5d3491de2efe</tstamps>
+    </comp>
+    <comp ref="TCT20">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT29" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>042b8cdd-a00d-43b4-a245-cdaef9ff7343</tstamps>
+    </comp>
+    <comp ref="TCT21">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT6" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>debf2522-5e11-44ca-b430-e3446ba4958d</tstamps>
+    </comp>
+    <comp ref="TCT22">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT14" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>489507be-43d5-4dcf-91f0-ec4283786000</tstamps>
+    </comp>
+    <comp ref="TCT23">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT22" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>942e7f1d-cf97-4ffd-ab5f-157af0d63b0b</tstamps>
+    </comp>
+    <comp ref="TCT24">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT30" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>932fe7dc-7f6f-43c2-9224-c9d4f317f811</tstamps>
+    </comp>
+    <comp ref="TCT25">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT7" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>214b8c54-11e0-4024-815c-f43110289b80</tstamps>
+    </comp>
+    <comp ref="TCT26">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT15" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>383b7a5a-038a-4a0c-becd-58f6cfb2795c</tstamps>
+    </comp>
+    <comp ref="TCT27">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT23" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>59563623-1d25-4786-9445-7c857d2e7203</tstamps>
+    </comp>
+    <comp ref="TCT28">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT31" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fe3cbbe4-7c8e-4273-b696-be2a7b257373</tstamps>
+    </comp>
+    <comp ref="TCT29">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT8" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2397d031-3b6c-487a-9cb9-96cf54739e2e</tstamps>
+    </comp>
+    <comp ref="TCT30">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT16" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ab5867d2-4650-42dd-b1e7-624324af6ea0</tstamps>
+    </comp>
+    <comp ref="TCT31">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT24" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>afe6273f-3e2e-4b0e-a834-2402e2c61225</tstamps>
+    </comp>
+    <comp ref="TCT32">
+      <value>TCT40-16T</value>
+      <footprint>Aegis_Custom:TCT40-16T</footprint>
+      <fields>
+        <field name="Footprint">Aegis_Custom:TCT40-16T</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_TCT32" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9d92bf6a-5c16-4a44-acdd-2283bd95a46b</tstamps>
+    </comp>
+    <comp ref="U_AFE1">
+      <value>MCP6002-xSN</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_U_AFE" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e99a82a3-6129-4b32-a592-0aaca177bd13</tstamps>
+    </comp>
+    <comp ref="U_BME1">
+      <value>Conn_01x04</value>
+      <footprint>Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_U_BME680" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4e29e635-9114-4f02-ad98-912b80b4e1c3</tstamps>
+    </comp>
+    <comp ref="U_BUCK1">
+      <value>Conn_01x04</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_U_BUCK" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>04ae3e12-22d9-4c43-9f2f-58c3b712687a</tstamps>
+    </comp>
+    <comp ref="U_DRV1">
+      <value>Conn_01x08</value>
+      <footprint>Package_DIP:DIP-8_W7.62mm_Socket</footprint>
+      <fields>
+        <field name="Footprint">Package_DIP:DIP-8_W7.62mm_Socket</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_U_DRV1" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>66fb8909-f206-4c2f-ba45-5bb6418d02a7</tstamps>
+    </comp>
+    <comp ref="U_DRV2">
+      <value>Conn_01x08</value>
+      <footprint>Package_DIP:DIP-8_W7.62mm_Socket</footprint>
+      <fields>
+        <field name="Footprint">Package_DIP:DIP-8_W7.62mm_Socket</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_U_DRV2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>63b70fb6-8871-4196-adfa-af1299f5fd8d</tstamps>
+    </comp>
+    <comp ref="U_DRV3">
+      <value>Conn_01x08</value>
+      <footprint>Package_DIP:DIP-8_W7.62mm_Socket</footprint>
+      <fields>
+        <field name="Footprint">Package_DIP:DIP-8_W7.62mm_Socket</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_U_DRV3" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b3e259c8-1a56-4f07-8133-c47cb5c10ca2</tstamps>
+    </comp>
+    <comp ref="U_DRV4">
+      <value>Conn_01x08</value>
+      <footprint>Package_DIP:DIP-8_W7.62mm_Socket</footprint>
+      <fields>
+        <field name="Footprint">Package_DIP:DIP-8_W7.62mm_Socket</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_U_DRV4" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>870c4f1e-15c9-4833-8221-c1573036238a</tstamps>
+    </comp>
+    <comp ref="U_MAX98357A1">
+      <value>Conn_01x07</value>
+      <footprint>Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_U_MAX98357A" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5ab45e13-c9e9-4c9a-a072-fdd6f75de8bb</tstamps>
+    </comp>
+    <comp ref="U_PCM1">
+      <value>Conn_01x10</value>
+      <footprint>Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PhonicAegis" part="SYM_U_PCM1808" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="phonic_aegis_v4_1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d2e30b71-ff7f-45c7-a4c5-e93676fd7c4a</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="PhonicAegis" part="SYM_CB_AFE">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">CB_AFE</field>
+        <field name="Value">10uF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_CB_DRV1">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">CB_DRV</field>
+        <field name="Value">10uF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_CB_DRV2">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">CB_DRV</field>
+        <field name="Value">10uF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_CB_DRV3">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">CB_DRV</field>
+        <field name="Value">10uF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_CB_DRV4">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">CB_DRV</field>
+        <field name="Value">10uF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_CB_MCU33">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">CB_MCU</field>
+        <field name="Value">10uF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_CB_PWR12">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">CB_PWR</field>
+        <field name="Value">10uF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_CB_PWR5">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">CB_PWR</field>
+        <field name="Value">10uF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_CH_AFE">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">CH_AFE</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_CH_DRV1">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">CH_DRV</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_CH_DRV2">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">CH_DRV</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_CH_DRV3">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">CH_DRV</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_CH_DRV4">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">CH_DRV</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_CH_MCU33">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">CH_MCU</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_CH_PWR12">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">CH_PWR</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_CH_PWR5">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">CH_PWR</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_C_BLK0">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">C_BLK</field>
+        <field name="Value">1uF 100V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_C_BLK1">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">C_BLK</field>
+        <field name="Value">1uF 100V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_C_BLK2">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">C_BLK</field>
+        <field name="Value">1uF 100V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_C_BLK3">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">C_BLK</field>
+        <field name="Value">1uF 100V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_C_BLK4">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">C_BLK</field>
+        <field name="Value">1uF 100V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_C_BLK5">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">C_BLK</field>
+        <field name="Value">1uF 100V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_C_BLK6">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">C_BLK</field>
+        <field name="Value">1uF 100V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_C_BLK7">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">C_BLK</field>
+        <field name="Value">1uF 100V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_C_HP1">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">C_HP</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_C_HP2">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">C_HP</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_J_AMB_MIC">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">J_AMB_MIC</field>
+        <field name="Value">Conn_01x02</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_J_MCU_L">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">J_MCU_L</field>
+        <field name="Value">Conn_01x22</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PWR_3V3" type="passive"/>
+        <pin num="2" name="NC_2" type="passive"/>
+        <pin num="3" name="PWR_5V" type="passive"/>
+        <pin num="4" name="I2S_MCLK" type="passive"/>
+        <pin num="5" name="I2S_BCLK" type="passive"/>
+        <pin num="6" name="I2S_LRCK" type="passive"/>
+        <pin num="7" name="I2S_DIN" type="passive"/>
+        <pin num="8" name="I2S_DOUT" type="passive"/>
+        <pin num="9" name="PWM_CH5" type="passive"/>
+        <pin num="10" name="PWM_CH6" type="passive"/>
+        <pin num="11" name="PWM_CH7" type="passive"/>
+        <pin num="12" name="I2C_SDA" type="passive"/>
+        <pin num="13" name="NC_13" type="passive"/>
+        <pin num="14" name="NC_14" type="passive"/>
+        <pin num="15" name="NC_15" type="passive"/>
+        <pin num="16" name="NC_16" type="passive"/>
+        <pin num="17" name="NC_17" type="passive"/>
+        <pin num="18" name="NC_18" type="passive"/>
+        <pin num="19" name="NC_19" type="passive"/>
+        <pin num="20" name="NC_20" type="passive"/>
+        <pin num="21" name="NC_21" type="passive"/>
+        <pin num="22" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_J_MCU_R">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">J_MCU_R</field>
+        <field name="Value">Conn_01x22</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="NC_2" type="passive"/>
+        <pin num="3" name="NC_3" type="passive"/>
+        <pin num="4" name="NC_4" type="passive"/>
+        <pin num="5" name="NC_5" type="passive"/>
+        <pin num="6" name="NC_6" type="passive"/>
+        <pin num="7" name="NC_7" type="passive"/>
+        <pin num="8" name="NC_8" type="passive"/>
+        <pin num="9" name="VETO_INT" type="passive"/>
+        <pin num="10" name="I2C_SCL" type="passive"/>
+        <pin num="11" name="PWM_CH0" type="passive"/>
+        <pin num="12" name="PWM_CH1" type="passive"/>
+        <pin num="13" name="PWM_CH2" type="passive"/>
+        <pin num="14" name="PWM_CH3" type="passive"/>
+        <pin num="15" name="PWM_CH4" type="passive"/>
+        <pin num="16" name="AMP_SD" type="passive"/>
+        <pin num="17" name="NC_17" type="passive"/>
+        <pin num="18" name="NC_18" type="passive"/>
+        <pin num="19" name="NC_19" type="passive"/>
+        <pin num="20" name="NC_20" type="passive"/>
+        <pin num="21" name="NC_21" type="passive"/>
+        <pin num="22" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_J_PIEZO">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">J_PIEZO</field>
+        <field name="Value">Conn_01x04</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="N$2" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="N$3" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_J_PWR">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">J_PWR</field>
+        <field name="Value">Barrel_Jack</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PWR_12V" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="NC_3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_R_B1">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">R_B</field>
+        <field name="Value">100k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_R_B2">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">R_B</field>
+        <field name="Value">100k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_R_BCLK">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">R_BCLK</field>
+        <field name="Value">33</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_R_DMP0">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">R_DMP</field>
+        <field name="Value">82</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_R_DMP1">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">R_DMP</field>
+        <field name="Value">82</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_R_DMP2">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">R_DMP</field>
+        <field name="Value">82</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_R_DMP3">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">R_DMP</field>
+        <field name="Value">82</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_R_DMP4">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">R_DMP</field>
+        <field name="Value">82</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_R_DMP5">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">R_DMP</field>
+        <field name="Value">82</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_R_DMP6">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">R_DMP</field>
+        <field name="Value">82</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_R_DMP7">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">R_DMP</field>
+        <field name="Value">82</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_R_FB1">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">R_FB</field>
+        <field name="Value">100k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_R_FB2">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">R_FB</field>
+        <field name="Value">100k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_R_IN1">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">R_IN</field>
+        <field name="Value">10k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_R_IN2">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">R_IN</field>
+        <field name="Value">10k 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_R_LRCK">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">R_LRCK</field>
+        <field name="Value">33</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_R_MCLK">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">R_MCLK</field>
+        <field name="Value">33</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_R_PU1">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">R_PU</field>
+        <field name="Value">4.7k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_R_PU2">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">R_PU</field>
+        <field name="Value">4.7k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_R_PWM0">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">R_PWM</field>
+        <field name="Value">22</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_R_PWM1">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">R_PWM</field>
+        <field name="Value">22</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_R_PWM2">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">R_PWM</field>
+        <field name="Value">22</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_R_PWM3">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">R_PWM</field>
+        <field name="Value">22</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_R_PWM4">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">R_PWM</field>
+        <field name="Value">22</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_R_PWM5">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">R_PWM</field>
+        <field name="Value">22</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_R_PWM6">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">R_PWM</field>
+        <field name="Value">22</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_R_PWM7">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">R_PWM</field>
+        <field name="Value">22</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT1">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT10">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT11">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT12">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT13">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT14">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT15">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT16">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT17">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT18">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT19">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT2">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT20">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT21">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT22">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT23">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT24">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT25">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT26">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT27">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT28">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT29">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT3">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT30">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT31">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT32">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT4">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT5">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT6">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT7">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT8">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_TCT9">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">TCT</field>
+        <field name="Value">TCT40-16T</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_U_AFE">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">U_AFE</field>
+        <field name="Value">MCP6002-xSN</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="CMRR_OUT" type="passive"/>
+        <pin num="2" name="N$5" type="passive"/>
+        <pin num="3" name="N$4" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+        <pin num="5" name="N$1" type="passive"/>
+        <pin num="6" name="VREF_1V65" type="passive"/>
+        <pin num="7" name="VREF_1V65" type="passive"/>
+        <pin num="8" name="PWR_3V3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_U_BME680">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">U_BME</field>
+        <field name="Value">Conn_01x04</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PWR_3V3" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="I2C_SCL" type="passive"/>
+        <pin num="4" name="I2C_SDA" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_U_BUCK">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">U_BUCK</field>
+        <field name="Value">Conn_01x04</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PWR_12V" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="PWR_5V" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_U_DRV1">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">U_DRV</field>
+        <field name="Value">Conn_01x08</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NC_1" type="passive"/>
+        <pin num="2" name="N$7" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+        <pin num="4" name="N$9" type="passive"/>
+        <pin num="5" name="N$10" type="passive"/>
+        <pin num="6" name="PWR_12V" type="passive"/>
+        <pin num="7" name="N$8" type="passive"/>
+        <pin num="8" name="NC_8" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_U_DRV2">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">U_DRV</field>
+        <field name="Value">Conn_01x08</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NC_1" type="passive"/>
+        <pin num="2" name="N$11" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+        <pin num="4" name="N$13" type="passive"/>
+        <pin num="5" name="N$14" type="passive"/>
+        <pin num="6" name="PWR_12V" type="passive"/>
+        <pin num="7" name="N$12" type="passive"/>
+        <pin num="8" name="NC_8" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_U_DRV3">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">U_DRV</field>
+        <field name="Value">Conn_01x08</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NC_1" type="passive"/>
+        <pin num="2" name="N$15" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+        <pin num="4" name="N$17" type="passive"/>
+        <pin num="5" name="N$18" type="passive"/>
+        <pin num="6" name="PWR_12V" type="passive"/>
+        <pin num="7" name="N$16" type="passive"/>
+        <pin num="8" name="NC_8" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_U_DRV4">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">U_DRV</field>
+        <field name="Value">Conn_01x08</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NC_1" type="passive"/>
+        <pin num="2" name="N$19" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+        <pin num="4" name="N$21" type="passive"/>
+        <pin num="5" name="N$22" type="passive"/>
+        <pin num="6" name="PWR_12V" type="passive"/>
+        <pin num="7" name="N$20" type="passive"/>
+        <pin num="8" name="NC_8" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_U_MAX98357A">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">U_MAX</field>
+        <field name="Value">Conn_01x07</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="I2S_LRCK_T" type="passive"/>
+        <pin num="2" name="I2S_BCLK_T" type="passive"/>
+        <pin num="3" name="I2S_DOUT" type="passive"/>
+        <pin num="4" name="NC_4" type="passive"/>
+        <pin num="5" name="AMP_SD" type="passive"/>
+        <pin num="6" name="GND" type="passive"/>
+        <pin num="7" name="PWR_5V" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PhonicAegis" part="SYM_U_PCM1808">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">U_PCM</field>
+        <field name="Value">Conn_01x10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PWR_5V" type="passive"/>
+        <pin num="2" name="PWR_3V3" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+        <pin num="4" name="N$6" type="passive"/>
+        <pin num="5" name="CMRR_OUT" type="passive"/>
+        <pin num="6" name="I2S_MCLK_T" type="passive"/>
+        <pin num="7" name="I2S_BCLK_T" type="passive"/>
+        <pin num="8" name="I2S_LRCK_T" type="passive"/>
+        <pin num="9" name="I2S_DIN" type="passive"/>
+        <pin num="10" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="PhonicAegis">
+      <uri>D:\CORTICAL EXOSLEEVE\CORTICAL EXOSLEEVE\phonic_aegis_v4_1/PhonicAegis.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="AMP_SD" class="Default">
+      <node ref="J_MCU_R1" pin="16" pinfunction="AMP_SD" pintype="passive"/>
+      <node ref="U_MAX98357A1" pin="5" pinfunction="AMP_SD" pintype="passive"/>
+    </net>
+    <net code="2" name="CMRR_OUT" class="Default">
+      <node ref="R_FB2" pin="2" pintype="passive"/>
+      <node ref="U_AFE1" pin="1" pinfunction="CMRR_OUT" pintype="passive"/>
+      <node ref="U_PCM1" pin="5" pinfunction="CMRR_OUT" pintype="passive"/>
+    </net>
+    <net code="3" name="GND" class="Default">
+      <node ref="CB_AFE1" pin="2" pintype="passive"/>
+      <node ref="CB_DRV1" pin="2" pintype="passive"/>
+      <node ref="CB_DRV2" pin="2" pintype="passive"/>
+      <node ref="CB_DRV3" pin="2" pintype="passive"/>
+      <node ref="CB_DRV4" pin="2" pintype="passive"/>
+      <node ref="CB_MCU1" pin="2" pintype="passive"/>
+      <node ref="CB_PWR1" pin="2" pintype="passive"/>
+      <node ref="CB_PWR2" pin="2" pintype="passive"/>
+      <node ref="CH_AFE1" pin="2" pintype="passive"/>
+      <node ref="CH_DRV1" pin="2" pintype="passive"/>
+      <node ref="CH_DRV2" pin="2" pintype="passive"/>
+      <node ref="CH_DRV3" pin="2" pintype="passive"/>
+      <node ref="CH_DRV4" pin="2" pintype="passive"/>
+      <node ref="CH_MCU1" pin="2" pintype="passive"/>
+      <node ref="CH_PWR1" pin="2" pintype="passive"/>
+      <node ref="CH_PWR2" pin="2" pintype="passive"/>
+      <node ref="J_AMB_MIC1" pin="2" pintype="passive"/>
+      <node ref="J_MCU_L1" pin="22" pinfunction="GND" pintype="passive"/>
+      <node ref="J_MCU_R1" pin="1" pinfunction="GND" pintype="passive"/>
+      <node ref="J_MCU_R1" pin="22" pinfunction="GND" pintype="passive"/>
+      <node ref="J_PIEZO1" pin="2" pinfunction="GND" pintype="passive"/>
+      <node ref="J_PIEZO1" pin="4" pinfunction="GND" pintype="passive"/>
+      <node ref="J_PWR1" pin="2" pinfunction="GND" pintype="passive"/>
+      <node ref="R_B2" pin="2" pintype="passive"/>
+      <node ref="TCT1" pin="2" pintype="passive"/>
+      <node ref="TCT10" pin="2" pintype="passive"/>
+      <node ref="TCT11" pin="2" pintype="passive"/>
+      <node ref="TCT12" pin="2" pintype="passive"/>
+      <node ref="TCT13" pin="2" pintype="passive"/>
+      <node ref="TCT14" pin="2" pintype="passive"/>
+      <node ref="TCT15" pin="2" pintype="passive"/>
+      <node ref="TCT16" pin="2" pintype="passive"/>
+      <node ref="TCT17" pin="2" pintype="passive"/>
+      <node ref="TCT18" pin="2" pintype="passive"/>
+      <node ref="TCT19" pin="2" pintype="passive"/>
+      <node ref="TCT2" pin="2" pintype="passive"/>
+      <node ref="TCT20" pin="2" pintype="passive"/>
+      <node ref="TCT21" pin="2" pintype="passive"/>
+      <node ref="TCT22" pin="2" pintype="passive"/>
+      <node ref="TCT23" pin="2" pintype="passive"/>
+      <node ref="TCT24" pin="2" pintype="passive"/>
+      <node ref="TCT25" pin="2" pintype="passive"/>
+      <node ref="TCT26" pin="2" pintype="passive"/>
+      <node ref="TCT27" pin="2" pintype="passive"/>
+      <node ref="TCT28" pin="2" pintype="passive"/>
+      <node ref="TCT29" pin="2" pintype="passive"/>
+      <node ref="TCT3" pin="2" pintype="passive"/>
+      <node ref="TCT30" pin="2" pintype="passive"/>
+      <node ref="TCT31" pin="2" pintype="passive"/>
+      <node ref="TCT32" pin="2" pintype="passive"/>
+      <node ref="TCT4" pin="2" pintype="passive"/>
+      <node ref="TCT5" pin="2" pintype="passive"/>
+      <node ref="TCT6" pin="2" pintype="passive"/>
+      <node ref="TCT7" pin="2" pintype="passive"/>
+      <node ref="TCT8" pin="2" pintype="passive"/>
+      <node ref="TCT9" pin="2" pintype="passive"/>
+      <node ref="U_AFE1" pin="4" pinfunction="GND" pintype="passive"/>
+      <node ref="U_BME1" pin="2" pinfunction="GND" pintype="passive"/>
+      <node ref="U_BUCK1" pin="2" pinfunction="GND" pintype="passive"/>
+      <node ref="U_BUCK1" pin="4" pinfunction="GND" pintype="passive"/>
+      <node ref="U_DRV1" pin="3" pinfunction="GND" pintype="passive"/>
+      <node ref="U_DRV2" pin="3" pinfunction="GND" pintype="passive"/>
+      <node ref="U_DRV3" pin="3" pinfunction="GND" pintype="passive"/>
+      <node ref="U_DRV4" pin="3" pinfunction="GND" pintype="passive"/>
+      <node ref="U_MAX98357A1" pin="6" pinfunction="GND" pintype="passive"/>
+      <node ref="U_PCM1" pin="10" pinfunction="GND" pintype="passive"/>
+      <node ref="U_PCM1" pin="3" pinfunction="GND" pintype="passive"/>
+    </net>
+    <net code="4" name="HV_40KHZ_CH0" class="Default">
+      <node ref="R_DMP1" pin="2" pintype="passive"/>
+      <node ref="TCT1" pin="1" pintype="passive"/>
+      <node ref="TCT13" pin="1" pintype="passive"/>
+      <node ref="TCT5" pin="1" pintype="passive"/>
+      <node ref="TCT9" pin="1" pintype="passive"/>
+    </net>
+    <net code="5" name="HV_40KHZ_CH1" class="Default">
+      <node ref="R_DMP2" pin="2" pintype="passive"/>
+      <node ref="TCT17" pin="1" pintype="passive"/>
+      <node ref="TCT21" pin="1" pintype="passive"/>
+      <node ref="TCT25" pin="1" pintype="passive"/>
+      <node ref="TCT29" pin="1" pintype="passive"/>
+    </net>
+    <net code="6" name="HV_40KHZ_CH2" class="Default">
+      <node ref="R_DMP3" pin="2" pintype="passive"/>
+      <node ref="TCT10" pin="1" pintype="passive"/>
+      <node ref="TCT14" pin="1" pintype="passive"/>
+      <node ref="TCT2" pin="1" pintype="passive"/>
+      <node ref="TCT6" pin="1" pintype="passive"/>
+    </net>
+    <net code="7" name="HV_40KHZ_CH3" class="Default">
+      <node ref="R_DMP4" pin="2" pintype="passive"/>
+      <node ref="TCT18" pin="1" pintype="passive"/>
+      <node ref="TCT22" pin="1" pintype="passive"/>
+      <node ref="TCT26" pin="1" pintype="passive"/>
+      <node ref="TCT30" pin="1" pintype="passive"/>
+    </net>
+    <net code="8" name="HV_40KHZ_CH4" class="Default">
+      <node ref="R_DMP5" pin="2" pintype="passive"/>
+      <node ref="TCT11" pin="1" pintype="passive"/>
+      <node ref="TCT15" pin="1" pintype="passive"/>
+      <node ref="TCT3" pin="1" pintype="passive"/>
+      <node ref="TCT7" pin="1" pintype="passive"/>
+    </net>
+    <net code="9" name="HV_40KHZ_CH5" class="Default">
+      <node ref="R_DMP6" pin="2" pintype="passive"/>
+      <node ref="TCT19" pin="1" pintype="passive"/>
+      <node ref="TCT23" pin="1" pintype="passive"/>
+      <node ref="TCT27" pin="1" pintype="passive"/>
+      <node ref="TCT31" pin="1" pintype="passive"/>
+    </net>
+    <net code="10" name="HV_40KHZ_CH6" class="Default">
+      <node ref="R_DMP7" pin="2" pintype="passive"/>
+      <node ref="TCT12" pin="1" pintype="passive"/>
+      <node ref="TCT16" pin="1" pintype="passive"/>
+      <node ref="TCT4" pin="1" pintype="passive"/>
+      <node ref="TCT8" pin="1" pintype="passive"/>
+    </net>
+    <net code="11" name="HV_40KHZ_CH7" class="Default">
+      <node ref="R_DMP8" pin="2" pintype="passive"/>
+      <node ref="TCT20" pin="1" pintype="passive"/>
+      <node ref="TCT24" pin="1" pintype="passive"/>
+      <node ref="TCT28" pin="1" pintype="passive"/>
+      <node ref="TCT32" pin="1" pintype="passive"/>
+    </net>
+    <net code="12" name="I2C_SCL" class="Default">
+      <node ref="J_MCU_R1" pin="10" pinfunction="I2C_SCL" pintype="passive"/>
+      <node ref="R_PU2" pin="2" pintype="passive"/>
+      <node ref="U_BME1" pin="3" pinfunction="I2C_SCL" pintype="passive"/>
+    </net>
+    <net code="13" name="I2C_SDA" class="Default">
+      <node ref="J_MCU_L1" pin="12" pinfunction="I2C_SDA" pintype="passive"/>
+      <node ref="R_PU1" pin="2" pintype="passive"/>
+      <node ref="U_BME1" pin="4" pinfunction="I2C_SDA" pintype="passive"/>
+    </net>
+    <net code="14" name="I2S_BCLK" class="Default">
+      <node ref="J_MCU_L1" pin="5" pinfunction="I2S_BCLK" pintype="passive"/>
+      <node ref="R_BCLK1" pin="1" pintype="passive"/>
+    </net>
+    <net code="15" name="I2S_BCLK_T" class="Default">
+      <node ref="R_BCLK1" pin="2" pintype="passive"/>
+      <node ref="U_MAX98357A1" pin="2" pinfunction="I2S_BCLK_T" pintype="passive"/>
+      <node ref="U_PCM1" pin="7" pinfunction="I2S_BCLK_T" pintype="passive"/>
+    </net>
+    <net code="16" name="I2S_DIN" class="Default">
+      <node ref="J_MCU_L1" pin="7" pinfunction="I2S_DIN" pintype="passive"/>
+      <node ref="U_PCM1" pin="9" pinfunction="I2S_DIN" pintype="passive"/>
+    </net>
+    <net code="17" name="I2S_DOUT" class="Default">
+      <node ref="J_MCU_L1" pin="8" pinfunction="I2S_DOUT" pintype="passive"/>
+      <node ref="U_MAX98357A1" pin="3" pinfunction="I2S_DOUT" pintype="passive"/>
+    </net>
+    <net code="18" name="I2S_LRCK" class="Default">
+      <node ref="J_MCU_L1" pin="6" pinfunction="I2S_LRCK" pintype="passive"/>
+      <node ref="R_LRCK1" pin="1" pintype="passive"/>
+    </net>
+    <net code="19" name="I2S_LRCK_T" class="Default">
+      <node ref="R_LRCK1" pin="2" pintype="passive"/>
+      <node ref="U_MAX98357A1" pin="1" pinfunction="I2S_LRCK_T" pintype="passive"/>
+      <node ref="U_PCM1" pin="8" pinfunction="I2S_LRCK_T" pintype="passive"/>
+    </net>
+    <net code="20" name="I2S_MCLK" class="Default">
+      <node ref="J_MCU_L1" pin="4" pinfunction="I2S_MCLK" pintype="passive"/>
+      <node ref="R_MCLK1" pin="1" pintype="passive"/>
+    </net>
+    <net code="21" name="I2S_MCLK_T" class="Default">
+      <node ref="R_MCLK1" pin="2" pintype="passive"/>
+      <node ref="U_PCM1" pin="6" pinfunction="I2S_MCLK_T" pintype="passive"/>
+    </net>
+    <net code="22" name="LC_BLK_0" class="Default">
+      <node ref="C_BLK1" pin="2" pintype="passive"/>
+      <node ref="R_DMP1" pin="1" pintype="passive"/>
+    </net>
+    <net code="23" name="LC_BLK_1" class="Default">
+      <node ref="C_BLK2" pin="2" pintype="passive"/>
+      <node ref="R_DMP2" pin="1" pintype="passive"/>
+    </net>
+    <net code="24" name="LC_BLK_2" class="Default">
+      <node ref="C_BLK3" pin="2" pintype="passive"/>
+      <node ref="R_DMP3" pin="1" pintype="passive"/>
+    </net>
+    <net code="25" name="LC_BLK_3" class="Default">
+      <node ref="C_BLK4" pin="2" pintype="passive"/>
+      <node ref="R_DMP4" pin="1" pintype="passive"/>
+    </net>
+    <net code="26" name="LC_BLK_4" class="Default">
+      <node ref="C_BLK5" pin="2" pintype="passive"/>
+      <node ref="R_DMP5" pin="1" pintype="passive"/>
+    </net>
+    <net code="27" name="LC_BLK_5" class="Default">
+      <node ref="C_BLK6" pin="2" pintype="passive"/>
+      <node ref="R_DMP6" pin="1" pintype="passive"/>
+    </net>
+    <net code="28" name="LC_BLK_6" class="Default">
+      <node ref="C_BLK7" pin="2" pintype="passive"/>
+      <node ref="R_DMP7" pin="1" pintype="passive"/>
+    </net>
+    <net code="29" name="LC_BLK_7" class="Default">
+      <node ref="C_BLK8" pin="2" pintype="passive"/>
+      <node ref="R_DMP8" pin="1" pintype="passive"/>
+    </net>
+    <net code="30" name="N$1" class="Default">
+      <node ref="R_B1" pin="2" pintype="passive"/>
+      <node ref="R_B2" pin="1" pintype="passive"/>
+      <node ref="U_AFE1" pin="5" pinfunction="N$1" pintype="passive"/>
+    </net>
+    <net code="31" name="N$2" class="Default">
+      <node ref="C_HP1" pin="1" pintype="passive"/>
+      <node ref="J_PIEZO1" pin="1" pinfunction="N$2" pintype="passive"/>
+    </net>
+    <net code="32" name="N$3" class="Default">
+      <node ref="C_HP2" pin="1" pintype="passive"/>
+      <node ref="J_PIEZO1" pin="3" pinfunction="N$3" pintype="passive"/>
+    </net>
+    <net code="33" name="N$4" class="Default">
+      <node ref="R_FB1" pin="1" pintype="passive"/>
+      <node ref="R_IN1" pin="2" pintype="passive"/>
+      <node ref="U_AFE1" pin="3" pinfunction="N$4" pintype="passive"/>
+    </net>
+    <net code="34" name="N$5" class="Default">
+      <node ref="R_FB2" pin="1" pintype="passive"/>
+      <node ref="R_IN2" pin="2" pintype="passive"/>
+      <node ref="U_AFE1" pin="2" pinfunction="N$5" pintype="passive"/>
+    </net>
+    <net code="35" name="N$6" class="Default">
+      <node ref="J_AMB_MIC1" pin="1" pintype="passive"/>
+      <node ref="U_PCM1" pin="4" pinfunction="N$6" pintype="passive"/>
+    </net>
+    <net code="36" name="N$7" class="Default">
+      <node ref="R_PWM1" pin="2" pintype="passive"/>
+      <node ref="U_DRV1" pin="2" pinfunction="N$7" pintype="passive"/>
+    </net>
+    <net code="37" name="N$8" class="Default">
+      <node ref="C_BLK1" pin="1" pintype="passive"/>
+      <node ref="U_DRV1" pin="7" pinfunction="N$8" pintype="passive"/>
+    </net>
+    <net code="38" name="N$9" class="Default">
+      <node ref="R_PWM2" pin="2" pintype="passive"/>
+      <node ref="U_DRV1" pin="4" pinfunction="N$9" pintype="passive"/>
+    </net>
+    <net code="39" name="N$10" class="Default">
+      <node ref="C_BLK2" pin="1" pintype="passive"/>
+      <node ref="U_DRV1" pin="5" pinfunction="N$10" pintype="passive"/>
+    </net>
+    <net code="40" name="N$11" class="Default">
+      <node ref="R_PWM3" pin="2" pintype="passive"/>
+      <node ref="U_DRV2" pin="2" pinfunction="N$11" pintype="passive"/>
+    </net>
+    <net code="41" name="N$12" class="Default">
+      <node ref="C_BLK3" pin="1" pintype="passive"/>
+      <node ref="U_DRV2" pin="7" pinfunction="N$12" pintype="passive"/>
+    </net>
+    <net code="42" name="N$13" class="Default">
+      <node ref="R_PWM4" pin="2" pintype="passive"/>
+      <node ref="U_DRV2" pin="4" pinfunction="N$13" pintype="passive"/>
+    </net>
+    <net code="43" name="N$14" class="Default">
+      <node ref="C_BLK4" pin="1" pintype="passive"/>
+      <node ref="U_DRV2" pin="5" pinfunction="N$14" pintype="passive"/>
+    </net>
+    <net code="44" name="N$15" class="Default">
+      <node ref="R_PWM5" pin="2" pintype="passive"/>
+      <node ref="U_DRV3" pin="2" pinfunction="N$15" pintype="passive"/>
+    </net>
+    <net code="45" name="N$16" class="Default">
+      <node ref="C_BLK5" pin="1" pintype="passive"/>
+      <node ref="U_DRV3" pin="7" pinfunction="N$16" pintype="passive"/>
+    </net>
+    <net code="46" name="N$17" class="Default">
+      <node ref="R_PWM6" pin="2" pintype="passive"/>
+      <node ref="U_DRV3" pin="4" pinfunction="N$17" pintype="passive"/>
+    </net>
+    <net code="47" name="N$18" class="Default">
+      <node ref="C_BLK6" pin="1" pintype="passive"/>
+      <node ref="U_DRV3" pin="5" pinfunction="N$18" pintype="passive"/>
+    </net>
+    <net code="48" name="N$19" class="Default">
+      <node ref="R_PWM7" pin="2" pintype="passive"/>
+      <node ref="U_DRV4" pin="2" pinfunction="N$19" pintype="passive"/>
+    </net>
+    <net code="49" name="N$20" class="Default">
+      <node ref="C_BLK7" pin="1" pintype="passive"/>
+      <node ref="U_DRV4" pin="7" pinfunction="N$20" pintype="passive"/>
+    </net>
+    <net code="50" name="N$21" class="Default">
+      <node ref="R_PWM8" pin="2" pintype="passive"/>
+      <node ref="U_DRV4" pin="4" pinfunction="N$21" pintype="passive"/>
+    </net>
+    <net code="51" name="N$22" class="Default">
+      <node ref="C_BLK8" pin="1" pintype="passive"/>
+      <node ref="U_DRV4" pin="5" pinfunction="N$22" pintype="passive"/>
+    </net>
+    <net code="52" name="PWM_CH0" class="Default">
+      <node ref="J_MCU_R1" pin="11" pinfunction="PWM_CH0" pintype="passive"/>
+      <node ref="R_PWM1" pin="1" pintype="passive"/>
+    </net>
+    <net code="53" name="PWM_CH1" class="Default">
+      <node ref="J_MCU_R1" pin="12" pinfunction="PWM_CH1" pintype="passive"/>
+      <node ref="R_PWM2" pin="1" pintype="passive"/>
+    </net>
+    <net code="54" name="PWM_CH2" class="Default">
+      <node ref="J_MCU_R1" pin="13" pinfunction="PWM_CH2" pintype="passive"/>
+      <node ref="R_PWM3" pin="1" pintype="passive"/>
+    </net>
+    <net code="55" name="PWM_CH3" class="Default">
+      <node ref="J_MCU_R1" pin="14" pinfunction="PWM_CH3" pintype="passive"/>
+      <node ref="R_PWM4" pin="1" pintype="passive"/>
+    </net>
+    <net code="56" name="PWM_CH4" class="Default">
+      <node ref="J_MCU_R1" pin="15" pinfunction="PWM_CH4" pintype="passive"/>
+      <node ref="R_PWM5" pin="1" pintype="passive"/>
+    </net>
+    <net code="57" name="PWM_CH5" class="Default">
+      <node ref="J_MCU_L1" pin="9" pinfunction="PWM_CH5" pintype="passive"/>
+      <node ref="R_PWM6" pin="1" pintype="passive"/>
+    </net>
+    <net code="58" name="PWM_CH6" class="Default">
+      <node ref="J_MCU_L1" pin="10" pinfunction="PWM_CH6" pintype="passive"/>
+      <node ref="R_PWM7" pin="1" pintype="passive"/>
+    </net>
+    <net code="59" name="PWM_CH7" class="Default">
+      <node ref="J_MCU_L1" pin="11" pinfunction="PWM_CH7" pintype="passive"/>
+      <node ref="R_PWM8" pin="1" pintype="passive"/>
+    </net>
+    <net code="60" name="PWR_3V3" class="Default">
+      <node ref="CB_AFE1" pin="1" pintype="passive"/>
+      <node ref="CB_MCU1" pin="1" pintype="passive"/>
+      <node ref="CH_AFE1" pin="1" pintype="passive"/>
+      <node ref="CH_MCU1" pin="1" pintype="passive"/>
+      <node ref="J_MCU_L1" pin="1" pinfunction="PWR_3V3" pintype="passive"/>
+      <node ref="R_B1" pin="1" pintype="passive"/>
+      <node ref="R_PU1" pin="1" pintype="passive"/>
+      <node ref="R_PU2" pin="1" pintype="passive"/>
+      <node ref="U_AFE1" pin="8" pinfunction="PWR_3V3" pintype="passive"/>
+      <node ref="U_BME1" pin="1" pinfunction="PWR_3V3" pintype="passive"/>
+      <node ref="U_PCM1" pin="2" pinfunction="PWR_3V3" pintype="passive"/>
+    </net>
+    <net code="61" name="PWR_5V" class="Default">
+      <node ref="CB_PWR2" pin="1" pintype="passive"/>
+      <node ref="CH_PWR2" pin="1" pintype="passive"/>
+      <node ref="J_MCU_L1" pin="3" pinfunction="PWR_5V" pintype="passive"/>
+      <node ref="U_BUCK1" pin="3" pinfunction="PWR_5V" pintype="passive"/>
+      <node ref="U_MAX98357A1" pin="7" pinfunction="PWR_5V" pintype="passive"/>
+      <node ref="U_PCM1" pin="1" pinfunction="PWR_5V" pintype="passive"/>
+    </net>
+    <net code="62" name="PWR_12V" class="Default">
+      <node ref="CB_DRV1" pin="1" pintype="passive"/>
+      <node ref="CB_DRV2" pin="1" pintype="passive"/>
+      <node ref="CB_DRV3" pin="1" pintype="passive"/>
+      <node ref="CB_DRV4" pin="1" pintype="passive"/>
+      <node ref="CB_PWR1" pin="1" pintype="passive"/>
+      <node ref="CH_DRV1" pin="1" pintype="passive"/>
+      <node ref="CH_DRV2" pin="1" pintype="passive"/>
+      <node ref="CH_DRV3" pin="1" pintype="passive"/>
+      <node ref="CH_DRV4" pin="1" pintype="passive"/>
+      <node ref="CH_PWR1" pin="1" pintype="passive"/>
+      <node ref="J_PWR1" pin="1" pinfunction="PWR_12V" pintype="passive"/>
+      <node ref="U_BUCK1" pin="1" pinfunction="PWR_12V" pintype="passive"/>
+      <node ref="U_DRV1" pin="6" pinfunction="PWR_12V" pintype="passive"/>
+      <node ref="U_DRV2" pin="6" pinfunction="PWR_12V" pintype="passive"/>
+      <node ref="U_DRV3" pin="6" pinfunction="PWR_12V" pintype="passive"/>
+      <node ref="U_DRV4" pin="6" pinfunction="PWR_12V" pintype="passive"/>
+    </net>
+    <net code="63" name="STR_AC" class="Default">
+      <node ref="C_HP2" pin="2" pintype="passive"/>
+      <node ref="R_IN2" pin="1" pintype="passive"/>
+    </net>
+    <net code="64" name="THY_AC" class="Default">
+      <node ref="C_HP1" pin="2" pintype="passive"/>
+      <node ref="R_IN1" pin="1" pintype="passive"/>
+    </net>
+    <net code="65" name="VREF_1V65" class="Default">
+      <node ref="R_FB1" pin="2" pintype="passive"/>
+      <node ref="U_AFE1" pin="6" pinfunction="VREF_1V65" pintype="passive"/>
+      <node ref="U_AFE1" pin="7" pinfunction="VREF_1V65" pintype="passive"/>
+    </net>
+    <net code="66" name="unconnected-(J_MCU_L1-NC_2-Pad2)" class="Default">
+      <node ref="J_MCU_L1" pin="2" pinfunction="NC_2" pintype="passive+no_connect"/>
+    </net>
+    <net code="67" name="unconnected-(J_MCU_L1-NC_13-Pad13)" class="Default">
+      <node ref="J_MCU_L1" pin="13" pinfunction="NC_13" pintype="passive+no_connect"/>
+    </net>
+    <net code="68" name="unconnected-(J_MCU_L1-NC_14-Pad14)" class="Default">
+      <node ref="J_MCU_L1" pin="14" pinfunction="NC_14" pintype="passive+no_connect"/>
+    </net>
+    <net code="69" name="unconnected-(J_MCU_L1-NC_15-Pad15)" class="Default">
+      <node ref="J_MCU_L1" pin="15" pinfunction="NC_15" pintype="passive+no_connect"/>
+    </net>
+    <net code="70" name="unconnected-(J_MCU_L1-NC_16-Pad16)" class="Default">
+      <node ref="J_MCU_L1" pin="16" pinfunction="NC_16" pintype="passive+no_connect"/>
+    </net>
+    <net code="71" name="unconnected-(J_MCU_L1-NC_17-Pad17)" class="Default">
+      <node ref="J_MCU_L1" pin="17" pinfunction="NC_17" pintype="passive+no_connect"/>
+    </net>
+    <net code="72" name="unconnected-(J_MCU_L1-NC_18-Pad18)" class="Default">
+      <node ref="J_MCU_L1" pin="18" pinfunction="NC_18" pintype="passive+no_connect"/>
+    </net>
+    <net code="73" name="unconnected-(J_MCU_L1-NC_19-Pad19)" class="Default">
+      <node ref="J_MCU_L1" pin="19" pinfunction="NC_19" pintype="passive+no_connect"/>
+    </net>
+    <net code="74" name="unconnected-(J_MCU_L1-NC_20-Pad20)" class="Default">
+      <node ref="J_MCU_L1" pin="20" pinfunction="NC_20" pintype="passive+no_connect"/>
+    </net>
+    <net code="75" name="unconnected-(J_MCU_L1-NC_21-Pad21)" class="Default">
+      <node ref="J_MCU_L1" pin="21" pinfunction="NC_21" pintype="passive+no_connect"/>
+    </net>
+    <net code="76" name="unconnected-(J_MCU_R1-NC_2-Pad2)" class="Default">
+      <node ref="J_MCU_R1" pin="2" pinfunction="NC_2" pintype="passive+no_connect"/>
+    </net>
+    <net code="77" name="unconnected-(J_MCU_R1-NC_3-Pad3)" class="Default">
+      <node ref="J_MCU_R1" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="78" name="unconnected-(J_MCU_R1-NC_4-Pad4)" class="Default">
+      <node ref="J_MCU_R1" pin="4" pinfunction="NC_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="79" name="unconnected-(J_MCU_R1-NC_5-Pad5)" class="Default">
+      <node ref="J_MCU_R1" pin="5" pinfunction="NC_5" pintype="passive+no_connect"/>
+    </net>
+    <net code="80" name="unconnected-(J_MCU_R1-NC_6-Pad6)" class="Default">
+      <node ref="J_MCU_R1" pin="6" pinfunction="NC_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="81" name="unconnected-(J_MCU_R1-NC_7-Pad7)" class="Default">
+      <node ref="J_MCU_R1" pin="7" pinfunction="NC_7" pintype="passive+no_connect"/>
+    </net>
+    <net code="82" name="unconnected-(J_MCU_R1-NC_8-Pad8)" class="Default">
+      <node ref="J_MCU_R1" pin="8" pinfunction="NC_8" pintype="passive+no_connect"/>
+    </net>
+    <net code="83" name="unconnected-(J_MCU_R1-NC_17-Pad17)" class="Default">
+      <node ref="J_MCU_R1" pin="17" pinfunction="NC_17" pintype="passive+no_connect"/>
+    </net>
+    <net code="84" name="unconnected-(J_MCU_R1-NC_18-Pad18)" class="Default">
+      <node ref="J_MCU_R1" pin="18" pinfunction="NC_18" pintype="passive+no_connect"/>
+    </net>
+    <net code="85" name="unconnected-(J_MCU_R1-NC_19-Pad19)" class="Default">
+      <node ref="J_MCU_R1" pin="19" pinfunction="NC_19" pintype="passive+no_connect"/>
+    </net>
+    <net code="86" name="unconnected-(J_MCU_R1-NC_20-Pad20)" class="Default">
+      <node ref="J_MCU_R1" pin="20" pinfunction="NC_20" pintype="passive+no_connect"/>
+    </net>
+    <net code="87" name="unconnected-(J_MCU_R1-NC_21-Pad21)" class="Default">
+      <node ref="J_MCU_R1" pin="21" pinfunction="NC_21" pintype="passive+no_connect"/>
+    </net>
+    <net code="88" name="unconnected-(J_MCU_R1-VETO_INT-Pad9)" class="Default">
+      <node ref="J_MCU_R1" pin="9" pinfunction="VETO_INT" pintype="passive+no_connect"/>
+    </net>
+    <net code="89" name="unconnected-(J_PWR1-NC_3-Pad3)" class="Default">
+      <node ref="J_PWR1" pin="3" pinfunction="NC_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="90" name="unconnected-(U_DRV1-NC_1-Pad1)" class="Default">
+      <node ref="U_DRV1" pin="1" pinfunction="NC_1" pintype="passive+no_connect"/>
+    </net>
+    <net code="91" name="unconnected-(U_DRV1-NC_8-Pad8)" class="Default">
+      <node ref="U_DRV1" pin="8" pinfunction="NC_8" pintype="passive+no_connect"/>
+    </net>
+    <net code="92" name="unconnected-(U_DRV2-NC_1-Pad1)" class="Default">
+      <node ref="U_DRV2" pin="1" pinfunction="NC_1" pintype="passive+no_connect"/>
+    </net>
+    <net code="93" name="unconnected-(U_DRV2-NC_8-Pad8)" class="Default">
+      <node ref="U_DRV2" pin="8" pinfunction="NC_8" pintype="passive+no_connect"/>
+    </net>
+    <net code="94" name="unconnected-(U_DRV3-NC_1-Pad1)" class="Default">
+      <node ref="U_DRV3" pin="1" pinfunction="NC_1" pintype="passive+no_connect"/>
+    </net>
+    <net code="95" name="unconnected-(U_DRV3-NC_8-Pad8)" class="Default">
+      <node ref="U_DRV3" pin="8" pinfunction="NC_8" pintype="passive+no_connect"/>
+    </net>
+    <net code="96" name="unconnected-(U_DRV4-NC_1-Pad1)" class="Default">
+      <node ref="U_DRV4" pin="1" pinfunction="NC_1" pintype="passive+no_connect"/>
+    </net>
+    <net code="97" name="unconnected-(U_DRV4-NC_8-Pad8)" class="Default">
+      <node ref="U_DRV4" pin="8" pinfunction="NC_8" pintype="passive+no_connect"/>
+    </net>
+    <net code="98" name="unconnected-(U_MAX98357A1-NC_4-Pad4)" class="Default">
+      <node ref="U_MAX98357A1" pin="4" pinfunction="NC_4" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

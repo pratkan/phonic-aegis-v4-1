@@ -1,0 +1,194 @@
+** Drc report for phonic_aegis_v4_1.kicad_pcb **
+** Created on 2026-12-07T16:00:17+0530 **
+
+** Found 46 DRC violations **
+[tracks_crossing]: Tracks crossing
+    Rule: netclass 'Default'; error
+    @(88.7100 mm, 92.9637 mm): Track [HV_40KHZ_CH5] on F.Cu, length 17.0616 mm
+    @(91.7237 mm, 92.9637 mm): Track [HV_40KHZ_CH6] on F.Cu, length 14.1954 mm
+[tracks_crossing]: Tracks crossing
+    Rule: netclass 'Default'; error
+    @(64.5358 mm, 65.7758 mm): Track [HV_40KHZ_CH4] on F.Cu, length 0.4764 mm
+    @(37.3478 mm, 92.9637 mm): Track [HV_40KHZ_CH1] on F.Cu, length 86.9580 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1261 mm)
+    Rule: netclass 'Default'; error
+    @(81.1100 mm, 92.9637 mm): Track [HV_40KHZ_CH4] on F.Cu, length 27.1137 mm
+    @(91.7237 mm, 92.9637 mm): Track [HV_40KHZ_CH6] on F.Cu, length 14.1954 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0006 mm)
+    Rule: netclass 'Default'; error
+    @(81.0600 mm, 65.8000 mm): Track [HV_40KHZ_CH4] on F.Cu, length 16.0000 mm
+    @(61.7100 mm, 85.7518 mm): Track [HV_40KHZ_CH3] on F.Cu, length 52.5046 mm
+[shorting_items]: Items shorting two nets (nets HV_40KHZ_CH3 and HV_40KHZ_CH4)
+    Local override; error
+    @(61.7100 mm, 85.7518 mm): Track [HV_40KHZ_CH3] on F.Cu, length 52.5046 mm
+    @(81.1100 mm, 65.8500 mm): Track [HV_40KHZ_CH4] on F.Cu, length 0.0707 mm
+[shorting_items]: Items shorting two nets (nets HV_40KHZ_CH1 and HV_40KHZ_CH4)
+    Local override; error
+    @(37.3478 mm, 92.9637 mm): Track [HV_40KHZ_CH1] on F.Cu, length 86.9580 mm
+    @(81.0600 mm, 65.8000 mm): Track [HV_40KHZ_CH4] on F.Cu, length 16.0000 mm
+[shorting_items]: Items shorting two nets (nets HV_40KHZ_CH4 and HV_40KHZ_CH6)
+    Local override; error
+    @(81.1100 mm, 92.9637 mm): Track [HV_40KHZ_CH4] on F.Cu, length 27.1137 mm
+    @(81.6861 mm, 82.9261 mm): PTH pad 1 [HV_40KHZ_CH6] of TCT16
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(81.1100 mm, 92.9637 mm): Track [HV_40KHZ_CH4] on F.Cu, length 27.1137 mm
+    @(81.6861 mm, 82.9261 mm): PTH pad 1 [HV_40KHZ_CH6] of TCT16
+[shorting_items]: Items shorting two nets (nets HV_40KHZ_CH1 and HV_40KHZ_CH4)
+    Local override; error
+    @(37.3478 mm, 92.9637 mm): Track [HV_40KHZ_CH1] on F.Cu, length 86.9580 mm
+    @(64.0600 mm, 65.8000 mm): Track [HV_40KHZ_CH4] on F.Cu, length 16.5000 mm
+[shorting_items]: Items shorting two nets (nets HV_40KHZ_CH4 and GND)
+    Local override; error
+    @(81.1100 mm, 92.9637 mm): Track [HV_40KHZ_CH4] on F.Cu, length 27.1137 mm
+    @(81.6861 mm, 72.9261 mm): PTH pad 2 [GND] of TCT16
+[tracks_crossing]: Tracks crossing
+    Rule: netclass 'Default'; error
+    @(64.0600 mm, 65.8000 mm): Track [HV_40KHZ_CH4] on F.Cu, length 16.5000 mm
+    @(54.1100 mm, 92.9637 mm): Track [HV_40KHZ_CH2] on F.Cu, length 44.1637 mm
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(81.1100 mm, 92.9637 mm): Track [HV_40KHZ_CH4] on F.Cu, length 27.1137 mm
+    @(81.6861 mm, 72.9261 mm): PTH pad 2 [GND] of TCT16
+[tracks_crossing]: Tracks crossing
+    Rule: netclass 'Default'; error
+    @(81.1100 mm, 92.9637 mm): Track [HV_40KHZ_CH4] on F.Cu, length 27.1137 mm
+    @(61.7100 mm, 85.7518 mm): Track [HV_40KHZ_CH3] on F.Cu, length 52.5046 mm
+[tracks_crossing]: Tracks crossing
+    Rule: netclass 'Default'; error
+    @(81.1100 mm, 92.9637 mm): Track [HV_40KHZ_CH4] on F.Cu, length 27.1137 mm
+    @(81.0600 mm, 82.8000 mm): Track [HV_40KHZ_CH6] on F.Cu, length 0.6386 mm
+[tracks_crossing]: Tracks crossing
+    Rule: netclass 'Default'; error
+    @(61.7100 mm, 85.7518 mm): Track [HV_40KHZ_CH3] on F.Cu, length 52.5046 mm
+    @(81.6861 mm, 65.7758 mm): Track [HV_40KHZ_CH4] on F.Cu, length 0.6265 mm
+[shorting_items]: Items shorting two nets (nets HV_40KHZ_CH4 and HV_40KHZ_CH6)
+    Local override; error
+    @(81.1100 mm, 92.9637 mm): Track [HV_40KHZ_CH4] on F.Cu, length 27.1137 mm
+    @(65.0600 mm, 82.8000 mm): Track [HV_40KHZ_CH6] on F.Cu, length 16.0000 mm
+[tracks_crossing]: Tracks crossing
+    Rule: netclass 'Default'; error
+    @(37.3478 mm, 92.9637 mm): Track [HV_40KHZ_CH1] on F.Cu, length 86.9580 mm
+    @(65.0600 mm, 65.8000 mm): Track [HV_40KHZ_CH4] on F.Cu, length 0.5248 mm
+[tracks_crossing]: Tracks crossing
+    Rule: netclass 'Default'; error
+    @(64.0600 mm, 82.8000 mm): Track [HV_40KHZ_CH6] on F.Cu, length 0.4922 mm
+    @(61.7100 mm, 85.7518 mm): Track [HV_40KHZ_CH3] on F.Cu, length 52.5046 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0006 mm)
+    Rule: netclass 'Default'; error
+    @(61.7100 mm, 85.7518 mm): Track [HV_40KHZ_CH3] on F.Cu, length 52.5046 mm
+    @(47.5600 mm, 82.8000 mm): Track [HV_40KHZ_CH6] on F.Cu, length 16.5000 mm
+[shorting_items]: Items shorting two nets (nets HV_40KHZ_CH3 and HV_40KHZ_CH6)
+    Local override; error
+    @(61.7100 mm, 85.7518 mm): Track [HV_40KHZ_CH3] on F.Cu, length 52.5046 mm
+    @(64.5358 mm, 82.9261 mm): PTH pad 1 [HV_40KHZ_CH6] of TCT12
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(61.7100 mm, 85.7518 mm): Track [HV_40KHZ_CH3] on F.Cu, length 52.5046 mm
+    @(64.5358 mm, 82.9261 mm): PTH pad 1 [HV_40KHZ_CH6] of TCT12
+[shorting_items]: Items shorting two nets (nets HV_40KHZ_CH3 and HV_40KHZ_CH4)
+    Local override; error
+    @(61.7100 mm, 85.7518 mm): Track [HV_40KHZ_CH3] on F.Cu, length 52.5046 mm
+    @(81.6861 mm, 65.7758 mm): PTH pad 1 [HV_40KHZ_CH4] of TCT15
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(61.7100 mm, 85.7518 mm): Track [HV_40KHZ_CH3] on F.Cu, length 52.5046 mm
+    @(81.6861 mm, 65.7758 mm): PTH pad 1 [HV_40KHZ_CH4] of TCT15
+[tracks_crossing]: Tracks crossing
+    Rule: netclass 'Default'; error
+    @(61.7100 mm, 85.7518 mm): Track [HV_40KHZ_CH3] on F.Cu, length 52.5046 mm
+    @(64.5358 mm, 82.9261 mm): Track [HV_40KHZ_CH6] on F.Cu, length 0.5392 mm
+[shorting_items]: Items shorting two nets (nets HV_40KHZ_CH3 and HV_40KHZ_CH6)
+    Local override; error
+    @(61.7100 mm, 85.7518 mm): Track [HV_40KHZ_CH3] on F.Cu, length 52.5046 mm
+    @(65.0600 mm, 82.8000 mm): Track [HV_40KHZ_CH6] on F.Cu, length 16.0000 mm
+[tracks_crossing]: Tracks crossing
+    Rule: netclass 'Default'; error
+    @(47.0600 mm, 82.8000 mm): Track [HV_40KHZ_CH6] on F.Cu, length 0.3490 mm
+    @(37.3478 mm, 92.9637 mm): Track [HV_40KHZ_CH1] on F.Cu, length 86.9580 mm
+[tracks_crossing]: Tracks crossing
+    Rule: netclass 'Default'; error
+    @(37.3478 mm, 92.9637 mm): Track [HV_40KHZ_CH1] on F.Cu, length 86.9580 mm
+    @(54.1100 mm, 92.9637 mm): Track [HV_40KHZ_CH2] on F.Cu, length 44.1637 mm
+[tracks_crossing]: Tracks crossing
+    Rule: netclass 'Default'; error
+    @(47.5600 mm, 82.8000 mm): Track [HV_40KHZ_CH6] on F.Cu, length 16.5000 mm
+    @(54.1100 mm, 92.9637 mm): Track [HV_40KHZ_CH2] on F.Cu, length 44.1637 mm
+[tracks_crossing]: Tracks crossing
+    Rule: netclass 'Default'; error
+    @(37.3478 mm, 92.9637 mm): Track [HV_40KHZ_CH1] on F.Cu, length 86.9580 mm
+    @(47.3855 mm, 82.9261 mm): Track [HV_40KHZ_CH6] on F.Cu, length 0.2153 mm
+[shorting_items]: Items shorting two nets (nets HV_40KHZ_CH1 and HV_40KHZ_CH6)
+    Local override; error
+    @(37.3478 mm, 92.9637 mm): Track [HV_40KHZ_CH1] on F.Cu, length 86.9580 mm
+    @(47.3855 mm, 82.9261 mm): PTH pad 1 [HV_40KHZ_CH6] of TCT8
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(37.3478 mm, 92.9637 mm): Track [HV_40KHZ_CH1] on F.Cu, length 86.9580 mm
+    @(47.3855 mm, 82.9261 mm): PTH pad 1 [HV_40KHZ_CH6] of TCT8
+[shorting_items]: Items shorting two nets (nets HV_40KHZ_CH1 and HV_40KHZ_CH6)
+    Local override; error
+    @(37.3478 mm, 92.9637 mm): Track [HV_40KHZ_CH1] on F.Cu, length 86.9580 mm
+    @(47.5600 mm, 82.8000 mm): Track [HV_40KHZ_CH6] on F.Cu, length 16.5000 mm
+[shorting_items]: Items shorting two nets (nets HV_40KHZ_CH1 and HV_40KHZ_CH2)
+    Local override; error
+    @(37.3478 mm, 92.9637 mm): Track [HV_40KHZ_CH1] on F.Cu, length 86.9580 mm
+    @(81.0600 mm, 48.8000 mm): Track [HV_40KHZ_CH2] on F.Cu, length 16.0000 mm
+[shorting_items]: Items shorting two nets (nets HV_40KHZ_CH1 and HV_40KHZ_CH2)
+    Local override; error
+    @(37.3478 mm, 92.9637 mm): Track [HV_40KHZ_CH1] on F.Cu, length 86.9580 mm
+    @(81.6861 mm, 48.6255 mm): Track [HV_40KHZ_CH2] on F.Cu, length 0.6499 mm
+[shorting_items]: Items shorting two nets (nets HV_40KHZ_CH1 and HV_40KHZ_CH6)
+    Local override; error
+    @(37.3478 mm, 92.9637 mm): Track [HV_40KHZ_CH1] on F.Cu, length 86.9580 mm
+    @(30.5600 mm, 82.8000 mm): Track [HV_40KHZ_CH6] on F.Cu, length 16.5000 mm
+[shorting_items]: Items shorting two nets (nets HV_40KHZ_CH1 and HV_40KHZ_CH2)
+    Local override; error
+    @(37.3478 mm, 92.9637 mm): Track [HV_40KHZ_CH1] on F.Cu, length 86.9580 mm
+    @(81.6861 mm, 48.6255 mm): PTH pad 1 [HV_40KHZ_CH2] of TCT14
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(37.3478 mm, 92.9637 mm): Track [HV_40KHZ_CH1] on F.Cu, length 86.9580 mm
+    @(81.6861 mm, 48.6255 mm): PTH pad 1 [HV_40KHZ_CH2] of TCT14
+[shorting_items]: Items shorting two nets (nets HV_40KHZ_CH1 and HV_40KHZ_CH4)
+    Local override; error
+    @(37.3478 mm, 92.9637 mm): Track [HV_40KHZ_CH1] on F.Cu, length 86.9580 mm
+    @(64.5358 mm, 65.7758 mm): PTH pad 1 [HV_40KHZ_CH4] of TCT11
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(37.3478 mm, 92.9637 mm): Track [HV_40KHZ_CH1] on F.Cu, length 86.9580 mm
+    @(64.5358 mm, 65.7758 mm): PTH pad 1 [HV_40KHZ_CH4] of TCT11
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(81.1100 mm, 92.9637 mm): Track [HV_40KHZ_CH4] on F.Cu, length 27.1137 mm
+    @(81.6861 mm, 72.9261 mm): PTH pad 2 [GND] of TCT16
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(81.1100 mm, 92.9637 mm): Track [HV_40KHZ_CH4] on F.Cu, length 27.1137 mm
+    @(81.6861 mm, 82.9261 mm): PTH pad 1 [HV_40KHZ_CH6] of TCT16
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(61.7100 mm, 85.7518 mm): Track [HV_40KHZ_CH3] on F.Cu, length 52.5046 mm
+    @(81.6861 mm, 65.7758 mm): PTH pad 1 [HV_40KHZ_CH4] of TCT15
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(61.7100 mm, 85.7518 mm): Track [HV_40KHZ_CH3] on F.Cu, length 52.5046 mm
+    @(64.5358 mm, 82.9261 mm): PTH pad 1 [HV_40KHZ_CH6] of TCT12
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(37.3478 mm, 92.9637 mm): Track [HV_40KHZ_CH1] on F.Cu, length 86.9580 mm
+    @(81.6861 mm, 48.6255 mm): PTH pad 1 [HV_40KHZ_CH2] of TCT14
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(37.3478 mm, 92.9637 mm): Track [HV_40KHZ_CH1] on F.Cu, length 86.9580 mm
+    @(64.5358 mm, 65.7758 mm): PTH pad 1 [HV_40KHZ_CH4] of TCT11
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(37.3478 mm, 92.9637 mm): Track [HV_40KHZ_CH1] on F.Cu, length 86.9580 mm
+    @(47.3855 mm, 82.9261 mm): PTH pad 1 [HV_40KHZ_CH6] of TCT8
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

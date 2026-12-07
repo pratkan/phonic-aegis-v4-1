@@ -1,0 +1,39 @@
+{
+  "component_count": 99,
+  "floating_passives": [],
+  "rdmp_pin_nets": {
+    "R_DMP1": {
+      "2": "HV_40KHZ_CH0",
+      "1": "LC_BLK_0"
+    },
+    "R_DMP2": {
+      "2": "HV_40KHZ_CH1",
+      "1": "LC_BLK_1"
+    },
+    "R_DMP3": {
+      "2": "HV_40KHZ_CH2",
+      "1": "LC_BLK_2"
+    },
+    "R_DMP4": {
+      "2": "HV_40KHZ_CH3",
+      "1": "LC_BLK_3"
+    },
+    "R_DMP5": {
+      "2": "HV_40KHZ_CH4",
+      "1": "LC_BLK_4"
+    },
+    "R_DMP6": {
+      "2": "HV_40KHZ_CH5",
+      "1": "LC_BLK_5"
+    },
+    "R_DMP7": {
+      "2": "HV_40KHZ_CH6",
+      "1": "LC_BLK_6"
+    },
+    "R_DMP8": {
+      "2": "HV_40KHZ_CH7",
+      "1": "LC_BLK_7"
+    }
+  },
+  "status": "PASS"
+}

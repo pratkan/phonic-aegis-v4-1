@@ -1,0 +1,228 @@
+WARNING: KICAD10_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/<frozen importlib._bootstrap_external>:883=>/mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/<frozen importlib._bootstrap>:241]
+WARNING: KICAD_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/<frozen importlib._bootstrap_external>:883=>/mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/<frozen importlib._bootstrap>:241]
+WARNING: KICAD6_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/<frozen importlib._bootstrap_external>:883=>/mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/<frozen importlib._bootstrap>:241]
+WARNING: KICAD7_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/<frozen importlib._bootstrap_external>:883=>/mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/<frozen importlib._bootstrap>:241]
+WARNING: KICAD9_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/<frozen importlib._bootstrap_external>:883=>/mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/<frozen importlib._bootstrap>:241]
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: Missing tag on Barrel_Jack instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:29.
+WARNING: Random tag KlzlV49IIe generated for Barrel_Jack.
+WARNING: Missing tag on Conn_01x04 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:34.
+WARNING: Random tag 7zn9vPXrdy generated for Conn_01x04.
+WARNING: Missing tag on C instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:24.
+WARNING: Random tag d5DNckFzFc generated for C.
+WARNING: Missing tag on C instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:25.
+WARNING: Random tag ySzPhCIlZm generated for C.
+WARNING: Missing tag on C instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:24.
+WARNING: Random tag YTXnUDyv_F generated for C.
+WARNING: Missing tag on C instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:25.
+WARNING: Random tag jYr3jREg2H generated for C.
+WARNING: Missing tag on Conn_01x22 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:40.
+WARNING: Random tag y87Nnhql5Z generated for Conn_01x22.
+WARNING: Missing tag on Conn_01x22 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:42.
+WARNING: Random tag jnyGPYpqv4 generated for Conn_01x22.
+WARNING: Missing tag on C instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:24.
+WARNING: Random tag YlY7Fqyuz7 generated for C.
+WARNING: Missing tag on C instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:25.
+WARNING: Random tag NQ6uDiluxA generated for C.
+WARNING: Missing tag on R instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:82.
+WARNING: Random tag swJKWofFxu generated for R.
+WARNING: Missing tag on R instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:82.
+WARNING: Random tag xELzl15N_B generated for R.
+WARNING: Missing tag on R instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:82.
+WARNING: Random tag zMrW3ttgYC generated for R.
+WARNING: Missing tag on Conn_01x04 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:85.
+WARNING: Random tag uKFfnmCKD_ generated for Conn_01x04.
+WARNING: Missing tag on MCP6002-xSN instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:87.
+WARNING: Random tag IJCugHyyn_ generated for MCP6002-xSN.
+WARNING: Missing tag on C instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:24.
+WARNING: Random tag zqeWFXnmJa generated for C.
+WARNING: Missing tag on C instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:25.
+WARNING: Random tag 1Q1OdCk4lS generated for C.
+WARNING: Missing tag on R instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:93.
+WARNING: Random tag 2WE7divUS0 generated for R.
+WARNING: Missing tag on R instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:93.
+WARNING: Random tag 4fbQSI6o7x generated for R.
+WARNING: Missing tag on C instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:98.
+WARNING: Random tag przqcoMV6Y generated for C.
+WARNING: Missing tag on C instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:98.
+WARNING: Random tag mwaMfZT8e1 generated for C.
+WARNING: Missing tag on R instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:103.
+WARNING: Random tag J76H6MZONg generated for R.
+WARNING: Missing tag on R instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:103.
+WARNING: Random tag v1oc5ygDUZ generated for R.
+WARNING: Missing tag on R instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:104.
+WARNING: Random tag 5zc8sYu9x_ generated for R.
+WARNING: Missing tag on R instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:104.
+WARNING: Random tag vm6UFZbfu9 generated for R.
+WARNING: Missing tag on Conn_01x10 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:111.
+WARNING: Random tag na0KMtmsc9 generated for Conn_01x10.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:116.
+WARNING: Random tag ferlCHuT_B generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x07 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:120.
+WARNING: Random tag 5decuBCjpc generated for Conn_01x07.
+WARNING: Missing tag on Conn_01x04 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:125.
+WARNING: Random tag i8Wt2SZYMW generated for Conn_01x04.
+WARNING: Missing tag on R instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:128.
+WARNING: Random tag vyWg86D0vB generated for R.
+WARNING: Missing tag on R instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:128.
+WARNING: Random tag P9GHQMNNzo generated for R.
+WARNING: Missing tag on Conn_01x08 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:136.
+WARNING: Random tag _oNPulSdId generated for Conn_01x08.
+WARNING: Missing tag on C instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:24.
+WARNING: Random tag 2Cuk_3YkcI generated for C.
+WARNING: Missing tag on C instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:25.
+WARNING: Random tag p42fFLXwtl generated for C.
+WARNING: Missing tag on R instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:145.
+WARNING: Random tag IHyDz7xZn7 generated for R.
+WARNING: Missing tag on C instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:152.
+WARNING: Random tag mwcJIX4rn3 generated for C.
+WARNING: Missing tag on R instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:153.
+WARNING: Random tag DcOH9676a7 generated for R.
+WARNING: Missing tag on L instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:154.
+WARNING: Random tag E2LI2oTfdN generated for L.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag Zrcfs8st_r generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag AqX5DDBbpa generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag 44l2hvcI7V generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag 8N0QlbziPM generated for Conn_01x02.
+WARNING: Missing tag on R instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:145.
+WARNING: Random tag 8G6_NPCBsp generated for R.
+WARNING: Missing tag on C instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:152.
+WARNING: Random tag whzDb9JsLS generated for C.
+WARNING: Missing tag on R instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:153.
+WARNING: Random tag 1dfSvhjtCr generated for R.
+WARNING: Missing tag on L instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:154.
+WARNING: Random tag 8Lo4chvN1N generated for L.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag rrI7ja_1jX generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag zaKiDxjcTo generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag J2ouoC7n9Y generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag NfTpZf3v6q generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x08 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:136.
+WARNING: Random tag LSsUvG1MWX generated for Conn_01x08.
+WARNING: Missing tag on C instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:24.
+WARNING: Random tag KxKRK4EdB_ generated for C.
+WARNING: Missing tag on C instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:25.
+WARNING: Random tag C6lDzDAhEA generated for C.
+WARNING: Missing tag on R instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:145.
+WARNING: Random tag dILH4rrmke generated for R.
+WARNING: Missing tag on C instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:152.
+WARNING: Random tag FkA2e13M9Z generated for C.
+WARNING: Missing tag on R instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:153.
+WARNING: Random tag 1OTVbS_PA2 generated for R.
+WARNING: Missing tag on L instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:154.
+WARNING: Random tag dldjidA0t_ generated for L.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag Bi0Zc1yOz6 generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag 20ilKbG_h5 generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag TcdBgJF_qW generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag ae01wMNNYh generated for Conn_01x02.
+WARNING: Missing tag on R instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:145.
+WARNING: Random tag A0_NnnwMRl generated for R.
+WARNING: Missing tag on C instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:152.
+WARNING: Random tag 836KE45b3V generated for C.
+WARNING: Missing tag on R instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:153.
+WARNING: Random tag e87oOu1BgQ generated for R.
+WARNING: Missing tag on L instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:154.
+WARNING: Random tag mWLczVTGGW generated for L.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag l5yzUUPurE generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag 4mMJFxcqlu generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag 2fuQjFsQXt generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag 4O4dFrxMrf generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x08 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:136.
+WARNING: Random tag Ev7PGWo6eL generated for Conn_01x08.
+WARNING: Missing tag on C instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:24.
+WARNING: Random tag Dq5_vHXRvp generated for C.
+WARNING: Missing tag on C instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:25.
+WARNING: Random tag SOkY9c95y0 generated for C.
+WARNING: Missing tag on R instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:145.
+WARNING: Random tag u2GL8DvMYc generated for R.
+WARNING: Missing tag on C instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:152.
+WARNING: Random tag OCmrTtUPHH generated for C.
+WARNING: Missing tag on R instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:153.
+WARNING: Random tag PBSnmhX1_G generated for R.
+WARNING: Missing tag on L instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:154.
+WARNING: Random tag zYwL6_EvuB generated for L.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag 2FBfmcx9MN generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag Y2ylPAJzKx generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag Haa5FsEjG9 generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag bfrREacsm_ generated for Conn_01x02.
+WARNING: Missing tag on R instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:145.
+WARNING: Random tag CSlj3ldMBj generated for R.
+WARNING: Missing tag on C instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:152.
+WARNING: Random tag MD6cQsu6Je generated for C.
+WARNING: Missing tag on R instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:153.
+WARNING: Random tag uPtVzhjfeW generated for R.
+WARNING: Missing tag on L instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:154.
+WARNING: Random tag 1tlD8NQc4V generated for L.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag PGYkd_S9y8 generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag rYnxwkHUE_ generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag qsv_m56ZZC generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag 2yNNK2ACX7 generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x08 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:136.
+WARNING: Random tag mZA72M_8Jy generated for Conn_01x08.
+WARNING: Missing tag on C instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:24.
+WARNING: Random tag ZMIB_maOy1 generated for C.
+WARNING: Missing tag on C instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:25.
+WARNING: Random tag N49YaLOOPl generated for C.
+WARNING: Missing tag on R instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:145.
+WARNING: Random tag oWKLk5rRzl generated for R.
+WARNING: Missing tag on C instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:152.
+WARNING: Random tag Uk52Mb2uTX generated for C.
+WARNING: Missing tag on R instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:153.
+WARNING: Random tag vfhl5mTo1S generated for R.
+WARNING: Missing tag on L instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:154.
+WARNING: Random tag NgUcTGcQRQ generated for L.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag PIHYdUayIN generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag VD87l2usIR generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag Z3euTBfHUh generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag oxewJATZsX generated for Conn_01x02.
+WARNING: Missing tag on R instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:145.
+WARNING: Random tag yXzcD8R62C generated for R.
+WARNING: Missing tag on C instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:152.
+WARNING: Random tag 87a2oaMl4J generated for C.
+WARNING: Missing tag on R instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:153.
+WARNING: Random tag 1VEFaK_RIA generated for R.
+WARNING: Missing tag on L instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:154.
+WARNING: Random tag NVmPCfr5b4 generated for L.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag nt4PY0WLnK generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag oldE29Wf6x generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag SrUq7id5Pt generated for Conn_01x02.
+WARNING: Missing tag on Conn_01x02 instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/aegis_circuit.py:162.
+WARNING: Random tag cNpno7369o generated for Conn_01x02.
+WARNING: Missing tag on  instantiated at /mnt/d/CORTICAL EXOSLEEVE/CORTICAL EXOSLEEVE/phonic_aegis_v4_1/<frozen importlib._bootstrap>:241.
+INFO: 220 warnings found while generating netlist.
+INFO: 0 errors found while generating netlist.
+

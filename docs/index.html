@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Phonic Aegis v4.1 — Hardware & Acoustic Verification Portal</title>
+<style>
+  :root {
+    --bg:#0b1120; --panel:#111827; --alt:#1e293b; --border:#334155;
+    --text:#f1f5f9; --muted:#94a3b8; --accent:#38bdf8; --green:#22c55e;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:'Segoe UI',system-ui,sans-serif; background:var(--bg); color:var(--text); }
+  header {
+    display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center;
+    padding:16px 24px; background:var(--panel); border-bottom:1px solid var(--border); gap:12px;
+  }
+  header h1 { margin:0; font-size:1.25rem; }
+  header .sub { color:var(--muted); font-size:0.85rem; }
+  .badges { display:flex; gap:8px; flex-wrap:wrap; }
+  .badge { padding:4px 10px; border-radius:999px; font-size:0.78rem; font-weight:600; background:rgba(34,197,94,0.15); color:#4ade80; border:1px solid rgba(34,197,94,0.4); }
+  .badge.info { background:rgba(56,189,248,0.15); color:#7dd3fc; border-color:rgba(56,189,248,0.4); }
+  nav.tabs { display:flex; gap:6px; padding:10px 24px 0; background:var(--panel); border-bottom:1px solid var(--border); }
+  nav.tabs button {
+    background:transparent; color:var(--muted); border:none; border-bottom:2px solid transparent;
+    padding:10px 16px; cursor:pointer; font-weight:600; font-size:0.9rem;
+  }
+  nav.tabs button.active { color:var(--accent); border-bottom-color:var(--accent); }
+  main { max-width:1360px; margin:0 auto; padding:20px 24px 48px; }
+  .tab-pane { display:none; }
+  .tab-pane.active { display:block; }
+  .kpi-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; margin-bottom:18px; }
+  .kpi { background:var(--panel); border:1px solid var(--border); border-radius:10px; padding:14px 16px; }
+  .kpi .lbl { font-size:0.75rem; text-transform:uppercase; color:var(--muted); }
+  .kpi .val { font-size:1.25rem; font-weight:700; margin-top:4px; }
+  .kpi .val.good { color:var(--green); }
+  .toolbar { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px; }
+  .btn {
+    background:var(--alt); color:var(--text); border:1px solid var(--border);
+    padding:7px 14px; border-radius:7px; cursor:pointer; font-size:0.85rem; text-decoration:none; font-weight:600;
+  }
+  .btn:hover, .btn.active { border-color:var(--accent); color:var(--accent); }
+  .svg-stage {
+    width:100%; height:68vh; min-height:440px; background:#050a14; border:1px solid var(--border);
+    border-radius:10px; overflow:hidden; cursor:grab; display:flex; align-items:center; justify-content:center;
+  }
+  .svg-stage.light { background:#f8fafc; }
+  .svg-stage img { max-width:92%; max-height:92%; user-select:none; pointer-events:none; transition:transform 0.06s linear; }
+  iframe.sim-frame { width:100%; height:78vh; min-height:600px; border:1px solid var(--border); border-radius:10px; }
+  .card { background:var(--panel); border:1px solid var(--border); border-radius:10px; padding:18px 20px; margin-bottom:20px; overflow-x:auto; }
+  .card h2 { margin:0 0 12px; font-size:1.05rem; color:var(--accent); }
+  table { width:100%; border-collapse:collapse; font-size:0.88rem; }
+  th, td { text-align:left; padding:9px 12px; border-bottom:1px solid var(--border); }
+  th { color:var(--muted); font-size:0.78rem; text-transform:uppercase; }
+  td.good { color:#4ade80; font-weight:600; }
+  code.sha { font-size:0.75rem; color:var(--muted); word-break:break-all; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Phonic Aegis v4.1 &mdash; Hardware &amp; Acoustic Verification Portal</h1>
+    <div class="sub">151.63 &times; 168.01 mm 2-Layer PCB &middot; 32&times; TCT40-16T (8-Ch &times; 4) &middot; Generated 2026-12-07</div>
+  </div>
+  <div class="badges">
+    <span class="badge">DRC: PASS (0 Violations)</span>
+    <span class="badge">ERC: PASS (0 Errors, 0 Warnings)</span>
+    <span class="badge info">40 kHz Phased Array</span>
+    <a class="btn" href="assets/schematic.pdf" target="_blank">Schematic PDF</a>
+  </div>
+</header>
+
+<nav class="tabs">
+  <button class="active" onclick="openTab('pcb', this)">1. PCB Layout Viewer</button>
+  <button onclick="openTab('sim', this)">2. 3D Acoustic Beam Simulator</button>
+  <button onclick="openTab('dvpr', this)">3. DVPR &amp; Release Manifest</button>
+</nav>
+
+<main>
+  <section id="tab-pcb" class="tab-pane active">
+    <div class="kpi-grid">
+      <div class="kpi"><div class="lbl">DRC Violations</div><div class="val good">0</div></div>
+      <div class="kpi"><div class="lbl">Unconnected Pads</div><div class="val good">0</div></div>
+      <div class="kpi"><div class="lbl">BOM Placements</div><div class="val">99 (21 lines)</div></div>
+      <div class="kpi"><div class="lbl">Axial Peak SPL</div><div class="val good">141.47 dB</div></div>
+    </div>
+    <div class="toolbar">
+      <button id="btn-top" class="btn active" onclick="setSide('top')">Top Copper (F.Cu)</button>
+      <button id="btn-bot" class="btn" onclick="setSide('bot')">Bottom Copper (B.Cu)</button>
+      <button class="btn" onclick="zoom(1.25)">Zoom +</button>
+      <button class="btn" onclick="zoom(0.8)">Zoom &minus;</button>
+      <button class="btn" onclick="resetView()">Reset</button>
+      <button class="btn" onclick="document.getElementById('stage').classList.toggle('light')">Invert BG</button>
+    </div>
+    <div id="stage" class="svg-stage">
+      <img id="pcb-img" src="assets/pcb_top.svg" alt="PCB Layout" />
+    </div>
+  </section>
+
+  <section id="tab-sim" class="tab-pane">
+    <div class="toolbar">
+      <a class="btn" href="acoustic_sim.html" target="_blank">Open Fullscreen Simulator &nearr;</a>
+    </div>
+    <iframe class="sim-frame" src="acoustic_sim.html" title="3D Acoustic Simulator"></iframe>
+  </section>
+
+  <section id="tab-dvpr" class="tab-pane">
+    <div class="card">
+      <h2>40 kHz Beam Steering &amp; Grating-Lobe Scorecard (Z = 150 mm)</h2>
+      <table>
+        <thead><tr><th>Target</th><th>8-Ch Peak</th><th>8-Ch SPL</th><th>-3 dB HPBW</th><th>Peak Side/Grating Lobe</th><th>32-Ch Ideal SPL</th></tr></thead>
+        <tbody><tr><td><strong>0.0&deg;</strong></td><td>-4.5&deg;</td><td class='good'>139.62 dB</td><td>14.0&deg;</td><td>0.86 dB (@ 18.0&deg;)</td><td>147.00 dB</td></tr>
+<tr><td><strong>10.0&deg;</strong></td><td>10.5&deg;</td><td class='good'>139.93 dB</td><td>10.5&deg;</td><td>1.91 dB (@ -14.0&deg;)</td><td>146.41 dB</td></tr>
+<tr><td><strong>15.0&deg;</strong></td><td>14.5&deg;</td><td class='good'>141.88 dB</td><td>10.0&deg;</td><td>-0.06 dB (@ -15.0&deg;)</td><td>145.62 dB</td></tr>
+<tr><td><strong>20.0&deg;</strong></td><td>20.5&deg;</td><td class='good'>140.26 dB</td><td>4.5&deg;</td><td>1.57 dB (@ 14.0&deg;)</td><td>144.36 dB</td></tr>
+<tr><td><strong>30.0&deg;</strong></td><td>31.0&deg;</td><td class='good'>133.81 dB</td><td>4.5&deg;</td><td>6.81 dB (@ 17.5&deg;)</td><td>140.05 dB</td></tr>
+</tbody>
+      </table>
+    </div>
+    <div class="card">
+      <h2>Manufacturing Release Package (SHA-256 Verified)</h2>
+      <table>
+        <thead><tr><th>Artifact</th><th>Size</th><th>SHA-256 Digest</th></tr></thead>
+        <tbody><tr><td><code>_raw_exports\kicad_pos_raw.csv</code></td><td>7.4 KB</td><td><code class='sha'>96d7e3fd5ef3394e3de726d0da925ddea186befe6cbe193fd9cd07668fbabddf</code></td></tr>
+<tr><td><code>_raw_exports\sch_bom_raw.csv</code></td><td>6.8 KB</td><td><code class='sha'>36d54f5544e6f373568908840d534510e1dafaa3c1a015788cc802d30a15c184</code></td></tr>
+<tr><td><code>_raw_gerbers\phonic_aegis_v4_1-B_Cu.gbl</code></td><td>380.1 KB</td><td><code class='sha'>643319ed9420674584cb7eb6afe61af4802dae3e86790c18dcf3432f7b352521</code></td></tr>
+<tr><td><code>_raw_gerbers\phonic_aegis_v4_1-B_Mask.gbs</code></td><td>8.6 KB</td><td><code class='sha'>d9cea3a37edb070e367d365b6cb7ce6928d51095383ea769933df1b5dafad9ba</code></td></tr>
+<tr><td><code>_raw_gerbers\phonic_aegis_v4_1-B_Paste.gbp</code></td><td>0.5 KB</td><td><code class='sha'>19ff8a3a87c471ef9ce63a3f63c1a1a9c5c814989700867f5d579dfcffb502b7</code></td></tr>
+<tr><td><code>_raw_gerbers\phonic_aegis_v4_1-B_Silkscreen.gbo</code></td><td>8.6 KB</td><td><code class='sha'>ee9300593f68c253853651d8113d196bc9fd79c0f1dda2b5bd50219c24761c3f</code></td></tr>
+<tr><td><code>_raw_gerbers\phonic_aegis_v4_1-Edge_Cuts.gm1</code></td><td>0.7 KB</td><td><code class='sha'>0baba2b82cbfe9eaf35b1543d6466ed9001851c58e615b36f9d37a43b9ce8ec4</code></td></tr>
+<tr><td><code>_raw_gerbers\phonic_aegis_v4_1-F_Cu.gtl</code></td><td>56.6 KB</td><td><code class='sha'>b9b3fea315061e0404674e8de1fbf6a14f2a2697cb5033718edc9a1ef287b2aa</code></td></tr>
+<tr><td><code>_raw_gerbers\phonic_aegis_v4_1-F_Mask.gts</code></td><td>13.4 KB</td><td><code class='sha'>d148759e2ac7d73b6a10255d02fc9f7e4f0800e00b045ee3c2ef31704be45b84</code></td></tr>
+<tr><td><code>_raw_gerbers\phonic_aegis_v4_1-F_Paste.gtp</code></td><td>5.7 KB</td><td><code class='sha'>c22854213e655ce836031fc6e1a4d1cb5675abb035e555b2cc17c7aeea6a5c97</code></td></tr>
+<tr><td><code>_raw_gerbers\phonic_aegis_v4_1-F_Silkscreen.gto</code></td><td>261.3 KB</td><td><code class='sha'>358e780c200d63207c24d45b54c488caf31bfa9019e4dfecb7b8444628bf5c9b</code></td></tr>
+<tr><td><code>_raw_gerbers\phonic_aegis_v4_1-job.gbrjob</code></td><td>2.8 KB</td><td><code class='sha'>261b1c9ffb4e9d7af0d2b07eb53187f6463f2986c30ee218e65d0a6e9f84330b</code></td></tr>
+<tr><td><code>_raw_gerbers\phonic_aegis_v4_1-NPTH-drl_map.pdf</code></td><td>3.4 KB</td><td><code class='sha'>6867c4fe27c67af1a7ee7ca1e6acaae573d359b22e23aaa298be87b1572b5f61</code></td></tr>
+<tr><td><code>_raw_gerbers\phonic_aegis_v4_1-NPTH.drl</code></td><td>0.3 KB</td><td><code class='sha'>4599d74a673f20b2e1348de544078c20c2e20efafdc07a94985b3574806d9f54</code></td></tr>
+<tr><td><code>_raw_gerbers\phonic_aegis_v4_1-PTH-drl_map.pdf</code></td><td>29.3 KB</td><td><code class='sha'>0b878d6c035cd5ec3d881cd258b19876866ad79a0a2cc5cefdafe8d3202e758d</code></td></tr>
+<tr><td><code>_raw_gerbers\phonic_aegis_v4_1-PTH.drl</code></td><td>5.0 KB</td><td><code class='sha'>a8c05588ffa0bccced105915a531bc3aeef47549e4e8ccdeb78035afb2d163eb</code></td></tr>
+<tr><td><code>DRC_RELEASE_GATE.rpt</code></td><td>0.2 KB</td><td><code class='sha'>112e97feddc7befbc648bdb087ffd5ddd3e6f601a04bbb935a27a50b30b3fe91</code></td></tr>
+<tr><td><code>JLCPCB\phonic_aegis_v4_1_JLCPCB_BOM.csv</code></td><td>1.5 KB</td><td><code class='sha'>a4472ded39c17de99f9cccdae5f5e85c227c7847c364c7efcd1d4923fc880c01</code></td></tr>
+<tr><td><code>JLCPCB\phonic_aegis_v4_1_JLCPCB_CPL.csv</code></td><td>3.8 KB</td><td><code class='sha'>68d20b3b0a29e393cf57c5b9b66133194c9585dd6a08749e045d388c79cc2397</code></td></tr>
+<tr><td><code>JLCPCB\phonic_aegis_v4_1_JLCPCB_Gerbers.zip</code></td><td>140.3 KB</td><td><code class='sha'>b25297b9e043ed616c1c8af96822e7b5269de3773ead66d83e9aec9d8e4334f6</code></td></tr>
+<tr><td><code>PCBWay\phonic_aegis_v4_1_Assembly_Bottom.pdf</code></td><td>74.4 KB</td><td><code class='sha'>52d959810d104f92a534e712dee05457eee0b60b75e2c23ac2ca2f443e70411f</code></td></tr>
+<tr><td><code>PCBWay\phonic_aegis_v4_1_Assembly_Top.pdf</code></td><td>177.3 KB</td><td><code class='sha'>5de037eb84bfdfea0e7151748a9b5900f66e5be21752a61c733305af35c2b334</code></td></tr>
+<tr><td><code>PCBWay\phonic_aegis_v4_1_PCBWay_BOM.csv</code></td><td>1.8 KB</td><td><code class='sha'>508e2c7649e0243b5c87e11618ea8fc40f1b22ff7d49c8924b4c998002ef08a3</code></td></tr>
+<tr><td><code>PCBWay\phonic_aegis_v4_1_PCBWay_Centroid.csv</code></td><td>6.1 KB</td><td><code class='sha'>62ecdb02c9d9a2f3f059a351c08a12d780e3e81967987a22e9f80b1d1e8eafcb</code></td></tr>
+<tr><td><code>PCBWay\phonic_aegis_v4_1_PCBWay_Gerbers.zip</code></td><td>168.1 KB</td><td><code class='sha'>a6ef98ef97b98312ba06df64606a90b7154e15e8288a41f06d9e7225ead96d04</code></td></tr>
+<tr><td><code>phonic_aegis_v4_1.step</code></td><td>3770.8 KB</td><td><code class='sha'>1551ccdf95fa0f9454a4cfada04cf4172921b840fc57f506ae48868b2aab1031</code></td></tr>
+</tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<script>
+  const hasBot = true;
+  let scale = 1, tx = 0, ty = 0, drag = false, sx = 0, sy = 0;
+  function openTab(id, btn) {
+    document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('nav.tabs button').forEach(b => b.classList.remove('active'));
+    document.getElementById('tab-' + id).classList.add('active');
+    btn.classList.add('active');
+  }
+  function apply() {
+    const img = document.getElementById('pcb-img');
+    if (img) img.style.transform = `translate(${tx}px, ${ty}px) scale(${scale})`;
+  }
+  function zoom(f) { scale = Math.min(12, Math.max(0.4, scale * f)); apply(); }
+  function resetView() { scale = 1; tx = 0; ty = 0; apply(); }
+  function setSide(side) {
+    const img = document.getElementById('pcb-img');
+    if (!img) return;
+    document.getElementById('btn-top').classList.toggle('active', side === 'top');
+    document.getElementById('btn-bot').classList.toggle('active', side === 'bot');
+    img.src = (side === 'bot' && hasBot) ? 'assets/pcb_bottom.svg' : 'assets/pcb_top.svg';
+    resetView();
+  }
+  const st = document.getElementById('stage');
+  if (st) {
+    st.addEventListener('wheel', e => { e.preventDefault(); zoom(e.deltaY < 0 ? 1.15 : 0.87); }, {passive:false});
+    st.addEventListener('mousedown', e => { drag = true; sx = e.clientX - tx; sy = e.clientY - ty; });
+    window.addEventListener('mouseup', () => drag = false);
+    window.addEventListener('mousemove', e => { if (drag) { tx = e.clientX - sx; ty = e.clientY - sy; apply(); } });
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,490 @@
+{
+  "frequency_hz": 40000.0,
+  "wavelength_mm": 8.58,
+  "piston_diameter_mm": 16.0,
+  "pcb_centroid_mm": [
+    90.261,
+    -52.201
+  ],
+  "geometry": {
+    "count": 32,
+    "cols": 8,
+    "rows": 4,
+    "pitch_x_mm": 17.15,
+    "pitch_y_mm": 17.15,
+    "pitch_x_lambda": 1.999,
+    "pitch_y_lambda": 1.999,
+    "aperture_x_mm": 120.06,
+    "aperture_y_mm": 51.46,
+    "channels": {
+      "CH0": [
+        "TCT1",
+        "TCT5",
+        "TCT9",
+        "TCT13"
+      ],
+      "CH1": [
+        "TCT17",
+        "TCT21",
+        "TCT25",
+        "TCT29"
+      ],
+      "CH2": [
+        "TCT2",
+        "TCT6",
+        "TCT10",
+        "TCT14"
+      ],
+      "CH3": [
+        "TCT18",
+        "TCT22",
+        "TCT26",
+        "TCT30"
+      ],
+      "CH4": [
+        "TCT3",
+        "TCT7",
+        "TCT11",
+        "TCT15"
+      ],
+      "CH5": [
+        "TCT19",
+        "TCT23",
+        "TCT27",
+        "TCT31"
+      ],
+      "CH6": [
+        "TCT4",
+        "TCT8",
+        "TCT12",
+        "TCT16"
+      ],
+      "CH7": [
+        "TCT20",
+        "TCT24",
+        "TCT28",
+        "TCT32"
+      ]
+    }
+  },
+  "peak_axial": {
+    "z_mm": 100,
+    "spl_db": 141.47
+  },
+  "sweep_grouped_8ch": [
+    {
+      "target_deg": 0.0,
+      "actual_peak_deg": -4.5,
+      "squint_deg": -4.5,
+      "peak_spl_db": 139.62,
+      "hpbw_deg": 14.0,
+      "psll_db": 0.86,
+      "highest_lobe_deg": 18.0
+    },
+    {
+      "target_deg": 10.0,
+      "actual_peak_deg": 10.5,
+      "squint_deg": 0.5,
+      "peak_spl_db": 139.93,
+      "hpbw_deg": 10.5,
+      "psll_db": 1.91,
+      "highest_lobe_deg": -14.0
+    },
+    {
+      "target_deg": 15.0,
+      "actual_peak_deg": 14.5,
+      "squint_deg": -0.5,
+      "peak_spl_db": 141.88,
+      "hpbw_deg": 10.0,
+      "psll_db": -0.06,
+      "highest_lobe_deg": -15.0
+    },
+    {
+      "target_deg": 20.0,
+      "actual_peak_deg": 20.5,
+      "squint_deg": 0.5,
+      "peak_spl_db": 140.26,
+      "hpbw_deg": 4.5,
+      "psll_db": 1.57,
+      "highest_lobe_deg": 14.0
+    },
+    {
+      "target_deg": 30.0,
+      "actual_peak_deg": 31.0,
+      "squint_deg": 1.0,
+      "peak_spl_db": 133.81,
+      "hpbw_deg": 4.5,
+      "psll_db": 6.81,
+      "highest_lobe_deg": 17.5
+    }
+  ],
+  "sweep_ideal_32ch": [
+    {
+      "target_deg": 0.0,
+      "actual_peak_deg": 0.0,
+      "squint_deg": 0.0,
+      "peak_spl_db": 147.0,
+      "hpbw_deg": 4.0,
+      "psll_db": -5.63,
+      "highest_lobe_deg": -29.0
+    },
+    {
+      "target_deg": 10.0,
+      "actual_peak_deg": 10.0,
+      "squint_deg": 0.0,
+      "peak_spl_db": 146.41,
+      "hpbw_deg": 4.5,
+      "psll_db": -2.25,
+      "highest_lobe_deg": -20.0
+    },
+    {
+      "target_deg": 15.0,
+      "actual_peak_deg": 15.0,
+      "squint_deg": 0.0,
+      "peak_spl_db": 145.62,
+      "hpbw_deg": 4.5,
+      "psll_db": -0.59,
+      "highest_lobe_deg": -15.5
+    },
+    {
+      "target_deg": 20.0,
+      "actual_peak_deg": 20.0,
+      "squint_deg": 0.0,
+      "peak_spl_db": 144.36,
+      "hpbw_deg": 5.0,
+      "psll_db": 0.84,
+      "highest_lobe_deg": -11.0
+    },
+    {
+      "target_deg": 30.0,
+      "actual_peak_deg": 31.5,
+      "squint_deg": 1.5,
+      "peak_spl_db": 140.05,
+      "hpbw_deg": 7.0,
+      "psll_db": 3.38,
+      "highest_lobe_deg": 0.5
+    }
+  ],
+  "transducers": [
+    {
+      "ref": "TCT1",
+      "index": 1,
+      "pcb_x_mm": 30.2352,
+      "pcb_y_mm": -26.4752,
+      "net": "HV_40KHZ_CH0",
+      "channel": 0,
+      "x_mm": -60.026,
+      "y_mm": 25.7254
+    },
+    {
+      "ref": "TCT2",
+      "index": 2,
+      "pcb_x_mm": 30.2352,
+      "pcb_y_mm": -43.6255,
+      "net": "HV_40KHZ_CH2",
+      "channel": 2,
+      "x_mm": -60.026,
+      "y_mm": 8.5751
+    },
+    {
+      "ref": "TCT3",
+      "index": 3,
+      "pcb_x_mm": 30.2352,
+      "pcb_y_mm": -60.7758,
+      "net": "HV_40KHZ_CH4",
+      "channel": 4,
+      "x_mm": -60.026,
+      "y_mm": -8.5752
+    },
+    {
+      "ref": "TCT4",
+      "index": 4,
+      "pcb_x_mm": 30.2352,
+      "pcb_y_mm": -77.9261,
+      "net": "HV_40KHZ_CH6",
+      "channel": 6,
+      "x_mm": -60.026,
+      "y_mm": -25.7255
+    },
+    {
+      "ref": "TCT5",
+      "index": 5,
+      "pcb_x_mm": 47.3855,
+      "pcb_y_mm": -26.4752,
+      "net": "HV_40KHZ_CH0",
+      "channel": 0,
+      "x_mm": -42.8757,
+      "y_mm": 25.7254
+    },
+    {
+      "ref": "TCT6",
+      "index": 6,
+      "pcb_x_mm": 64.5358,
+      "pcb_y_mm": -43.6255,
+      "net": "HV_40KHZ_CH2",
+      "channel": 2,
+      "x_mm": -25.7254,
+      "y_mm": 8.5751
+    },
+    {
+      "ref": "TCT7",
+      "index": 7,
+      "pcb_x_mm": 47.3855,
+      "pcb_y_mm": -60.7758,
+      "net": "HV_40KHZ_CH4",
+      "channel": 4,
+      "x_mm": -42.8757,
+      "y_mm": -8.5752
+    },
+    {
+      "ref": "TCT8",
+      "index": 8,
+      "pcb_x_mm": 47.3855,
+      "pcb_y_mm": -77.9261,
+      "net": "HV_40KHZ_CH6",
+      "channel": 6,
+      "x_mm": -42.8757,
+      "y_mm": -25.7255
+    },
+    {
+      "ref": "TCT9",
+      "index": 9,
+      "pcb_x_mm": 64.5358,
+      "pcb_y_mm": -26.4752,
+      "net": "HV_40KHZ_CH0",
+      "channel": 0,
+      "x_mm": -25.7254,
+      "y_mm": 25.7254
+    },
+    {
+      "ref": "TCT10",
+      "index": 10,
+      "pcb_x_mm": 47.3855,
+      "pcb_y_mm": -43.6255,
+      "net": "HV_40KHZ_CH2",
+      "channel": 2,
+      "x_mm": -42.8757,
+      "y_mm": 8.5751
+    },
+    {
+      "ref": "TCT11",
+      "index": 11,
+      "pcb_x_mm": 64.5358,
+      "pcb_y_mm": -60.7758,
+      "net": "HV_40KHZ_CH4",
+      "channel": 4,
+      "x_mm": -25.7254,
+      "y_mm": -8.5752
+    },
+    {
+      "ref": "TCT12",
+      "index": 12,
+      "pcb_x_mm": 64.5358,
+      "pcb_y_mm": -77.9261,
+      "net": "HV_40KHZ_CH6",
+      "channel": 6,
+      "x_mm": -25.7254,
+      "y_mm": -25.7255
+    },
+    {
+      "ref": "TCT13",
+      "index": 13,
+      "pcb_x_mm": 81.6861,
+      "pcb_y_mm": -26.4752,
+      "net": "HV_40KHZ_CH0",
+      "channel": 0,
+      "x_mm": -8.5751,
+      "y_mm": 25.7254
+    },
+    {
+      "ref": "TCT14",
+      "index": 14,
+      "pcb_x_mm": 81.6861,
+      "pcb_y_mm": -43.6255,
+      "net": "HV_40KHZ_CH2",
+      "channel": 2,
+      "x_mm": -8.5751,
+      "y_mm": 8.5751
+    },
+    {
+      "ref": "TCT15",
+      "index": 15,
+      "pcb_x_mm": 81.6861,
+      "pcb_y_mm": -60.7758,
+      "net": "HV_40KHZ_CH4",
+      "channel": 4,
+      "x_mm": -8.5751,
+      "y_mm": -8.5752
+    },
+    {
+      "ref": "TCT16",
+      "index": 16,
+      "pcb_x_mm": 81.6861,
+      "pcb_y_mm": -77.9261,
+      "net": "HV_40KHZ_CH6",
+      "channel": 6,
+      "x_mm": -8.5751,
+      "y_mm": -25.7255
+    },
+    {
+      "ref": "TCT17",
+      "index": 17,
+      "pcb_x_mm": 98.8364,
+      "pcb_y_mm": -26.4752,
+      "net": "HV_40KHZ_CH1",
+      "channel": 1,
+      "x_mm": 8.5752,
+      "y_mm": 25.7254
+    },
+    {
+      "ref": "TCT18",
+      "index": 18,
+      "pcb_x_mm": 98.8364,
+      "pcb_y_mm": -43.6255,
+      "net": "HV_40KHZ_CH3",
+      "channel": 3,
+      "x_mm": 8.5752,
+      "y_mm": 8.5751
+    },
+    {
+      "ref": "TCT19",
+      "index": 19,
+      "pcb_x_mm": 98.8364,
+      "pcb_y_mm": -60.7758,
+      "net": "HV_40KHZ_CH5",
+      "channel": 5,
+      "x_mm": 8.5752,
+      "y_mm": -8.5752
+    },
+    {
+      "ref": "TCT20",
+      "index": 20,
+      "pcb_x_mm": 98.8364,
+      "pcb_y_mm": -77.9261,
+      "net": "HV_40KHZ_CH7",
+      "channel": 7,
+      "x_mm": 8.5752,
+      "y_mm": -25.7255
+    },
+    {
+      "ref": "TCT21",
+      "index": 21,
+      "pcb_x_mm": 115.9867,
+      "pcb_y_mm": -26.4752,
+      "net": "HV_40KHZ_CH1",
+      "channel": 1,
+      "x_mm": 25.7255,
+      "y_mm": 25.7254
+    },
+    {
+      "ref": "TCT22",
+      "index": 22,
+      "pcb_x_mm": 115.9867,
+      "pcb_y_mm": -43.6255,
+      "net": "HV_40KHZ_CH3",
+      "channel": 3,
+      "x_mm": 25.7255,
+      "y_mm": 8.5751
+    },
+    {
+      "ref": "TCT23",
+      "index": 23,
+      "pcb_x_mm": 133.137,
+      "pcb_y_mm": -60.7758,
+      "net": "HV_40KHZ_CH5",
+      "channel": 5,
+      "x_mm": 42.8758,
+      "y_mm": -8.5752
+    },
+    {
+      "ref": "TCT24",
+      "index": 24,
+      "pcb_x_mm": 115.9867,
+      "pcb_y_mm": -77.9261,
+      "net": "HV_40KHZ_CH7",
+      "channel": 7,
+      "x_mm": 25.7255,
+      "y_mm": -25.7255
+    },
+    {
+      "ref": "TCT25",
+      "index": 25,
+      "pcb_x_mm": 133.137,
+      "pcb_y_mm": -26.4752,
+      "net": "HV_40KHZ_CH1",
+      "channel": 1,
+      "x_mm": 42.8758,
+      "y_mm": 25.7254
+    },
+    {
+      "ref": "TCT26",
+      "index": 26,
+      "pcb_x_mm": 133.137,
+      "pcb_y_mm": -43.6255,
+      "net": "HV_40KHZ_CH3",
+      "channel": 3,
+      "x_mm": 42.8758,
+      "y_mm": 8.5751
+    },
+    {
+      "ref": "TCT27",
+      "index": 27,
+      "pcb_x_mm": 115.9867,
+      "pcb_y_mm": -60.7758,
+      "net": "HV_40KHZ_CH5",
+      "channel": 5,
+      "x_mm": 25.7255,
+      "y_mm": -8.5752
+    },
+    {
+      "ref": "TCT28",
+      "index": 28,
+      "pcb_x_mm": 133.137,
+      "pcb_y_mm": -77.9261,
+      "net": "HV_40KHZ_CH7",
+      "channel": 7,
+      "x_mm": 42.8758,
+      "y_mm": -25.7255
+    },
+    {
+      "ref": "TCT29",
+      "index": 29,
+      "pcb_x_mm": 150.2873,
+      "pcb_y_mm": -26.4752,
+      "net": "HV_40KHZ_CH1",
+      "channel": 1,
+      "x_mm": 60.026,
+      "y_mm": 25.7254
+    },
+    {
+      "ref": "TCT30",
+      "index": 30,
+      "pcb_x_mm": 150.2873,
+      "pcb_y_mm": -43.6255,
+      "net": "HV_40KHZ_CH3",
+      "channel": 3,
+      "x_mm": 60.026,
+      "y_mm": 8.5751
+    },
+    {
+      "ref": "TCT31",
+      "index": 31,
+      "pcb_x_mm": 150.2873,
+      "pcb_y_mm": -60.7758,
+      "net": "HV_40KHZ_CH5",
+      "channel": 5,
+      "x_mm": 60.026,
+      "y_mm": -8.5752
+    },
+    {
+      "ref": "TCT32",
+      "index": 32,
+      "pcb_x_mm": 150.2873,
+      "pcb_y_mm": -77.9261,
+      "net": "HV_40KHZ_CH7",
+      "channel": 7,
+      "x_mm": 60.026,
+      "y_mm": -25.7255
+    }
+  ]
+}

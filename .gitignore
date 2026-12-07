@@ -1,0 +1,19 @@
+# KiCad 9 transient & backup files
+*-backups/
+*.lck
+*-cache.lib
+fp-info-cache
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_prl
+_autosave-*
+
+# Temporary build / raw scratch files
+_raw_*
+*.tmp
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db

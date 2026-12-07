@@ -1,0 +1,63 @@
+name: Phonic Aegis v4.1 Hardware CI/CD
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  verify-and-build:
+    name: KiCad 9 ERC/DRC, Acoustic Sim & Portal Build
+    runs-on: ubuntu-latest
+    container:
+      image: kicad/kicad:9.0
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run KiCad 9 Schematic ERC
+        run: |
+          mkdir -p verification/results docs/assets
+          kicad-cli sch erc --severity-all --exit-code-violations --units mm \
+            --output verification/results/ERC_CLOSED.rpt phonic_aegis_v4_1.kicad_sch
+
+      - name: Run KiCad 9 PCB DRC
+        run: |
+          kicad-cli pcb drc --severity-all --exit-code-violations --units mm \
+            --output verification/results/DRC_FINAL.rpt phonic_aegis_v4_1.kicad_pcb
+
+      - name: Run 3D Acoustic Beamforming Simulator
+        run: python3 verification/acoustic_sim.py
+
+      - name: Export Vectors & Build Hardware Portal
+        run: python3 verification/build_release_portal.py
+
+      - name: Upload GitHub Pages Artifact
+        if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy-pages:
+    name: Deploy to GitHub Pages
+    if: github.ref == 'refs/heads/main'
+    needs: verify-and-build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

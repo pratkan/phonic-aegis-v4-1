@@ -1,0 +1,3890 @@
+(export 
+  (version "D")
+  (design
+    (source "aegis_circuit.py")
+    (date "12/06/2026 04:21 AM")
+    (tool "SKiDL (2.3.0)")
+    (sheet
+      (number 1)
+      (name "/")
+      (tstamps "/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "aegis_circuit.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value "")))))
+  (components
+    (comp
+      (ref "CB_AFE")
+      (value "10uF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "zqeWFXnmJa")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:24"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "93c62d56-c16b-56fc-9778-6f5f749cae15"))
+    (comp
+      (ref "CB_DRV1")
+      (value "10uF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "2Cuk_3YkcI")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:24"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "c8e88a09-5b01-5e57-b056-142ddcab4ab0"))
+    (comp
+      (ref "CB_DRV2")
+      (value "10uF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "KxKRK4EdB_")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:24"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "3c751b94-20ec-5090-8c1e-d6f28e0e2ef7"))
+    (comp
+      (ref "CB_DRV3")
+      (value "10uF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "Dq5_vHXRvp")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:24"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "01ef8ce3-eb4b-5cc0-8f65-0229ae22da92"))
+    (comp
+      (ref "CB_DRV4")
+      (value "10uF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "ZMIB_maOy1")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:24"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "ed3c9a63-998b-53e8-ba97-4685186f1e7e"))
+    (comp
+      (ref "CB_MCU33")
+      (value "10uF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "YlY7Fqyuz7")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:24"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "f69f2aba-9d07-5e6e-ba47-c69bd2bc3f98"))
+    (comp
+      (ref "CB_PWR12")
+      (value "10uF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "d5DNckFzFc")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:24"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "bfb60985-d0b9-5d63-b981-c82037cd8660"))
+    (comp
+      (ref "CB_PWR5")
+      (value "10uF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "YTXnUDyv_F")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:24"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "8ac2a6b7-3112-5ec9-9a19-31ae5b92ab5f"))
+    (comp
+      (ref "CH_AFE")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "1Q1OdCk4lS")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:25"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "66243358-eedc-5473-ac5c-7ea8c4fa20c7"))
+    (comp
+      (ref "CH_DRV1")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "p42fFLXwtl")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:25"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "e9a90401-2b26-56ab-b357-b4e1331c63be"))
+    (comp
+      (ref "CH_DRV2")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "C6lDzDAhEA")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:25"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "6f4e139b-9d78-55c9-8479-24d7a8377862"))
+    (comp
+      (ref "CH_DRV3")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "SOkY9c95y0")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:25"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "d94c444e-98e1-5a29-91a9-0e3226a34049"))
+    (comp
+      (ref "CH_DRV4")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "N49YaLOOPl")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:25"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "71968321-589e-5d83-aaf3-2eda525c4529"))
+    (comp
+      (ref "CH_MCU33")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "NQ6uDiluxA")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:25"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "78d1ee29-824c-53b6-ac80-17743d32262c"))
+    (comp
+      (ref "CH_PWR12")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "ySzPhCIlZm")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:25"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "618d454d-ece1-5dc0-a1f8-cd3b09c05410"))
+    (comp
+      (ref "CH_PWR5")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "jYr3jREg2H")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:25"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "bf334fde-3de7-5876-b6d0-438b5ed9c9cd"))
+    (comp
+      (ref "C_BLK0")
+      (value "1uF 100V")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "mwcJIX4rn3")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:152"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "de55c005-ed52-5f2c-bd45-2d1818ec82c1"))
+    (comp
+      (ref "C_BLK1")
+      (value "1uF 100V")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "whzDb9JsLS")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:152"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "e49dccc3-1325-57ad-8a4d-b362a6b7fe2f"))
+    (comp
+      (ref "C_BLK2")
+      (value "1uF 100V")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "FkA2e13M9Z")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:152"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "f3c3a61a-ebd9-5b8c-ac21-25d718395f89"))
+    (comp
+      (ref "C_BLK3")
+      (value "1uF 100V")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "836KE45b3V")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:152"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "d8a2a36c-2939-556f-8d42-beadf6a45998"))
+    (comp
+      (ref "C_BLK4")
+      (value "1uF 100V")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "OCmrTtUPHH")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:152"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "9d12a884-bf2b-5985-b3af-0f10818c5d7a"))
+    (comp
+      (ref "C_BLK5")
+      (value "1uF 100V")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "MD6cQsu6Je")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:152"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "1fd9ea36-de10-5e79-b65b-ca9a1144c17c"))
+    (comp
+      (ref "C_BLK6")
+      (value "1uF 100V")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "Uk52Mb2uTX")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:152"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "d855986d-ef28-55a4-bf60-d673dc00b8d9"))
+    (comp
+      (ref "C_BLK7")
+      (value "1uF 100V")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "87a2oaMl4J")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:152"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "a9183262-41df-5689-866e-f10c0687fe2c"))
+    (comp
+      (ref "C_HP1")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "przqcoMV6Y")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:98"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "4be3fb27-c37b-56e0-bbbc-918b30e28fad"))
+    (comp
+      (ref "C_HP2")
+      (value "100nF")
+      (description "Unpolarized capacitor")
+      (footprint "Capacitor_SMD:C_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Unpolarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "mwaMfZT8e1")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:98"))
+      (libsource
+        (lib "Device")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "2407ca2b-f4ee-5b4a-9864-03963324f316"))
+    (comp
+      (ref "J_AMB_MIC")
+      (value "Conn_01x02")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "ferlCHuT_B")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:116"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "73034b58-8b58-5633-a90b-1faa26f09bd2"))
+    (comp
+      (ref "J_MCU_L")
+      (value "Conn_01x22")
+      (description "Generic connector, single row, 01x22, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Connector_PinSocket_2.54mm:PinSocket_1x22_P2.54mm_Vertical")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x22, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Connector_PinSocket_2.54mm:PinSocket_1x22_P2.54mm_Vertical")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "y87Nnhql5Z")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:40"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x22"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "f3636be5-077a-52ec-bdb0-512543d67931"))
+    (comp
+      (ref "J_MCU_R")
+      (value "Conn_01x22")
+      (description "Generic connector, single row, 01x22, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Connector_PinSocket_2.54mm:PinSocket_1x22_P2.54mm_Vertical")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x22, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Connector_PinSocket_2.54mm:PinSocket_1x22_P2.54mm_Vertical")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "jnyGPYpqv4")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:42"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x22"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "83c0da80-0974-5c64-a842-8107789d0ded"))
+    (comp
+      (ref "J_PIEZO")
+      (value "Conn_01x04")
+      (description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "uKFfnmCKD_")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:85"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x04"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "ab98f314-e722-5bd4-9b64-282a497ad4b7"))
+    (comp
+      (ref "J_PWR")
+      (value "Barrel_Jack")
+      (description "DC Barrel Jack")
+      (footprint "Connector_BarrelJack:BarrelJack_Horizontal")
+      (fields
+        (field
+          (name "Description") "DC Barrel Jack")
+        (field
+          (name "Footprint") "Connector_BarrelJack:BarrelJack_Horizontal")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "KlzlV49IIe")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:29"))
+      (libsource
+        (lib "Connector")
+        (part "Barrel_Jack"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "a040f2fa-fe67-5460-abb9-8e5f8b5166a2"))
+    (comp
+      (ref "L_RES0")
+      (value "1.65mH")
+      (description "Inductor")
+      (footprint "Inductor_THT:L_Toroid_Vertical_L14.0mm_W7.0mm_P5.08mm")
+      (fields
+        (field
+          (name "Description") "Inductor")
+        (field
+          (name "Footprint") "Inductor_THT:L_Toroid_Vertical_L14.0mm_W7.0mm_P5.08mm")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "E2LI2oTfdN")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:154"))
+      (libsource
+        (lib "Device")
+        (part "L"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "0d5d867d-022c-51b0-aa6b-5f8a371203c3"))
+    (comp
+      (ref "L_RES1")
+      (value "1.65mH")
+      (description "Inductor")
+      (footprint "Inductor_THT:L_Toroid_Vertical_L14.0mm_W7.0mm_P5.08mm")
+      (fields
+        (field
+          (name "Description") "Inductor")
+        (field
+          (name "Footprint") "Inductor_THT:L_Toroid_Vertical_L14.0mm_W7.0mm_P5.08mm")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "8Lo4chvN1N")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:154"))
+      (libsource
+        (lib "Device")
+        (part "L"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "c5bf6cbf-a46c-59bf-a460-fa6bd0634e3f"))
+    (comp
+      (ref "L_RES2")
+      (value "1.65mH")
+      (description "Inductor")
+      (footprint "Inductor_THT:L_Toroid_Vertical_L14.0mm_W7.0mm_P5.08mm")
+      (fields
+        (field
+          (name "Description") "Inductor")
+        (field
+          (name "Footprint") "Inductor_THT:L_Toroid_Vertical_L14.0mm_W7.0mm_P5.08mm")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "dldjidA0t_")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:154"))
+      (libsource
+        (lib "Device")
+        (part "L"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "38620476-4a89-5561-8e8c-93fe010559f6"))
+    (comp
+      (ref "L_RES3")
+      (value "1.65mH")
+      (description "Inductor")
+      (footprint "Inductor_THT:L_Toroid_Vertical_L14.0mm_W7.0mm_P5.08mm")
+      (fields
+        (field
+          (name "Description") "Inductor")
+        (field
+          (name "Footprint") "Inductor_THT:L_Toroid_Vertical_L14.0mm_W7.0mm_P5.08mm")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "mWLczVTGGW")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:154"))
+      (libsource
+        (lib "Device")
+        (part "L"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "a73b3ca5-5063-5aad-9716-24b4988781da"))
+    (comp
+      (ref "L_RES4")
+      (value "1.65mH")
+      (description "Inductor")
+      (footprint "Inductor_THT:L_Toroid_Vertical_L14.0mm_W7.0mm_P5.08mm")
+      (fields
+        (field
+          (name "Description") "Inductor")
+        (field
+          (name "Footprint") "Inductor_THT:L_Toroid_Vertical_L14.0mm_W7.0mm_P5.08mm")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "zYwL6_EvuB")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:154"))
+      (libsource
+        (lib "Device")
+        (part "L"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "7568a31e-ef52-5c39-9569-eaae6f2abb39"))
+    (comp
+      (ref "L_RES5")
+      (value "1.65mH")
+      (description "Inductor")
+      (footprint "Inductor_THT:L_Toroid_Vertical_L14.0mm_W7.0mm_P5.08mm")
+      (fields
+        (field
+          (name "Description") "Inductor")
+        (field
+          (name "Footprint") "Inductor_THT:L_Toroid_Vertical_L14.0mm_W7.0mm_P5.08mm")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "1tlD8NQc4V")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:154"))
+      (libsource
+        (lib "Device")
+        (part "L"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "1e5e7234-8282-5718-acd1-689a0e71f282"))
+    (comp
+      (ref "L_RES6")
+      (value "1.65mH")
+      (description "Inductor")
+      (footprint "Inductor_THT:L_Toroid_Vertical_L14.0mm_W7.0mm_P5.08mm")
+      (fields
+        (field
+          (name "Description") "Inductor")
+        (field
+          (name "Footprint") "Inductor_THT:L_Toroid_Vertical_L14.0mm_W7.0mm_P5.08mm")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "NgUcTGcQRQ")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:154"))
+      (libsource
+        (lib "Device")
+        (part "L"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "6f467794-7d04-56ca-b7e6-29a8c46dc17f"))
+    (comp
+      (ref "L_RES7")
+      (value "1.65mH")
+      (description "Inductor")
+      (footprint "Inductor_THT:L_Toroid_Vertical_L14.0mm_W7.0mm_P5.08mm")
+      (fields
+        (field
+          (name "Description") "Inductor")
+        (field
+          (name "Footprint") "Inductor_THT:L_Toroid_Vertical_L14.0mm_W7.0mm_P5.08mm")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "NVmPCfr5b4")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:154"))
+      (libsource
+        (lib "Device")
+        (part "L"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "f54da432-439f-59b5-ab93-5970e6edd906"))
+    (comp
+      (ref "R_B1")
+      (value "100k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "2WE7divUS0")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:93"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "39148224-3443-531c-8a06-633a18e1b27f"))
+    (comp
+      (ref "R_B2")
+      (value "100k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "4fbQSI6o7x")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:93"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "9013d2aa-0992-5dab-be37-524bf483c08c"))
+    (comp
+      (ref "R_BCLK")
+      (value "33")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "xELzl15N_B")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:82"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "2aa97f29-3427-5aeb-9046-2267f95044fd"))
+    (comp
+      (ref "R_DMP0")
+      (value "82")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "DcOH9676a7")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:153"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "926ad3f5-dbe6-513f-8302-412ab2edf424"))
+    (comp
+      (ref "R_DMP1")
+      (value "82")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "1dfSvhjtCr")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:153"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "ba7fca89-425e-5858-97e5-732e128a6098"))
+    (comp
+      (ref "R_DMP2")
+      (value "82")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "1OTVbS_PA2")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:153"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "0f811ae0-365d-52f0-bf9b-96f3243b3686"))
+    (comp
+      (ref "R_DMP3")
+      (value "82")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "e87oOu1BgQ")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:153"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "bd7b11ef-3a85-57ca-8a9c-52bfb85a392b"))
+    (comp
+      (ref "R_DMP4")
+      (value "82")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "PBSnmhX1_G")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:153"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "795c39bf-a13f-59a9-9885-3adee37759e9"))
+    (comp
+      (ref "R_DMP5")
+      (value "82")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "uPtVzhjfeW")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:153"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "ab5477c8-8495-5ea8-b80d-cc69e7990e8e"))
+    (comp
+      (ref "R_DMP6")
+      (value "82")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "vfhl5mTo1S")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:153"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "af61da0b-f0de-5210-b4fd-122bdaa18648"))
+    (comp
+      (ref "R_DMP7")
+      (value "82")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "1VEFaK_RIA")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:153"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "57807370-3bb2-5895-b211-0297a51922e3"))
+    (comp
+      (ref "R_FB1")
+      (value "100k 1%")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "5zc8sYu9x_")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:104"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "c94a6626-40d8-5980-810e-5407ffefae62"))
+    (comp
+      (ref "R_FB2")
+      (value "100k 1%")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "vm6UFZbfu9")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:104"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "14f0b8aa-154d-56e9-8244-ec25556dec7b"))
+    (comp
+      (ref "R_IN1")
+      (value "10k 1%")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "J76H6MZONg")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:103"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "3afff214-1864-58bb-802a-d38dcf979ea9"))
+    (comp
+      (ref "R_IN2")
+      (value "10k 1%")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "v1oc5ygDUZ")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:103"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "46cf67bb-bd8c-528b-bbf9-3b8d2da72bc1"))
+    (comp
+      (ref "R_LRCK")
+      (value "33")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "zMrW3ttgYC")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:82"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "530955dd-63e9-5003-913b-eb028d1fe36a"))
+    (comp
+      (ref "R_MCLK")
+      (value "33")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "swJKWofFxu")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:82"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "ced573aa-cb7e-59d4-85c0-b5d4a3de74ee"))
+    (comp
+      (ref "R_PU1")
+      (value "4.7k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "vyWg86D0vB")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:128"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "2fefd5f3-0498-54b5-a5c0-815ac89a0186"))
+    (comp
+      (ref "R_PU2")
+      (value "4.7k")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "P9GHQMNNzo")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:128"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "0f90d9ec-9145-5e82-bdbd-0807f8d64d46"))
+    (comp
+      (ref "R_PWM0")
+      (value "22")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "IHyDz7xZn7")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:145"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "d04ad613-2b22-5d1d-b2fc-821da4f5db38"))
+    (comp
+      (ref "R_PWM1")
+      (value "22")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "8G6_NPCBsp")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:145"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "682ccc32-a8c6-505e-9c8f-346bff586b35"))
+    (comp
+      (ref "R_PWM2")
+      (value "22")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "dILH4rrmke")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:145"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "d9daa791-0395-5e0d-b69f-25a7e2cf7c8d"))
+    (comp
+      (ref "R_PWM3")
+      (value "22")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "A0_NnnwMRl")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:145"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "d8b2283d-619a-5497-b6f8-df7f303c153d"))
+    (comp
+      (ref "R_PWM4")
+      (value "22")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "u2GL8DvMYc")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:145"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "a1ebb4d3-5ee9-50d1-93f2-d0b89e1a3cc2"))
+    (comp
+      (ref "R_PWM5")
+      (value "22")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "CSlj3ldMBj")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:145"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "8e1c88ab-95dd-57b3-bc3a-ea891abf5ac9"))
+    (comp
+      (ref "R_PWM6")
+      (value "22")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "oWKLk5rRzl")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:145"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "b0c94a2c-7cf3-589a-8823-053a93c7b988"))
+    (comp
+      (ref "R_PWM7")
+      (value "22")
+      (description "Resistor")
+      (footprint "Resistor_SMD:R_0805_2012Metric")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "yXzcD8R62C")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:145"))
+      (libsource
+        (lib "Device")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "22fb18bc-daa8-5c14-8a35-47941751266c"))
+    (comp
+      (ref "TCT1")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "Zrcfs8st_r")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "78457fcc-464c-5cca-b805-a8639ee1a2e8"))
+    (comp
+      (ref "TCT10")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "20ilKbG_h5")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "7bc8491d-60f3-5129-9404-a359b977e9fd"))
+    (comp
+      (ref "TCT11")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "TcdBgJF_qW")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "e6c7c0f6-ec7e-5897-a97e-7d2b89b8259c"))
+    (comp
+      (ref "TCT12")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "ae01wMNNYh")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "c6d97ef5-4869-5835-a993-ae166b203151"))
+    (comp
+      (ref "TCT13")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "l5yzUUPurE")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "04a35597-7b14-5911-ad39-d9441e9868b0"))
+    (comp
+      (ref "TCT14")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "4mMJFxcqlu")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "6a939d56-ebd9-57ec-82f1-88141bb303fc"))
+    (comp
+      (ref "TCT15")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "2fuQjFsQXt")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "bd5bbb14-eb64-58e2-86e5-e2aa47ced8e2"))
+    (comp
+      (ref "TCT16")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "4O4dFrxMrf")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "fe010c19-6790-5b5a-990c-fe99bbaa12f3"))
+    (comp
+      (ref "TCT17")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "2FBfmcx9MN")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "b01438d3-37c0-5982-84b9-487089557e10"))
+    (comp
+      (ref "TCT18")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "Y2ylPAJzKx")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "12a74d63-794e-5e3e-a20e-eee17171ca0e"))
+    (comp
+      (ref "TCT19")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "Haa5FsEjG9")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "f2b5150a-3ff0-597d-974f-db8b7a63cf8d"))
+    (comp
+      (ref "TCT2")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "AqX5DDBbpa")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "529a0cc4-dba6-5ba8-aa8c-3dd47233ca50"))
+    (comp
+      (ref "TCT20")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "bfrREacsm_")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "a1d5f181-43c1-5e98-b009-82cca0db55f3"))
+    (comp
+      (ref "TCT21")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "PGYkd_S9y8")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "02ec1fde-e156-503e-a468-39d2eaea82d7"))
+    (comp
+      (ref "TCT22")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "rYnxwkHUE_")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "2694877f-d3bf-55f0-9e7b-2a0604777f9c"))
+    (comp
+      (ref "TCT23")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "qsv_m56ZZC")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "78cf5c07-b5c3-58b4-b4f8-c420e6d096de"))
+    (comp
+      (ref "TCT24")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "2yNNK2ACX7")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "42a1a4a2-e66b-5f5e-a890-7a38f42cd47b"))
+    (comp
+      (ref "TCT25")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "PIHYdUayIN")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "5d588725-302c-5e78-a9f5-d5eb7dd701c8"))
+    (comp
+      (ref "TCT26")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "VD87l2usIR")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "5d56e94d-cfa5-588f-a7d5-f2024c967e03"))
+    (comp
+      (ref "TCT27")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "Z3euTBfHUh")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "a85333b2-a71f-5901-92a5-a6c03ed3078a"))
+    (comp
+      (ref "TCT28")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "oxewJATZsX")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "d545e85b-00cb-54fb-b7c6-3b06b6d68428"))
+    (comp
+      (ref "TCT29")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "nt4PY0WLnK")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "d9065987-b4b9-5449-836d-0da123cce6e8"))
+    (comp
+      (ref "TCT3")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "44l2hvcI7V")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "4a0174ce-96d1-587e-be09-920201aa1d1a"))
+    (comp
+      (ref "TCT30")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "oldE29Wf6x")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "75ce8036-a6c2-5555-a7d9-2f649fc31a37"))
+    (comp
+      (ref "TCT31")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "SrUq7id5Pt")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "46518078-60e3-561b-91cf-5434062d468d"))
+    (comp
+      (ref "TCT32")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "cNpno7369o")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "33b02472-d6cb-5dae-88df-b1951bb7898c"))
+    (comp
+      (ref "TCT4")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "8N0QlbziPM")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "dfba4fb7-ea58-5867-b676-2c4321ad149f"))
+    (comp
+      (ref "TCT5")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "rrI7ja_1jX")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "0048b5e0-9c5b-5a92-aa95-a34119dd0024"))
+    (comp
+      (ref "TCT6")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "zaKiDxjcTo")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "2e944c1f-a76d-59b8-b53a-2742bd7f5b0d"))
+    (comp
+      (ref "TCT7")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "J2ouoC7n9Y")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "7e6971ed-f2d3-5df1-b905-d608244a1175"))
+    (comp
+      (ref "TCT8")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "NfTpZf3v6q")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "55b904db-7ef1-5a38-be83-7ad5f4a74193"))
+    (comp
+      (ref "TCT9")
+      (value "TCT40-16T")
+      (description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Aegis_Custom:TCT40-16T")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Aegis_Custom:TCT40-16T")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "Bi0Zc1yOz6")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:162"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x02"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "4d7d8731-927e-55bf-84af-3ede7a9692af"))
+    (comp
+      (ref "U_AFE")
+      (value "MCP6002-xSN")
+      (description "1MHz, Low-Power Op Amp, SOIC-8")
+      (footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
+      (fields
+        (field
+          (name "Description") "1MHz, Low-Power Op Amp, SOIC-8")
+        (field
+          (name "Footprint") "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
+        (field
+          (name "Datasheet") "http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf")
+        (field
+          (name "SKiDL Tag") "IJCugHyyn_")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:87"))
+      (libsource
+        (lib "Amplifier_Operational")
+        (part "MCP6002-xSN"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "09fd365e-73bf-5650-bdf8-4cb547052132"))
+    (comp
+      (ref "U_BME680")
+      (value "Conn_01x04")
+      (description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "i8Wt2SZYMW")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:125"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x04"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "88121307-b8fc-5b16-ba9d-ccc37e4449af"))
+    (comp
+      (ref "U_BUCK")
+      (value "Conn_01x04")
+      (description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "7zn9vPXrdy")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:34"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x04"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "5797755b-ff41-5f95-8d4b-a44fb3b33310"))
+    (comp
+      (ref "U_DRV1")
+      (value "Conn_01x08")
+      (description "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Package_DIP:DIP-8_W7.62mm_Socket")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Package_DIP:DIP-8_W7.62mm_Socket")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "_oNPulSdId")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:136"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x08"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "781c9ff5-c16e-55b5-857f-143816229de6"))
+    (comp
+      (ref "U_DRV2")
+      (value "Conn_01x08")
+      (description "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Package_DIP:DIP-8_W7.62mm_Socket")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Package_DIP:DIP-8_W7.62mm_Socket")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "LSsUvG1MWX")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:136"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x08"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "7e778de5-b23f-5aab-934d-e2832ff39b82"))
+    (comp
+      (ref "U_DRV3")
+      (value "Conn_01x08")
+      (description "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Package_DIP:DIP-8_W7.62mm_Socket")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Package_DIP:DIP-8_W7.62mm_Socket")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "Ev7PGWo6eL")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:136"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x08"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "be859210-310e-52e7-be21-5de7706045da"))
+    (comp
+      (ref "U_DRV4")
+      (value "Conn_01x08")
+      (description "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Package_DIP:DIP-8_W7.62mm_Socket")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Package_DIP:DIP-8_W7.62mm_Socket")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "mZA72M_8Jy")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:136"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x08"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "26ca8b64-9e1d-575f-adbb-a5fc95e8eb44"))
+    (comp
+      (ref "U_MAX98357A")
+      (value "Conn_01x07")
+      (description "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "5decuBCjpc")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:120"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x07"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "1fc3ab95-391e-5b04-b9b5-6e0c58755ed1"))
+    (comp
+      (ref "U_PCM1808")
+      (value "Conn_01x10")
+      (description "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)")
+      (footprint "Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical")
+      (fields
+        (field
+          (name "Description") "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)")
+        (field
+          (name "Footprint") "Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical")
+        (field
+          (name "Datasheet") "~")
+        (field
+          (name "SKiDL Tag") "na0KMtmsc9")
+        (field
+          (name "SKiDL Line") "aegis_circuit.py:111"))
+      (libsource
+        (lib "Connector_Generic")
+        (part "Conn_01x10"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (tstamps "0892a217-cb88-5474-a19d-793469d59959")))
+  (nets
+    (net
+      (code 1)
+      (name "AMP_SD")
+      (class "Default")
+      (node
+        (ref "J_MCU_R")
+        (pin "16")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_MAX98357A")
+        (pin "5")
+        (pintype "PASSIVE")))
+    (net
+      (code 2)
+      (name "CMRR_OUT")
+      (class "Default")
+      (node
+        (ref "R_FB2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_AFE")
+        (pin "1")
+        (pintype "OUTPUT"))
+      (node
+        (ref "U_PCM1808")
+        (pin "5")
+        (pintype "PASSIVE")))
+    (net
+      (code 3)
+      (name "GND")
+      (class "Default")
+      (node
+        (ref "CB_AFE")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CB_DRV1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CB_DRV2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CB_DRV3")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CB_DRV4")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CB_MCU33")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CB_PWR12")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CB_PWR5")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CH_AFE")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CH_DRV1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CH_DRV2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CH_DRV3")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CH_DRV4")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CH_MCU33")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CH_PWR12")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CH_PWR5")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J_AMB_MIC")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J_MCU_L")
+        (pin "22")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J_MCU_R")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J_MCU_R")
+        (pin "22")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J_PIEZO")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J_PIEZO")
+        (pin "4")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J_PWR")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_B2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT10")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT11")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT12")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT13")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT14")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT15")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT16")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT17")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT18")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT19")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT20")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT21")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT22")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT23")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT24")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT25")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT26")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT27")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT28")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT29")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT3")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT30")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT31")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT32")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT4")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT5")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT6")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT7")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT8")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT9")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_AFE")
+        (pin "4")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U_BME680")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_BUCK")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_BUCK")
+        (pin "4")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_DRV1")
+        (pin "3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_DRV2")
+        (pin "3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_DRV3")
+        (pin "3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_DRV4")
+        (pin "3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_MAX98357A")
+        (pin "6")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_PCM1808")
+        (pin "10")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_PCM1808")
+        (pin "3")
+        (pintype "PASSIVE")))
+    (net
+      (code 4)
+      (name "HV_40KHZ_CH0")
+      (class "Default")
+      (node
+        (ref "L_RES0")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT3")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT4")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 5)
+      (name "HV_40KHZ_CH1")
+      (class "Default")
+      (node
+        (ref "L_RES1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT5")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT6")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT7")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT8")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 6)
+      (name "HV_40KHZ_CH2")
+      (class "Default")
+      (node
+        (ref "L_RES2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT10")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT11")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT12")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT9")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 7)
+      (name "HV_40KHZ_CH3")
+      (class "Default")
+      (node
+        (ref "L_RES3")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT13")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT14")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT15")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT16")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 8)
+      (name "HV_40KHZ_CH4")
+      (class "Default")
+      (node
+        (ref "L_RES4")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT17")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT18")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT19")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT20")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 9)
+      (name "HV_40KHZ_CH5")
+      (class "Default")
+      (node
+        (ref "L_RES5")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT21")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT22")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT23")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT24")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 10)
+      (name "HV_40KHZ_CH6")
+      (class "Default")
+      (node
+        (ref "L_RES6")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT25")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT26")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT27")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT28")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 11)
+      (name "HV_40KHZ_CH7")
+      (class "Default")
+      (node
+        (ref "L_RES7")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT29")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT30")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT31")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "TCT32")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 12)
+      (name "I2C_SCL")
+      (class "Default")
+      (node
+        (ref "J_MCU_R")
+        (pin "10")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_PU2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_BME680")
+        (pin "3")
+        (pintype "PASSIVE")))
+    (net
+      (code 13)
+      (name "I2C_SDA")
+      (class "Default")
+      (node
+        (ref "J_MCU_L")
+        (pin "12")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_PU1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_BME680")
+        (pin "4")
+        (pintype "PASSIVE")))
+    (net
+      (code 14)
+      (name "I2S_BCLK")
+      (class "Default")
+      (node
+        (ref "J_MCU_L")
+        (pin "5")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_BCLK")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 15)
+      (name "I2S_BCLK_T")
+      (class "Default")
+      (node
+        (ref "R_BCLK")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_MAX98357A")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_PCM1808")
+        (pin "7")
+        (pintype "PASSIVE")))
+    (net
+      (code 16)
+      (name "I2S_DIN")
+      (class "Default")
+      (node
+        (ref "J_MCU_L")
+        (pin "7")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_PCM1808")
+        (pin "9")
+        (pintype "PASSIVE")))
+    (net
+      (code 17)
+      (name "I2S_DOUT")
+      (class "Default")
+      (node
+        (ref "J_MCU_L")
+        (pin "8")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_MAX98357A")
+        (pin "3")
+        (pintype "PASSIVE")))
+    (net
+      (code 18)
+      (name "I2S_LRCK")
+      (class "Default")
+      (node
+        (ref "J_MCU_L")
+        (pin "6")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_LRCK")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 19)
+      (name "I2S_LRCK_T")
+      (class "Default")
+      (node
+        (ref "R_LRCK")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_MAX98357A")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_PCM1808")
+        (pin "8")
+        (pintype "PASSIVE")))
+    (net
+      (code 20)
+      (name "I2S_MCLK")
+      (class "Default")
+      (node
+        (ref "J_MCU_L")
+        (pin "4")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_MCLK")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 21)
+      (name "I2S_MCLK_T")
+      (class "Default")
+      (node
+        (ref "R_MCLK")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_PCM1808")
+        (pin "6")
+        (pintype "PASSIVE")))
+    (net
+      (code 22)
+      (name "LC_BLK_0")
+      (class "Default")
+      (node
+        (ref "C_BLK0")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_DMP0")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 23)
+      (name "LC_BLK_1")
+      (class "Default")
+      (node
+        (ref "C_BLK1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_DMP1")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 24)
+      (name "LC_BLK_2")
+      (class "Default")
+      (node
+        (ref "C_BLK2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_DMP2")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 25)
+      (name "LC_BLK_3")
+      (class "Default")
+      (node
+        (ref "C_BLK3")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_DMP3")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 26)
+      (name "LC_BLK_4")
+      (class "Default")
+      (node
+        (ref "C_BLK4")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_DMP4")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 27)
+      (name "LC_BLK_5")
+      (class "Default")
+      (node
+        (ref "C_BLK5")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_DMP5")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 28)
+      (name "LC_BLK_6")
+      (class "Default")
+      (node
+        (ref "C_BLK6")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_DMP6")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 29)
+      (name "LC_BLK_7")
+      (class "Default")
+      (node
+        (ref "C_BLK7")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_DMP7")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 30)
+      (name "LC_DMP_0")
+      (class "Default")
+      (node
+        (ref "L_RES0")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_DMP0")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 31)
+      (name "LC_DMP_1")
+      (class "Default")
+      (node
+        (ref "L_RES1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_DMP1")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 32)
+      (name "LC_DMP_2")
+      (class "Default")
+      (node
+        (ref "L_RES2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_DMP2")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 33)
+      (name "LC_DMP_3")
+      (class "Default")
+      (node
+        (ref "L_RES3")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_DMP3")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 34)
+      (name "LC_DMP_4")
+      (class "Default")
+      (node
+        (ref "L_RES4")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_DMP4")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 35)
+      (name "LC_DMP_5")
+      (class "Default")
+      (node
+        (ref "L_RES5")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_DMP5")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 36)
+      (name "LC_DMP_6")
+      (class "Default")
+      (node
+        (ref "L_RES6")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_DMP6")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 37)
+      (name "LC_DMP_7")
+      (class "Default")
+      (node
+        (ref "L_RES7")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_DMP7")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 38)
+      (name "N$1")
+      (class "Default")
+      (node
+        (ref "R_B1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_B2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_AFE")
+        (pin "5")
+        (pintype "INPUT")))
+    (net
+      (code 39)
+      (name "N$10")
+      (class "Default")
+      (node
+        (ref "C_BLK1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_DRV1")
+        (pin "5")
+        (pintype "PASSIVE")))
+    (net
+      (code 40)
+      (name "N$11")
+      (class "Default")
+      (node
+        (ref "R_PWM2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_DRV2")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 41)
+      (name "N$12")
+      (class "Default")
+      (node
+        (ref "C_BLK2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_DRV2")
+        (pin "7")
+        (pintype "PASSIVE")))
+    (net
+      (code 42)
+      (name "N$13")
+      (class "Default")
+      (node
+        (ref "R_PWM3")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_DRV2")
+        (pin "4")
+        (pintype "PASSIVE")))
+    (net
+      (code 43)
+      (name "N$14")
+      (class "Default")
+      (node
+        (ref "C_BLK3")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_DRV2")
+        (pin "5")
+        (pintype "PASSIVE")))
+    (net
+      (code 44)
+      (name "N$15")
+      (class "Default")
+      (node
+        (ref "R_PWM4")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_DRV3")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 45)
+      (name "N$16")
+      (class "Default")
+      (node
+        (ref "C_BLK4")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_DRV3")
+        (pin "7")
+        (pintype "PASSIVE")))
+    (net
+      (code 46)
+      (name "N$17")
+      (class "Default")
+      (node
+        (ref "R_PWM5")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_DRV3")
+        (pin "4")
+        (pintype "PASSIVE")))
+    (net
+      (code 47)
+      (name "N$18")
+      (class "Default")
+      (node
+        (ref "C_BLK5")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_DRV3")
+        (pin "5")
+        (pintype "PASSIVE")))
+    (net
+      (code 48)
+      (name "N$19")
+      (class "Default")
+      (node
+        (ref "R_PWM6")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_DRV4")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 49)
+      (name "N$2")
+      (class "Default")
+      (node
+        (ref "C_HP1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J_PIEZO")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 50)
+      (name "N$20")
+      (class "Default")
+      (node
+        (ref "C_BLK6")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_DRV4")
+        (pin "7")
+        (pintype "PASSIVE")))
+    (net
+      (code 51)
+      (name "N$21")
+      (class "Default")
+      (node
+        (ref "R_PWM7")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_DRV4")
+        (pin "4")
+        (pintype "PASSIVE")))
+    (net
+      (code 52)
+      (name "N$22")
+      (class "Default")
+      (node
+        (ref "C_BLK7")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_DRV4")
+        (pin "5")
+        (pintype "PASSIVE")))
+    (net
+      (code 53)
+      (name "N$3")
+      (class "Default")
+      (node
+        (ref "C_HP2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J_PIEZO")
+        (pin "3")
+        (pintype "PASSIVE")))
+    (net
+      (code 54)
+      (name "N$4")
+      (class "Default")
+      (node
+        (ref "R_FB1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_IN1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_AFE")
+        (pin "3")
+        (pintype "INPUT")))
+    (net
+      (code 55)
+      (name "N$5")
+      (class "Default")
+      (node
+        (ref "R_FB2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_IN2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_AFE")
+        (pin "2")
+        (pintype "INPUT")))
+    (net
+      (code 56)
+      (name "N$6")
+      (class "Default")
+      (node
+        (ref "J_AMB_MIC")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_PCM1808")
+        (pin "4")
+        (pintype "PASSIVE")))
+    (net
+      (code 57)
+      (name "N$7")
+      (class "Default")
+      (node
+        (ref "R_PWM0")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_DRV1")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 58)
+      (name "N$8")
+      (class "Default")
+      (node
+        (ref "C_BLK0")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_DRV1")
+        (pin "7")
+        (pintype "PASSIVE")))
+    (net
+      (code 59)
+      (name "N$9")
+      (class "Default")
+      (node
+        (ref "R_PWM1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_DRV1")
+        (pin "4")
+        (pintype "PASSIVE")))
+    (net
+      (code 60)
+      (name "PWM_CH0")
+      (class "Default")
+      (node
+        (ref "J_MCU_R")
+        (pin "11")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_PWM0")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 61)
+      (name "PWM_CH1")
+      (class "Default")
+      (node
+        (ref "J_MCU_R")
+        (pin "12")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_PWM1")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 62)
+      (name "PWM_CH2")
+      (class "Default")
+      (node
+        (ref "J_MCU_R")
+        (pin "13")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_PWM2")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 63)
+      (name "PWM_CH3")
+      (class "Default")
+      (node
+        (ref "J_MCU_R")
+        (pin "14")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_PWM3")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 64)
+      (name "PWM_CH4")
+      (class "Default")
+      (node
+        (ref "J_MCU_R")
+        (pin "15")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_PWM4")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 65)
+      (name "PWM_CH5")
+      (class "Default")
+      (node
+        (ref "J_MCU_L")
+        (pin "9")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_PWM5")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 66)
+      (name "PWM_CH6")
+      (class "Default")
+      (node
+        (ref "J_MCU_L")
+        (pin "10")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_PWM6")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 67)
+      (name "PWM_CH7")
+      (class "Default")
+      (node
+        (ref "J_MCU_L")
+        (pin "11")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_PWM7")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 68)
+      (name "PWR_12V")
+      (class "Default")
+      (node
+        (ref "CB_DRV1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CB_DRV2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CB_DRV3")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CB_DRV4")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CB_PWR12")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CH_DRV1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CH_DRV2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CH_DRV3")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CH_DRV4")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CH_PWR12")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J_PWR")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_BUCK")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_DRV1")
+        (pin "6")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_DRV2")
+        (pin "6")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_DRV3")
+        (pin "6")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_DRV4")
+        (pin "6")
+        (pintype "PASSIVE")))
+    (net
+      (code 69)
+      (name "PWR_3V3")
+      (class "Default")
+      (node
+        (ref "CB_AFE")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CB_MCU33")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CH_AFE")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CH_MCU33")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J_MCU_L")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_B1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_PU1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_PU2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_AFE")
+        (pin "8")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U_BME680")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_PCM1808")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 70)
+      (name "PWR_5V")
+      (class "Default")
+      (node
+        (ref "CB_PWR5")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "CH_PWR5")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J_MCU_L")
+        (pin "3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_BUCK")
+        (pin "3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_MAX98357A")
+        (pin "7")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_PCM1808")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 71)
+      (name "STR_AC")
+      (class "Default")
+      (node
+        (ref "C_HP2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_IN2")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 72)
+      (name "THY_AC")
+      (class "Default")
+      (node
+        (ref "C_HP1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R_IN1")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 73)
+      (name "VETO_INT")
+      (class "Default")
+      (node
+        (ref "J_MCU_R")
+        (pin "9")
+        (pintype "PASSIVE")))
+    (net
+      (code 74)
+      (name "VREF_1V65")
+      (class "Default")
+      (node
+        (ref "R_FB1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U_AFE")
+        (pin "6")
+        (pintype "INPUT"))
+      (node
+        (ref "U_AFE")
+        (pin "7")
+        (pintype "OUTPUT")))))

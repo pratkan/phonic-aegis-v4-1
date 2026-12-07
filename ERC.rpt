@@ -1,0 +1,53 @@
+ERC report (2026-12-06T08:03:19+0530, Encoding UTF8)
+
+***** Sheet /
+[label_dangling]: Label not connected to anything
+    ; error
+    @(2800 mils, 6900 mils): Label 'LC_DMP_0'
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(2800 mils, 6900 mils): Horizontal Wire, length 200 mils
+[label_dangling]: Label not connected to anything
+    ; error
+    @(5200 mils, 6900 mils): Label 'LC_DMP_1'
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(5200 mils, 6900 mils): Horizontal Wire, length 200 mils
+[label_dangling]: Label not connected to anything
+    ; error
+    @(7600 mils, 6900 mils): Label 'LC_DMP_2'
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(7600 mils, 6900 mils): Horizontal Wire, length 200 mils
+[label_dangling]: Label not connected to anything
+    ; error
+    @(10000 mils, 6900 mils): Label 'LC_DMP_3'
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(10000 mils, 6900 mils): Horizontal Wire, length 200 mils
+[label_dangling]: Label not connected to anything
+    ; error
+    @(12400 mils, 6900 mils): Label 'LC_DMP_4'
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(12400 mils, 6900 mils): Horizontal Wire, length 200 mils
+[label_dangling]: Label not connected to anything
+    ; error
+    @(14800 mils, 6900 mils): Label 'LC_DMP_5'
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(14800 mils, 6900 mils): Horizontal Wire, length 200 mils
+[label_dangling]: Label not connected to anything
+    ; error
+    @(17200 mils, 6900 mils): Label 'LC_DMP_6'
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(17200 mils, 6900 mils): Horizontal Wire, length 200 mils
+[label_dangling]: Label not connected to anything
+    ; error
+    @(19600 mils, 6900 mils): Label 'LC_DMP_7'
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(19600 mils, 6900 mils): Horizontal Wire, length 200 mils
+
+ ** ERC messages: 16  Errors 8  Warnings 8

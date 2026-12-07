@@ -1,0 +1,121 @@
+Info: Processing symbol 'CB_AFE1:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'CB_DRV1:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'CB_DRV2:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'CB_DRV3:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'CB_DRV4:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'CB_MCU1:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'CB_PWR1:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'CB_PWR2:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'CH_AFE1:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'CH_DRV1:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'CH_DRV2:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'CH_DRV3:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'CH_DRV4:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'CH_MCU1:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'CH_PWR1:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'CH_PWR2:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C_BLK1:Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2'.
+Info: Processing symbol 'C_BLK2:Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2'.
+Info: Processing symbol 'C_BLK3:Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2'.
+Info: Processing symbol 'C_BLK4:Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2'.
+Info: Processing symbol 'C_BLK5:Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2'.
+Info: Processing symbol 'C_BLK6:Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2'.
+Info: Processing symbol 'C_BLK7:Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2'.
+Info: Processing symbol 'C_BLK8:Capacitor_THT:C_Rect_L7.2mm_W3.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2'.
+Info: Processing symbol 'C_HP1:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'C_HP2:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'J_AMB_MIC1:Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical'.
+Info: Processing symbol 'J_MCU_L1:Connector_PinSocket_2.54mm:PinSocket_1x22_P2.54mm_Vertical'.
+Info: Processing symbol 'J_MCU_R1:Connector_PinSocket_2.54mm:PinSocket_1x22_P2.54mm_Vertical'.
+Info: Processing symbol 'J_PIEZO1:Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical'.
+Info: Processing symbol 'J_PWR1:Connector_BarrelJack:BarrelJack_Horizontal'.
+Info: Processing symbol 'R_B1:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R_B2:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R_BCLK1:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R_DMP1:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'U_DRV1:Package_DIP:DIP-8_W7.62mm_Socket'.
+Info: Processing symbol 'R_DMP2:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'U_DRV2:Package_DIP:DIP-8_W7.62mm_Socket'.
+Info: Processing symbol 'R_DMP3:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'U_DRV3:Package_DIP:DIP-8_W7.62mm_Socket'.
+Info: Processing symbol 'R_DMP4:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'U_DRV4:Package_DIP:DIP-8_W7.62mm_Socket'.
+Info: Processing symbol 'R_DMP5:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'U_MAX98357A1:Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical'.
+Info: Processing symbol 'R_DMP6:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R_PWM2:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R_DMP7:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'U_PCM1:Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical'.
+Info: Processing symbol 'R_DMP8:Resistor_SMD:R_0805_2012Metric'.
+Info: Total warnings: 0, errors: 0.
+Info: Processing symbol 'R_FB1:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R_FB2:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R_IN1:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R_IN2:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R_LRCK1:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R_MCLK1:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R_PU1:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R_PU2:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R_PWM1:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'TCT8:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'R_PWM3:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R_PWM4:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R_PWM5:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R_PWM6:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R_PWM7:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R_PWM8:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'TCT1:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT2:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT3:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT4:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT5:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT6:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT7:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT9:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT10:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT11:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT12:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT13:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT14:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT15:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT16:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT17:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT18:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT19:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT20:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT21:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT22:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT23:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT24:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT25:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT26:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT27:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT28:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT29:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT30:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT31:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'TCT32:Aegis_Custom:TCT40-16T'.
+Info: Processing symbol 'U_AFE1:Package_SO:SOIC-8_3.9x4.9mm_P1.27mm'.
+Info: Processing symbol 'U_BME1:Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical'.
+Info: Processing symbol 'U_BUCK1:Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical'.
+Reconnected R_DMP1 pin 2 from unconnected-(R_DMP1-Pad2) to HV_40KHZ_CH0.
+Reconnected R_DMP2 pin 2 from unconnected-(R_DMP2-Pad2) to HV_40KHZ_CH1.
+Reconnected R_DMP3 pin 2 from unconnected-(R_DMP3-Pad2) to HV_40KHZ_CH2.
+Reconnected R_DMP4 pin 2 from unconnected-(R_DMP4-Pad2) to HV_40KHZ_CH3.
+Reconnected R_DMP5 pin 2 from unconnected-(R_DMP5-Pad2) to HV_40KHZ_CH4.
+Reconnected R_DMP7 pin 2 from unconnected-(R_DMP7-Pad2) to HV_40KHZ_CH6.
+Reconnected R_DMP8 pin 2 from unconnected-(R_DMP8-Pad2) to HV_40KHZ_CH7.
+Removed unused net unconnected-(R_DMP1-Pad2).
+Removed unused net unconnected-(R_DMP2-Pad2).
+Removed unused net unconnected-(R_DMP3-Pad2).
+Removed unused net unconnected-(R_DMP4-Pad2).
+Removed unused net unconnected-(R_DMP5-Pad2).
+Removed unused net unconnected-(R_DMP6-Pad2).
+Removed unused net unconnected-(R_DMP7-Pad2).
+Removed unused net unconnected-(R_DMP8-Pad2).
+
+
+Reconnected R_DMP6 pin 2 from unconnected-(R_DMP6-Pad2) to HV_40KHZ_CH5.
+
+
+Info: Total warnings: 0, errors: 0.
