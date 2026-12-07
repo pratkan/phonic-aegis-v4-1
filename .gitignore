@@ -17,3 +17,9 @@ __pycache__/
 venv/
 .DS_Store
 Thumbs.db
+
+# Local regenerated verification artifacts
+DRC.rpt
+DRC_FINAL.rpt
+verification/results/*.rpt
+verification/results/netlist.xml
