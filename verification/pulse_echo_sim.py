@@ -24,7 +24,7 @@ def run_pulse_echo_analysis(z_target_mm=250.0, f_hz=40000.0):
 
     # Focal SPL at target distance z_m (spherical spreading + air attenuation ~1.3 dB/m @ 40 kHz)
     alpha_db_m = 1.3
-    spl_focal = spl_1m - 20.0 * math.log10(max(z_m, 0.05)) - alpha_db_m * z_m
+    spl_focal = spl_1m - 20.0 * math.log10(max(z_m, 0.05) / 0.10) - alpha_db_m * max(z_m - 0.10, 0.0)
     p_rms = 20e-6 * (10.0 ** (spl_focal / 20.0))
     p_peak = p_rms * math.sqrt(2.0)
 
@@ -45,8 +45,8 @@ def run_pulse_echo_analysis(z_target_mm=250.0, f_hz=40000.0):
     snr_db = 20.0 * math.log10(max(v_echo_mv, 1e-6) / noise_floor_mv)
 
     # 8-channel radial phase law (4x8 array, 16.5 mm pitch)
-    xs = [(-3.5 + i) * 16.5e-3 for i in range(8)]
-    ys = [(-1.5 + j) * 16.5e-3 for j in range(4)]
+    xs = [(-3.5 + i) * 17.15e-3 for i in range(8)]
+    ys = [(-1.5 + j) * 17.15e-3 for j in range(4)]
     r_avg = [sum(math.hypot(x, y) for y in ys) / 4.0 for x in xs]
     phases_deg = [round(((math.hypot(r, z_m) - z_m) / lam * 360.0) % 360.0, 1) for r in r_avg]
 

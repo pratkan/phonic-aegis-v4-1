@@ -8,7 +8,7 @@
 #define RX_WINDOW_US      10000U      /* 10 ms capture -> up to 1.71 m range */
 #define ADC_SAMPLE_HZ     1000000U    /* 1 MSPS MCP6002 AFE sampling */
 #define SPEED_OF_SOUND    343.0f
-#define PITCH_M           0.0165f     /* 16.5 mm TCT40-16T pitch */
+#define PITCH_M           0.01715f     /* 17.15 mm TCT40-16T pitch */
 
 typedef enum {
     STATE_TX_BURST = 0,

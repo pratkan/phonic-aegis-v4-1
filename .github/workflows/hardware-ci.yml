@@ -27,7 +27,7 @@ jobs:
       - name: Run KiCad 9 ERC, DRC, Simulators & Portal Build
         run: |
           mkdir -p verification/results docs/assets
-          docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/work" -w /work kicad/kicad:9.0 sh -c "
+          docker run --rm -e HOME=/tmp --user "$(id -u):$(id -g)" -v "$PWD:/work" -w /work kicad/kicad:9.0 sh -c "
             kicad-cli sch erc --severity-all --units mm --output verification/results/ERC_CLOSED.rpt phonic_aegis_v4_1.kicad_sch &&
             cat verification/results/ERC_CLOSED.rpt &&
             kicad-cli sch erc --severity-error --exit-code-violations --units mm phonic_aegis_v4_1.kicad_sch &&
