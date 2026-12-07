@@ -1,0 +1,21 @@
+{
+  "target_range_mm": 250.0,
+  "round_trip_tof_ms": 1.458,
+  "focal_spl_db": 133.32,
+  "radiation_pressure_pa": 0.12,
+  "haptic_force_1cm2_mn": 0.01,
+  "afe_echo_amplitude_mv": 236.99,
+  "pulse_echo_snr_db": 42.2,
+  "blanking_window_us": 400,
+  "haptic_modulation_hz": 200,
+  "ch0_to_ch7_phase_deg": [
+    327.8,
+    182.8,
+    84.3,
+    32.3,
+    32.3,
+    84.3,
+    182.8,
+    327.8
+  ]
+}

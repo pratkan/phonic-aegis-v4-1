@@ -2,8 +2,8 @@
 
 [![Hardware CI/CD](https://github.com/pratkan/phonic-aegis-v4-1/actions/workflows/hardware-ci.yml/badge.svg)](https://github.com/pratkan/phonic-aegis-v4-1/actions/workflows/hardware-ci.yml)
 [![KiCad](https://img.shields.io/badge/KiCad-9.0-314CB0?logo=kicad&logoColor=white)](https://www.kicad.org/)
-[![ERC](https://img.shields.io/badge/Schematic%20ERC-0%20Errors%20%7C%200%20Warnings-2EA043)](verification/results/ERC_CLOSED.rpt)
-[![DRC](https://img.shields.io/badge/PCB%20DRC-0%20Violations%20%7C%200%20Unconnected-2EA043)](verification/results/DRC_FINAL.rpt)
+[![ERC](https://img.shields.io/badge/Schematic%20ERC-0%20Errors%20%7C%200%20Warnings-2EA043)](ERC_FINAL.rpt)
+[![DRC](https://img.shields.io/badge/PCB%20DRC-0%20Violations%20%7C%200%20Unconnected-2EA043)](DRC_FINAL.rpt)
 [![Live Portal](https://img.shields.io/badge/GitHub%20Pages-Live%20Portal-0969DA)](https://pratkan.github.io/phonic-aegis-v4-1/)
 
 **Phonic Aegis v4.1** is an open-hardware 40 kHz phased-array ultrasonic beamforming, closed-loop pulse-echo sonar, and 200 Hz mid-air haptic feedback platform—designed in KiCad 9.0 with an automated hardware CI/CD pipeline, `ngspice` verification digital twin, and 3D acoustic field simulator.
@@ -36,8 +36,8 @@ Built on a `151.63 mm × 168.01 mm` PCB in KiCad 9.0, Phonic Aegis v4.1 combines
 ### KiCad 9 Electrical & Design Rule Checks
 | Check | Scope | Result | Artifact |
 | :--- | :--- | :--- | :--- |
-| **Schematic ERC** | Errors & Warnings (`--severity-all`) | **PASS** — `0 Errors`, `0 Warnings` | `verification/results/ERC_CLOSED.rpt` |
-| **PCB DRC** | Errors & Unconnected Items (`--severity-error`) | **PASS** — `0 Violations`, `0 Unconnected Pads`, `0 Footprint Errors` | `verification/results/DRC_FINAL.rpt` |
+| **Schematic ERC** | Errors & Warnings (`--severity-all`) | **PASS** — `0 Errors`, `0 Warnings` | `ERC_FINAL.rpt` |
+| **PCB DRC** | Errors & Unconnected Items (`--severity-error`) | **PASS** — `0 Violations`, `0 Unconnected Pads`, `0 Footprint Errors` | `DRC_FINAL.rpt` |
 
 ### 3D Acoustic Array Beamforming (`verification/acoustic_sim.py`)
 * **Axial Peak Output:** `141.47 dB SPL @ Z = 100 mm` (`150 mm` focal law)
@@ -92,8 +92,8 @@ Run the exact CI verification suite using the stateless `kicad/kicad:9.0` contai
 ```bash
 mkdir -p verification/results docs/assets
 docker run --rm -e HOME=/tmp --user "$(id -u):$(id -g)" -v "$PWD:/work" -w /work kicad/kicad:9.0 sh -c "
-  kicad-cli sch erc --severity-error --exit-code-violations --units mm --output verification/results/ERC_CLOSED.rpt phonic_aegis_v4_1.kicad_sch &&
-  kicad-cli pcb drc --severity-error --exit-code-violations --units mm --output verification/results/DRC_FINAL.rpt phonic_aegis_v4_1.kicad_pcb &&
+  kicad-cli sch erc --severity-error --exit-code-violations --units mm --output ERC_FINAL.rpt phonic_aegis_v4_1.kicad_sch &&
+  kicad-cli pcb drc --severity-error --exit-code-violations --units mm --output DRC_FINAL.rpt phonic_aegis_v4_1.kicad_pcb &&
   python3 verification/acoustic_sim.py &&
   python3 verification/pulse_echo_sim.py &&
   python3 verification/build_release_portal.py
