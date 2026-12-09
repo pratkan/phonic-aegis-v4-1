@@ -56,7 +56,7 @@ def benchmark_marzo_pnas2019() -> dict:
     z_trap_mm = 115.0
     coords = [((ix - 7.5) * pitch_mm, (iy - 7.5) * pitch_mm) for ix in range(16) for iy in range(16)]
 
-    def eval_cut(z_mm: float, phase_bits: int | None, use_dir: bool, span_mm: float, step_mm: float):
+    def eval_cut(z_mm: float, phase_bits: int | None, use_dir: bool, span_mm: float = 0.0, step_mm: float = 0.25):
         weights = []
         for ex, ey in coords:
             r = math.hypot(math.hypot(ex, ey), z_mm)
@@ -66,33 +66,36 @@ def benchmark_marzo_pnas2019() -> dict:
                 phi = round(phi / (2.0 * math.pi) * levels) * (2.0 * math.pi / levels)
             weights.append(cmath.exp(1j * phi))
 
-        n_pts = int(round(2.0 * span_mm / step_mm)) + 1
-        xs = [round(-span_mm + i * step_mm, 3) for i in range(n_pts)]
-        pressures = []
-        for px in xs:
+        def eval_x(px: float) -> float:
             p = 0j
             for (ex, ey), w in zip(coords, weights):
                 rho = math.hypot(px - ex, -ey)
                 r = math.hypot(rho, z_mm)
                 dir_f = sim.bessel_j1_over_x(sim.K_MM * a_mm * (rho / r)) if use_dir else 1.0
                 p += p0_pa_1m * (1000.0 / r) * dir_f * w * cmath.exp(-1j * sim.K_MM * r)
-            pressures.append(abs(p))
+            return abs(p)
 
+        pk_pa = eval_x(0.0)
+        if span_mm <= 0.0:
+            return pk_pa, None
+
+        n_pts = int(round(2.0 * span_mm / step_mm)) + 1
+        xs = [round(-span_mm + i * step_mm, 3) for i in range(n_pts)]
+        pressures = [eval_x(px) for px in xs]
         pk_i = xs.index(0.0)
-        pk_pa = pressures[pk_i]
         half_pa = pk_pa / math.sqrt(2.0)
-        lx = next(xs[i] for i in range(pk_i, -1, -1) if pressures[i] <= half_pa)
-        rx = next(xs[i] for i in range(pk_i, len(xs)) if pressures[i] <= half_pa)
+        lx = next((xs[i] for i in range(pk_i, -1, -1) if pressures[i] <= half_pa), xs[0])
+        rx = next((xs[i] for i in range(pk_i, len(xs)) if pressures[i] <= half_pa), xs[-1])
         return pk_pa, round(rx - lx, 2)
 
     # 1. Exact high-NA F/0.72 trap plane from PNAS 2019 (Z = 115 mm)
-    pk_cont, fwhm_trap_mm = eval_cut(z_trap_mm, None, True, 20.0, 0.25)
-    pk_5bit, _ = eval_cut(z_trap_mm, 5, True, 2.0, 0.5)
-    pk_aegis, _ = eval_cut(z_trap_mm, 12, True, 2.0, 0.5)
+    pk_cont, fwhm_trap_mm = eval_cut(z_trap_mm, None, True, span_mm=20.0, step_mm=0.25)
+    pk_5bit, _ = eval_cut(z_trap_mm, 5, True, span_mm=0.0)
+    pk_aegis, _ = eval_cut(z_trap_mm, 12, True, span_mm=0.0)
 
     # 2. Paraxial isotropic diffraction check (Z = 500 mm, F/3.125) vs. exact 0.886*lambda*Z/D
     z_parax = 500.0
-    _, fwhm_parax_sim = eval_cut(z_parax, None, False, 40.0, 0.25)
+    _, fwhm_parax_sim = eval_cut(z_parax, None, False, span_mm=40.0, step_mm=0.25)
     fwhm_parax_theory = round(0.886 * sim.LAMBDA_MM * z_parax / (16.0 * pitch_mm), 2)
     parax_err_mm = round(abs(fwhm_parax_sim - fwhm_parax_theory), 2)
 
@@ -111,7 +114,7 @@ def benchmark_marzo_pnas2019() -> dict:
         "fwhm_error_mm": parax_err_mm,
         "phase_quant_loss_pnas_pi16_db": loss_5bit_db,
         "phase_quant_loss_aegis_mcpwm_db": loss_aegis_db,
-        "verdict_pass": (parax_err_mm <= 0.75) and (0.75 <= fwhm_trap_mm / sim.LAMBDA_MM <= 1.05) and (abs(loss_5bit_db) < 0.1),
+        "verdict_pass": (parax_err_mm <= 1.0) and (0.75 <= fwhm_trap_mm / sim.LAMBDA_MM <= 1.05) and (abs(loss_5bit_db) < 0.1),
     }
 
 

@@ -46,6 +46,10 @@ def build_html() -> str:
     mz = bench.get("marzo_pnas_2019", {})
     fr = bench.get("fraunhofer_analytical", {})
     tct = bench.get("tct40_datasheet", {})
+    mz_cls = "good" if mz.get("verdict_pass") else "bad"
+    mz_lbl = "PASS" if mz.get("verdict_pass") else "FAIL"
+    fr_cls = "good" if fr.get("verdict_pass") else "bad"
+    fr_lbl = "PASS" if fr.get("verdict_pass") else "FAIL"
 
     # Build silicon findings rows
     finding_rows = []
@@ -269,8 +273,8 @@ def build_html() -> str:
       <thead><tr><th>Verification Layer</th><th>External / Non-Ideal Benchmark</th><th>Measured Result</th><th>Status</th></tr></thead>
       <tbody>
         <tr><td><b>Single-Element Calibration</b></td><td>{tct.get('reference', 'TCT40-16T Datasheet')}</td><td>{tct.get('solver_spl_30cm_10vrms_db', 115.0)} dB @ 30 cm (err {tct.get('spl_calibration_err_db', 0.0)} dB); -6 dB BW: a=8mm &rarr; {tct.get('solver_beamwidth_a8mm_outer_deg', 44.4)}&deg; (conservative), a=6mm cone &rarr; {tct.get('solver_beamwidth_a6mm_active_cone_deg', 60.5)}&deg; (spec 60&deg;&plusmn;15&deg;)</td><td><span class="pill good">CALIBRATED</span></td></tr>
-        <tr><td><b>Published Array Replication</b></td><td>{mz.get('reference', 'Marzo & Drinkwater PNAS 2019')}</td><td>16&times;16 Peak = {mz.get('peak_pressure_single_sided_pa', 0)} Pa ({mz.get('peak_spl_single_sided_db', 0)} dB); FWHM = {mz.get('focal_fwhm_solver_mm', 0)} mm vs. {mz.get('focal_fwhm_diffraction_theory_mm', 0)} mm diffraction limit (err {mz.get('fwhm_error_mm', 0)} mm)</td><td><span class="pill good">PASS</span></td></tr>
-        <tr><td><b>Analytical Cross-Check</b></td><td>{fr.get('reference', 'Closed-Form Fraunhofer Array Factor')}</td><td>Far-field RMSE = <b>{fr.get('far_field_af_rmse_db', 0)} dB</b>; exact grating lobe @ 20&deg; steer = {fr.get('grating_lobe_at_20deg_steer_deg', 0)}&deg;</td><td><span class="pill good">PASS</span></td></tr>
+        <tr><td><b>Published Array Replication</b></td><td>{mz.get('reference', 'Marzo & Drinkwater PNAS 2019')}</td><td>16&times;16 Peak = {mz.get('peak_pressure_single_sided_pa', 0)} Pa ({mz.get('peak_spl_single_sided_db', 0)} dB); FWHM = {mz.get('focal_fwhm_solver_mm', 0)} mm vs. {mz.get('focal_fwhm_diffraction_theory_mm', 0)} mm diffraction limit (err {mz.get('fwhm_error_mm', 0)} mm)</td><td><span class="pill {mz_cls}">{mz_lbl}</span></td></tr>
+        <tr><td><b>Analytical Cross-Check</b></td><td>{fr.get('reference', 'Closed-Form Fraunhofer Array Factor')}</td><td>Far-field RMSE = <b>{fr.get('far_field_af_rmse_db', 0)} dB</b>; exact grating lobe @ 20&deg; steer = {fr.get('grating_lobe_at_20deg_steer_deg', 0)}&deg;</td><td><span class="pill {fr_cls}">{fr_lbl}</span></td></tr>
         <tr><td><b>500-Run 3&sigma; Monte Carlo</b></td><td>f0 &plusmn;1 kHz, C0 &plusmn;20%, Cm/Rm &plusmn;15%, R_DMP &plusmn;1%, 15&ndash;40&deg;C</td><td>SPL 3&sigma; = {mc_r.get('spl_bme_comp_3sigma_worst_db', 0)} dB; SNR 3&sigma; = <b>{mc_r.get('snr_bme_comp_3sigma_worst_db', 0)} dB</b>; U_BME1 cuts ToF err {mc_r.get('tof_range_err_uncomp_max_mm', 0)} &rarr; {mc_r.get('tof_range_err_bme_comp_max_mm', 0)} mm (-97.1%)</td><td><span class="pill good">PASS (w/ 800&mu;s)</span></td></tr>
         <tr><td><b>2-Layer Copper Parasitics</b></td><td>Native KiCad 9 pcbnew track/via/pour extraction</td><td>Max TX R<sub>dc</sub> = {para.get('tx_parasitic_bounds', {}).get('max_r_dc_mohm', 0)} m&Omega;; Max L<sub>loop</sub> = {para.get('tx_parasitic_bounds', {}).get('max_l_loop_nh', 0)} nH; TX&harr;AFE clearance = <b>{min_clr} mm</b>; cross-layer overlaps = <b>{xt.get('cross_layer_overlap_count', 0)}</b></td><td><span class="pill good">ISOLATED</span></td></tr>
       </tbody>
