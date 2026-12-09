@@ -1,0 +1,105 @@
+{
+  "z_focal_mm": 150.0,
+  "lambda_mm": 8.58,
+  "pitch_mm": 17.15,
+  "grating_free_fov_half_angle_deg": 14.49,
+  "rev41_root_cause": "Rev 4.1 PCB wires CH0..CH7 as 2 horizontal half-rows x 4 rows (51.45 mm = 6.0 lambda per channel along X), causing 1.30-lambda Fresnel curvature self-cancellation at boresight (split +/-4.5 deg beam) and only 2-DOF azimuth steering.",
+  "rev42_fix": "Rewire CH0..CH7 as 8 vertical columns (4 rows per column), cutting intra-channel Fresnel curvature to 0.226 lambda and restoring full 8-DOF X-axis azimuth steering within the +/-14.5 deg grating-free envelope.",
+  "broadside_split_v41": {
+    "spl_at_0deg_db": 136.8,
+    "neg_peak_deg": -12.0,
+    "neg_peak_spl_db": 140.4,
+    "pos_peak_deg": 12.0,
+    "pos_peak_spl_db": 140.4,
+    "boresight_null_depth_db": 3.6,
+    "is_split_beam": true
+  },
+  "broadside_split_v42": {
+    "spl_at_0deg_db": 144.71,
+    "neg_peak_deg": -0.5,
+    "neg_peak_spl_db": 144.52,
+    "pos_peak_deg": 0.5,
+    "pos_peak_spl_db": 144.52,
+    "boresight_null_depth_db": -0.19,
+    "is_split_beam": false
+  },
+  "comparison_table": [
+    {
+      "target_deg": 0.0,
+      "v41_halfrow_peak_deg": -4.5,
+      "v41_halfrow_spl_db": 139.62,
+      "v41_halfrow_psll_db": 0.86,
+      "v42_column_peak_deg": 0.0,
+      "v42_column_spl_db": 144.71,
+      "v42_column_psll_db": -6.21,
+      "ideal_32ch_spl_db": 147.0,
+      "v42_gain_over_v41_db": 5.09
+    },
+    {
+      "target_deg": 5.0,
+      "v41_halfrow_peak_deg": 5.0,
+      "v41_halfrow_spl_db": 140.17,
+      "v41_halfrow_psll_db": 0.68,
+      "v42_column_peak_deg": 5.0,
+      "v42_column_spl_db": 144.56,
+      "v42_column_psll_db": -4.31,
+      "ideal_32ch_spl_db": 146.85,
+      "v42_gain_over_v41_db": 4.39
+    },
+    {
+      "target_deg": 10.0,
+      "v41_halfrow_peak_deg": 10.5,
+      "v41_halfrow_spl_db": 139.93,
+      "v41_halfrow_psll_db": 1.91,
+      "v42_column_peak_deg": 10.0,
+      "v42_column_spl_db": 144.06,
+      "v42_column_psll_db": -2.44,
+      "ideal_32ch_spl_db": 146.41,
+      "v42_gain_over_v41_db": 4.13
+    },
+    {
+      "target_deg": 14.5,
+      "v41_halfrow_peak_deg": 14.0,
+      "v41_halfrow_spl_db": 141.79,
+      "v41_halfrow_psll_db": -0.11,
+      "v42_column_peak_deg": 14.5,
+      "v42_column_spl_db": 143.29,
+      "v42_column_psll_db": -0.75,
+      "ideal_32ch_spl_db": 145.71,
+      "v42_gain_over_v41_db": 1.5
+    },
+    {
+      "target_deg": 15.0,
+      "v41_halfrow_peak_deg": 14.5,
+      "v41_halfrow_spl_db": 141.88,
+      "v41_halfrow_psll_db": -0.06,
+      "v42_column_peak_deg": 15.0,
+      "v42_column_spl_db": 143.18,
+      "v42_column_psll_db": -0.58,
+      "ideal_32ch_spl_db": 145.62,
+      "v42_gain_over_v41_db": 1.3
+    },
+    {
+      "target_deg": 20.0,
+      "v41_halfrow_peak_deg": 20.5,
+      "v41_halfrow_spl_db": 140.26,
+      "v41_halfrow_psll_db": 1.57,
+      "v42_column_peak_deg": 20.0,
+      "v42_column_spl_db": 141.8,
+      "v42_column_psll_db": 1.05,
+      "ideal_32ch_spl_db": 144.36,
+      "v42_gain_over_v41_db": 1.54
+    },
+    {
+      "target_deg": 30.0,
+      "v41_halfrow_peak_deg": 31.0,
+      "v41_halfrow_spl_db": 133.81,
+      "v41_halfrow_psll_db": 6.81,
+      "v42_column_peak_deg": 31.5,
+      "v42_column_spl_db": 137.1,
+      "v42_column_psll_db": 3.99,
+      "ideal_32ch_spl_db": 140.05,
+      "v42_gain_over_v41_db": 3.29
+    }
+  ]
+}

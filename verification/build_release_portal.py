@@ -452,7 +452,7 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
 """
-    (WORKFLOW_DIR / "hardware-ci.yml").write_text(yml, encoding="utf-8")
+    # Preserved: keep decoupled Docker workflow in .github/workflows/hardware-ci.yml
 
     gi = ROOT / ".gitignore"
     if not gi.exists():
@@ -482,7 +482,7 @@ def main():
     build_portal(drc, erc, bom, manifest, ac)
     build_ci_files()
 
-    print("[OK  ] Generated DVPR.md, docs/index.html, and .github/workflows/hardware-ci.yml")
+    print("[OK  ] Generated DVPR.md, docs/index.html, (workflow preserved)")
     print(f"[INFO] ERC: {erc['status']} | DRC: {drc['status']}")
 
 

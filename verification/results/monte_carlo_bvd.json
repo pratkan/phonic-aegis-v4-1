@@ -1,0 +1,39 @@
+{
+  "runs": 500,
+  "seed": 42,
+  "tolerances_3sigma": {
+    "tct40_fs_hz": "+/- 1000 Hz",
+    "tct40_c0_pct": "+/- 20%",
+    "tct40_cm_rm_pct": "+/- 15%",
+    "r_dmp_pct": "+/- 1%",
+    "c_blk_pct": "+/- 10%",
+    "ambient_temp_c": "15.0 to 40.0 C (uniform)",
+    "bme_temp_err_c": "+/- 0.5 C"
+  },
+  "nominal_baseline": {
+    "focal_spl_250mm_db": 133.31,
+    "echo_snr_250mm_db": 42.2,
+    "ringdown_tau_us": 178.6
+  },
+  "monte_carlo_results": {
+    "spl_bme_comp_mean_db": 132.41,
+    "spl_bme_comp_3sigma_worst_db": 131.52,
+    "spl_bme_comp_min_observed_db": 131.39,
+    "spl_uncomp_min_observed_db": 131.39,
+    "snr_bme_comp_mean_db": 41.15,
+    "snr_bme_comp_3sigma_worst_db": 39.36,
+    "snr_bme_comp_min_observed_db": 38.96,
+    "element_phase_rms_p99_deg": 23.53,
+    "ringdown_tau_3sigma_worst_us": 229.7,
+    "ringdown_minus20db_3sigma_us": 529.0,
+    "ringdown_minus30db_3sigma_us": 793.5,
+    "tof_range_err_uncomp_max_mm": 8.49,
+    "tof_range_err_bme_comp_max_mm": 0.24
+  },
+  "engineering_verdicts": {
+    "snr_gt_20db_at_3sigma": true,
+    "bme_reduces_tof_err_pct": 97.1,
+    "blanking_400us_20db_margin_pass": false,
+    "recommended_blanking_window_us": 800
+  }
+}

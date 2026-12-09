@@ -1,0 +1,355 @@
+{
+  "board": "phonic_aegis_v4_1.kicad_pcb",
+  "copper_assumptions": "1 oz (35 um) FR4 1.6 mm, 25 C",
+  "copper_zones": [
+    {
+      "net": "GND",
+      "layer": "B.Cu",
+      "filled": true
+    }
+  ],
+  "layer_return_path_summary": {
+    "total_fcu_route_mm": 2717.7,
+    "total_bcu_non_gnd_slot_mm": 558.8,
+    "total_bcu_gnd_trace_mm": 0.0,
+    "total_vias": 67,
+    "bcu_slot_ratio_pct": 17.1
+  },
+  "tx_parasitic_bounds": {
+    "tx_nets_analyzed": 24,
+    "max_r_dc_mohm": 191.46,
+    "max_l_loop_nh": 113.8,
+    "l_mismatch_nh": 108.1,
+    "worst_tx_net": "HV_40KHZ_CH1"
+  },
+  "afe_nets_found": [
+    "CMRR_OUT",
+    "N$1",
+    "N$2",
+    "N$3",
+    "N$4",
+    "N$5",
+    "N$6",
+    "STR_AC",
+    "THY_AC",
+    "VREF_1V65"
+  ],
+  "crosstalk_audit_tx_vs_afe": {
+    "tx_segments_checked": 217,
+    "afe_segments_checked": 72,
+    "min_same_layer_clearance": {
+      "tx_net": "PWM_CH4",
+      "afe_net": "N$4",
+      "layer": "F.Cu",
+      "clearance_mm": 8.5
+    },
+    "cross_layer_overlap_pairs": [],
+    "cross_layer_overlap_count": 0
+  },
+  "critical_nets": {
+    "CMRR_OUT": {
+      "role": "AFE_ANALOG",
+      "length_mm": 103.22,
+      "bcu_slot_mm": 3.0,
+      "vias": 2,
+      "r_dc_mohm": 206.36,
+      "l_loop_nh": 83.8
+    },
+    "GND": {
+      "role": "POWER_GND",
+      "length_mm": 34.18,
+      "bcu_slot_mm": 0.0,
+      "vias": 16,
+      "r_dc_mohm": 80.11,
+      "l_loop_nh": 36.9
+    },
+    "HV_40KHZ_CH0": {
+      "role": "TX_HIGH_DIDT",
+      "length_mm": 114.62,
+      "bcu_slot_mm": 0.0,
+      "vias": 0,
+      "r_dc_mohm": 152.22,
+      "l_loop_nh": 91.7
+    },
+    "HV_40KHZ_CH1": {
+      "role": "TX_HIGH_DIDT",
+      "length_mm": 141.44,
+      "bcu_slot_mm": 76.74,
+      "vias": 1,
+      "r_dc_mohm": 191.46,
+      "l_loop_nh": 113.8
+    },
+    "HV_40KHZ_CH2": {
+      "role": "TX_HIGH_DIDT",
+      "length_mm": 96.95,
+      "bcu_slot_mm": 27.83,
+      "vias": 4,
+      "r_dc_mohm": 133.36,
+      "l_loop_nh": 80.0
+    },
+    "HV_40KHZ_CH3": {
+      "role": "TX_HIGH_DIDT",
+      "length_mm": 111.44,
+      "bcu_slot_mm": 48.4,
+      "vias": 1,
+      "r_dc_mohm": 149.24,
+      "l_loop_nh": 89.7
+    },
+    "HV_40KHZ_CH4": {
+      "role": "TX_HIGH_DIDT",
+      "length_mm": 80.87,
+      "bcu_slot_mm": 0.0,
+      "vias": 0,
+      "r_dc_mohm": 104.76,
+      "l_loop_nh": 64.7
+    },
+    "HV_40KHZ_CH5": {
+      "role": "TX_HIGH_DIDT",
+      "length_mm": 82.99,
+      "bcu_slot_mm": 0.0,
+      "vias": 0,
+      "r_dc_mohm": 107.74,
+      "l_loop_nh": 66.4
+    },
+    "HV_40KHZ_CH6": {
+      "role": "TX_HIGH_DIDT",
+      "length_mm": 82.17,
+      "bcu_slot_mm": 11.38,
+      "vias": 1,
+      "r_dc_mohm": 108.07,
+      "l_loop_nh": 66.3
+    },
+    "HV_40KHZ_CH7": {
+      "role": "TX_HIGH_DIDT",
+      "length_mm": 61.73,
+      "bcu_slot_mm": 0.0,
+      "vias": 0,
+      "r_dc_mohm": 77.8,
+      "l_loop_nh": 49.4
+    },
+    "LC_BLK_0": {
+      "role": "TX_HIGH_DIDT",
+      "length_mm": 7.08,
+      "bcu_slot_mm": 0.0,
+      "vias": 0,
+      "r_dc_mohm": 13.94,
+      "l_loop_nh": 5.7
+    },
+    "LC_BLK_1": {
+      "role": "TX_HIGH_DIDT",
+      "length_mm": 12.48,
+      "bcu_slot_mm": 0.0,
+      "vias": 0,
+      "r_dc_mohm": 24.6,
+      "l_loop_nh": 10.0
+    },
+    "LC_BLK_2": {
+      "role": "TX_HIGH_DIDT",
+      "length_mm": 7.08,
+      "bcu_slot_mm": 0.0,
+      "vias": 0,
+      "r_dc_mohm": 13.94,
+      "l_loop_nh": 5.7
+    },
+    "LC_BLK_3": {
+      "role": "TX_HIGH_DIDT",
+      "length_mm": 12.98,
+      "bcu_slot_mm": 0.0,
+      "vias": 0,
+      "r_dc_mohm": 25.57,
+      "l_loop_nh": 10.4
+    },
+    "LC_BLK_4": {
+      "role": "TX_HIGH_DIDT",
+      "length_mm": 7.08,
+      "bcu_slot_mm": 0.0,
+      "vias": 0,
+      "r_dc_mohm": 13.94,
+      "l_loop_nh": 5.7
+    },
+    "LC_BLK_5": {
+      "role": "TX_HIGH_DIDT",
+      "length_mm": 12.48,
+      "bcu_slot_mm": 0.0,
+      "vias": 0,
+      "r_dc_mohm": 24.6,
+      "l_loop_nh": 10.0
+    },
+    "LC_BLK_6": {
+      "role": "TX_HIGH_DIDT",
+      "length_mm": 7.08,
+      "bcu_slot_mm": 0.0,
+      "vias": 0,
+      "r_dc_mohm": 13.94,
+      "l_loop_nh": 5.7
+    },
+    "LC_BLK_7": {
+      "role": "TX_HIGH_DIDT",
+      "length_mm": 12.98,
+      "bcu_slot_mm": 0.0,
+      "vias": 0,
+      "r_dc_mohm": 25.57,
+      "l_loop_nh": 10.4
+    },
+    "N$1": {
+      "role": "AFE_ANALOG",
+      "length_mm": 19.35,
+      "bcu_slot_mm": 0.0,
+      "vias": 0,
+      "r_dc_mohm": 38.13,
+      "l_loop_nh": 15.5
+    },
+    "N$2": {
+      "role": "AFE_ANALOG",
+      "length_mm": 23.21,
+      "bcu_slot_mm": 0.0,
+      "vias": 0,
+      "r_dc_mohm": 45.72,
+      "l_loop_nh": 18.6
+    },
+    "N$3": {
+      "role": "AFE_ANALOG",
+      "length_mm": 10.56,
+      "bcu_slot_mm": 0.0,
+      "vias": 0,
+      "r_dc_mohm": 20.8,
+      "l_loop_nh": 8.4
+    },
+    "N$4": {
+      "role": "AFE_ANALOG",
+      "length_mm": 40.79,
+      "bcu_slot_mm": 5.5,
+      "vias": 2,
+      "r_dc_mohm": 83.37,
+      "l_loop_nh": 33.8
+    },
+    "N$5": {
+      "role": "AFE_ANALOG",
+      "length_mm": 46.81,
+      "bcu_slot_mm": 0.0,
+      "vias": 0,
+      "r_dc_mohm": 92.23,
+      "l_loop_nh": 37.4
+    },
+    "N$6": {
+      "role": "AFE_ANALOG",
+      "length_mm": 132.19,
+      "bcu_slot_mm": 0.0,
+      "vias": 0,
+      "r_dc_mohm": 260.45,
+      "l_loop_nh": 105.8
+    },
+    "PWM_CH0": {
+      "role": "TX_HIGH_DIDT",
+      "length_mm": 86.74,
+      "bcu_slot_mm": 23.69,
+      "vias": 3,
+      "r_dc_mohm": 175.41,
+      "l_loop_nh": 71.2
+    },
+    "PWM_CH1": {
+      "role": "TX_HIGH_DIDT",
+      "length_mm": 81.74,
+      "bcu_slot_mm": 9.19,
+      "vias": 3,
+      "r_dc_mohm": 165.54,
+      "l_loop_nh": 67.2
+    },
+    "PWM_CH2": {
+      "role": "TX_HIGH_DIDT",
+      "length_mm": 74.35,
+      "bcu_slot_mm": 15.2,
+      "vias": 3,
+      "r_dc_mohm": 150.99,
+      "l_loop_nh": 61.3
+    },
+    "PWM_CH3": {
+      "role": "TX_HIGH_DIDT",
+      "length_mm": 82.4,
+      "bcu_slot_mm": 9.0,
+      "vias": 2,
+      "r_dc_mohm": 165.35,
+      "l_loop_nh": 67.1
+    },
+    "PWM_CH4": {
+      "role": "TX_HIGH_DIDT",
+      "length_mm": 84.44,
+      "bcu_slot_mm": 11.5,
+      "vias": 4,
+      "r_dc_mohm": 172.38,
+      "l_loop_nh": 70.0
+    },
+    "PWM_CH5": {
+      "role": "TX_HIGH_DIDT",
+      "length_mm": 26.71,
+      "bcu_slot_mm": 0.0,
+      "vias": 0,
+      "r_dc_mohm": 52.63,
+      "l_loop_nh": 21.4
+    },
+    "PWM_CH6": {
+      "role": "TX_HIGH_DIDT",
+      "length_mm": 43.65,
+      "bcu_slot_mm": 12.79,
+      "vias": 1,
+      "r_dc_mohm": 87.51,
+      "l_loop_nh": 35.5
+    },
+    "PWM_CH7": {
+      "role": "TX_HIGH_DIDT",
+      "length_mm": 55.13,
+      "bcu_slot_mm": 6.21,
+      "vias": 3,
+      "r_dc_mohm": 113.12,
+      "l_loop_nh": 45.9
+    },
+    "PWR_12V": {
+      "role": "POWER_GND",
+      "length_mm": 208.44,
+      "bcu_slot_mm": 0.0,
+      "vias": 0,
+      "r_dc_mohm": 55.5,
+      "l_loop_nh": 166.8
+    },
+    "PWR_3V3": {
+      "role": "POWER_GND",
+      "length_mm": 210.57,
+      "bcu_slot_mm": 53.82,
+      "vias": 11,
+      "r_dc_mohm": 312.85,
+      "l_loop_nh": 175.1
+    },
+    "PWR_5V": {
+      "role": "POWER_GND",
+      "length_mm": 132.06,
+      "bcu_slot_mm": 71.97,
+      "vias": 1,
+      "r_dc_mohm": 109.91,
+      "l_loop_nh": 106.2
+    },
+    "STR_AC": {
+      "role": "AFE_ANALOG",
+      "length_mm": 10.89,
+      "bcu_slot_mm": 0.0,
+      "vias": 0,
+      "r_dc_mohm": 21.46,
+      "l_loop_nh": 8.7
+    },
+    "THY_AC": {
+      "role": "AFE_ANALOG",
+      "length_mm": 11.73,
+      "bcu_slot_mm": 0.0,
+      "vias": 0,
+      "r_dc_mohm": 23.11,
+      "l_loop_nh": 9.4
+    },
+    "VREF_1V65": {
+      "role": "AFE_ANALOG",
+      "length_mm": 24.82,
+      "bcu_slot_mm": 0.0,
+      "vias": 0,
+      "r_dc_mohm": 48.91,
+      "l_loop_nh": 19.9
+    }
+  }
+}
