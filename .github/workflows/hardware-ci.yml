@@ -1,4 +1,4 @@
-name: Phonic Aegis v4.1 Hardware CI/CD
+name: Phonic Aegis Hardware-as-Code CI/CD
 
 on:
   push:
@@ -18,26 +18,35 @@ concurrency:
 
 jobs:
   verify-and-build:
-    name: KiCad 9 ERC/DRC, Acoustic Sim & Portal Build
+    name: KiCad 9, Silicon Audit, Monte Carlo, Compiled-C SIL & Portal
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Run KiCad 9 ERC, DRC, Simulators & Portal Build
+      - name: Run KiCad 9 ERC/DRC, Physics, Parasitics & Calibration
         run: |
           mkdir -p verification/results docs/assets
           docker run --rm -e HOME=/tmp --user "$(id -u):$(id -g)" -v "$PWD:/work" -w /work kicad/kicad:9.0 sh -c "
             kicad-cli sch erc --severity-all --units mm --output verification/results/ERC_CLOSED.rpt phonic_aegis_v4_1.kicad_sch &&
-            cat verification/results/ERC_CLOSED.rpt &&
             kicad-cli sch erc --severity-error --exit-code-violations --units mm phonic_aegis_v4_1.kicad_sch &&
             kicad-cli pcb drc --severity-all --units mm --output verification/results/DRC_WARNINGS.rpt phonic_aegis_v4_1.kicad_pcb &&
-            cat verification/results/DRC_WARNINGS.rpt &&
             kicad-cli pcb drc --severity-error --exit-code-violations --units mm --output verification/results/DRC_FINAL.rpt phonic_aegis_v4_1.kicad_pcb &&
+            python3 verification/silicon_audit.py --pcb phonic_aegis_v4_1.kicad_pcb --out verification/results/silicon_audit_v4_1_baseline.json --allow-fail &&
+            python3 verification/monte_carlo_bvd.py &&
+            python3 verification/compare_array_topology.py &&
+            python3 verification/pcb_parasitics.py &&
+            python3 verification/hydrophone_benchmark.py &&
             python3 verification/acoustic_sim.py &&
             python3 verification/pulse_echo_sim.py &&
             python3 verification/build_release_portal.py
           "
+
+      - name: Run Compiled-C Closed-Loop SIL Co-Simulation & Build Adversarial Portal
+        run: |
+          python3 verification/sil_closed_loop.py
+          python3 -c "import json,sys; d=json.load(open('verification/results/sil_closed_loop.json')); assert 'COMPILED_C_NATIVE' in d['execution_mode']; assert d['rev42_800us_blanking']['pass'] is True; assert d['rev41_400us_blanking']['pass'] is False; print('CI GATE PASS:', d['execution_mode'])"
+          python3 verification/build_adversarial_portal.py
 
       - name: Upload GitHub Pages Artifact
         if: github.ref == 'refs/heads/main'

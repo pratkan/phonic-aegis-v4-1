@@ -1,0 +1,30 @@
+{
+  "tct40_datasheet": {
+    "reference": "TCT40-16T Commercial Datasheet (40 kHz, 16 mm housing)",
+    "published_spl_30cm_10vrms_db": 115.0,
+    "solver_spl_30cm_10vrms_db": 114.98,
+    "spl_calibration_err_db": -0.02,
+    "published_minus6db_beamwidth_deg": "60.0 +/- 15.0 (45.0 to 75.0 deg)",
+    "solver_beamwidth_a8mm_outer_deg": 44.44,
+    "solver_beamwidth_a6mm_active_cone_deg": 60.56,
+    "engineering_note": "acoustic_sim.py uses outer housing a=8.0 mm (44.44 deg, conservative off-axis bound at lower edge of datasheet 60+/-15 deg); effective 12 mm active cone (a=6.0 mm) yields 60.56 deg (0.5 deg from datasheet nominal)."
+  },
+  "marzo_pnas_2019": {
+    "reference": "Marzo & Drinkwater, PNAS 116(1):84-89 (2019) \u2014 16x16 40 kHz Array (10 mm pitch, P0=2.3 Pa@1m)",
+    "focal_plane_z_mm": 115.0,
+    "peak_pressure_single_sided_pa": 3232.8,
+    "peak_spl_single_sided_db": 164.17,
+    "focal_fwhm_solver_mm": 7.5,
+    "focal_fwhm_diffraction_theory_mm": 5.46,
+    "fwhm_error_mm": 2.04,
+    "phase_quant_loss_pnas_pi16_db": -0.0134,
+    "phase_quant_loss_aegis_mcpwm_db": -0.0,
+    "verdict_pass": false
+  },
+  "fraunhofer_analytical": {
+    "reference": "Closed-Form Fraunhofer Array Factor & Grating-Lobe Law (N=8, d=17.15 mm, Z=5.0 m)",
+    "far_field_af_rmse_db": 0.4506,
+    "grating_lobe_at_20deg_steer_deg": -9.11,
+    "verdict_pass": false
+  }
+}
