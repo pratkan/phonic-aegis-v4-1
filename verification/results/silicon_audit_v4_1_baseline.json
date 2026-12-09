@@ -1,0 +1,72 @@
+{
+  "board": "phonic_aegis_v4_1.kicad_pcb",
+  "target_mcu": "ESP32-S3-DevKitC-1 v1.1 (N16R8 / N32R16V Octal-PSRAM safe)",
+  "status": "FAIL",
+  "fatal_count": 7,
+  "warning_count": 2,
+  "findings": [
+    {
+      "severity": "FATAL",
+      "code": "OVERVOLTAGE_5V_COLLISION",
+      "location": "J_MCU_L1 Pin 3 (RST)",
+      "net": "PWR_5V",
+      "detail": "5V rail 'PWR_5V' routed to RST (EN_3V3). Max rating 3.6V; 5V belongs on J_MCU_L1 Pin 21."
+    },
+    {
+      "severity": "WARNING",
+      "code": "ONBOARD_RGB_CONTENTION",
+      "location": "J_MCU_R1 Pin 10 (GPIO38)",
+      "net": "I2C_SCL",
+      "detail": "'I2C_SCL' shares GPIO38 with the onboard WS2812 RGB LED (RGB_LED_V1_1)."
+    },
+    {
+      "severity": "FATAL",
+      "code": "OCTAL_PSRAM_CONFLICT",
+      "location": "J_MCU_R1 Pin 11 (GPIO37)",
+      "net": "PWM_CH0",
+      "detail": "'PWM_CH0' uses GPIO37, reserved internally for Octal SPI Flash/PSRAM on N16R8 & N32R16V modules."
+    },
+    {
+      "severity": "FATAL",
+      "code": "OCTAL_PSRAM_CONFLICT",
+      "location": "J_MCU_R1 Pin 12 (GPIO36)",
+      "net": "PWM_CH1",
+      "detail": "'PWM_CH1' uses GPIO36, reserved internally for Octal SPI Flash/PSRAM on N16R8 & N32R16V modules."
+    },
+    {
+      "severity": "FATAL",
+      "code": "OCTAL_PSRAM_CONFLICT",
+      "location": "J_MCU_R1 Pin 13 (GPIO35)",
+      "net": "PWM_CH2",
+      "detail": "'PWM_CH2' uses GPIO35, reserved internally for Octal SPI Flash/PSRAM on N16R8 & N32R16V modules."
+    },
+    {
+      "severity": "FATAL",
+      "code": "STRAPPING_PIN_HAZARD",
+      "location": "J_MCU_R1 Pin 14 (GPIO0)",
+      "net": "PWM_CH3",
+      "detail": "'PWM_CH3' drives boot-strapping pin GPIO0 (risks download-mode lock or 1.8V VDD_SPI mismatch)."
+    },
+    {
+      "severity": "FATAL",
+      "code": "STRAPPING_PIN_HAZARD",
+      "location": "J_MCU_R1 Pin 15 (GPIO45)",
+      "net": "PWM_CH4",
+      "detail": "'PWM_CH4' drives boot-strapping pin GPIO45 (risks download-mode lock or 1.8V VDD_SPI mismatch)."
+    },
+    {
+      "severity": "WARNING",
+      "code": "ONBOARD_RGB_CONTENTION",
+      "location": "J_MCU_R1 Pin 16 (GPIO48)",
+      "net": "AMP_SD",
+      "detail": "'AMP_SD' shares GPIO48 with the onboard WS2812 RGB LED (RGB_LED_V1_0)."
+    },
+    {
+      "severity": "FATAL",
+      "code": "OPEN_CLOSED_LOOP_PATH",
+      "location": "J_MCU_L1 / J_MCU_R1 (ADC1_CH0..CH9)",
+      "net": "MISSING (AFE_OUT)",
+      "detail": "Closed-loop pulse-echo AFE output (U_AFE1 MCP6002) is not routed to any ADC1-capable MCU pin."
+    }
+  ]
+}
