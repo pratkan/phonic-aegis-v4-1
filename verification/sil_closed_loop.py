@@ -3,13 +3,6 @@
 Phonic Aegis — Closed-Loop C Firmware Software-in-the-Loop (SIL) Co-Simulator
 Compiles firmware/aegis_core.c via gcc into a native shared library when available (CI),
 or runs a bit-exact IEEE-754 float32 mirror locally when no C compiler is installed.
-
-Tests a 2.0-second dynamic scenario (400 frames @ 200 Hz):
-  - Initial lock acquisition (250 mm startup -> 180 mm target)
-  - Moving target ramp (180 mm -> 380 mm @ 267 mm/s) + ambient thermal drift (20 -> 35 C)
-  - Abrupt step drop (380 mm -> 220 mm)
-  - 15-frame acoustic occlusion / dropout (verifies hold without divergence)
-  - A/B comparison: Rev 4.1 (400 us blanking) vs. Rev 4.2 (800 us 3-sigma blanking)
 """
 import argparse
 import cmath
@@ -31,15 +24,34 @@ PITCH_M = 0.01715
 FREQ_HZ = 40000.0
 PWM_PERIOD = 4000
 TX_BURST_US = 200.0
-RX_SAMPLES = 3000          # 3.0 ms @ 1 MSPS (1 sample = 1 us)
-RINGDOWN_TAU_US = 229.7    # 3-sigma worst-case from monte_carlo_bvd.json
+RX_SAMPLES = 3000
+RINGDOWN_TAU_US = 229.7
 RINGDOWN_AMP_COUNTS = 1800.0
 ADC_MID = 2048
-ADC_NOISE_SIGMA = 9.0      # Realistic MCP6002 thermal + 2-layer EMI floor (~7.2 mVrms)
+ADC_NOISE_SIGMA = 9.0
+C_MIN_MPS = 320.0
+C_MAX_MPS = 370.0
+C_NOMINAL_MPS = 343.2
 
 
 def f32(x: float) -> float:
     return struct.unpack("<f", struct.pack("<f", x))[0]
+
+
+def clamp_safe(x: float, lo: float, hi: float, fallback: float, counter=None) -> float:
+    if not math.isfinite(x):
+        if counter is not None:
+            counter["fault_clamps"] += 1
+        return f32(fallback)
+    if x < lo:
+        if counter is not None:
+            counter["fault_clamps"] += 1
+        return f32(lo)
+    if x > hi:
+        if counter is not None:
+            counter["fault_clamps"] += 1
+        return f32(hi)
+    return f32(x)
 
 
 def speed_of_sound(temp_c: float) -> float:
@@ -53,6 +65,7 @@ class TrackerStruct(ctypes.Structure):
         ("blank_us", ctypes.c_float),
         ("locked_frames", ctypes.c_int),
         ("dropout_frames", ctypes.c_int),
+        ("fault_clamps", ctypes.c_int),
     ]
 
 
@@ -66,13 +79,16 @@ class AegisCoreBackend:
         if compiler and C_SRC.exists():
             so_path = ROOT / "verification" / "results" / "libaegis_core.so"
             so_path.parent.mkdir(parents=True, exist_ok=True)
-            cmd = [compiler, "-O2", "-shared", "-fPIC", str(C_SRC), "-lm", "-o", str(so_path)]
+            cmd = [compiler, "-O2", "-Wall", "-Wextra", "-Werror", "-shared", "-fPIC", str(C_SRC), "-lm", "-o", str(so_path)]
             proc = subprocess.run(cmd, capture_output=True, text=True)
             if proc.returncode == 0 and so_path.exists():
                 lib = ctypes.CDLL(str(so_path))
                 lib.aegis_tracker_init.argtypes = [ctypes.POINTER(TrackerStruct), ctypes.c_float, ctypes.c_float]
                 lib.aegis_compute_mcpwm_ticks.argtypes = [
                     ctypes.c_float, ctypes.c_float, ctypes.c_float, ctypes.POINTER(ctypes.c_uint32)
+                ]
+                lib.aegis_compute_tukey_burst_duties.argtypes = [
+                    ctypes.c_int, ctypes.c_float, ctypes.POINTER(ctypes.c_uint32)
                 ]
                 lib.aegis_process_adc_frame.argtypes = [
                     ctypes.POINTER(TrackerStruct), ctypes.POINTER(ctypes.c_uint16), ctypes.c_int,
@@ -87,34 +103,57 @@ class AegisCoreBackend:
             st = TrackerStruct()
             self.lib.aegis_tracker_init(ctypes.byref(st), init_range_m, blank_us)
             return st
-        return {
-            "target_range_m": f32(init_range_m),
-            "iir_alpha": f32(0.25),
-            "blank_us": f32(blank_us),
-            "locked_frames": 0,
-            "dropout_frames": 0,
-        }
+        st = {"fault_clamps": 0, "iir_alpha": f32(0.25), "locked_frames": 0, "dropout_frames": 0}
+        st["target_range_m"] = clamp_safe(init_range_m, 0.08, 0.55, 0.250, st)
+        st["blank_us"] = clamp_safe(blank_us, 200.0, 2000.0, 800.0, st)
+        return st
 
     def compute_ticks(self, z_m: float, steer_deg: float, c_mps: float) -> list[int]:
         if self.lib:
             arr = (ctypes.c_uint32 * N_CH)()
             self.lib.aegis_compute_mcpwm_ticks(z_m, steer_deg, c_mps, arr)
             return [int(arr[i]) for i in range(N_CH)]
-        theta = f32(steer_deg * (math.pi / 180.0))
+        z = clamp_safe(z_m, 0.08, 0.55, 0.250)
+        deg = clamp_safe(steer_deg, -14.5, 14.5, 0.0)
+        c = clamp_safe(c_mps, C_MIN_MPS, C_MAX_MPS, C_NOMINAL_MPS)
+        theta = f32(deg * (math.pi / 180.0))
         sin_t, cos_t = f32(math.sin(theta)), f32(math.cos(theta))
-        lam = f32(c_mps / FREQ_HZ)
+        lam = f32(c / FREQ_HZ)
         ticks = []
         for ch in range(N_CH):
             x = f32((ch - 3.5) * PITCH_M)
-            dx = f32(x - f32(z_m * sin_t))
-            dz = f32(z_m * cos_t)
+            dx = f32(x - f32(z * sin_t))
+            dz = f32(z * cos_t)
             r_i = f32(math.sqrt(f32(dx * dx + dz * dz)))
-            diff = f32(r_i - z_m)
+            diff = f32(r_i - z)
             cyc = math.fmod(diff / lam, 1.0)
             if cyc < 0.0:
                 cyc += 1.0
             ticks.append(int(round(cyc * PWM_PERIOD)) % PWM_PERIOD)
         return ticks
+
+    def compute_tukey_duties(self, num_cycles: int, tukey_alpha: float) -> list[int]:
+        if num_cycles <= 0:
+            return []
+        if self.lib:
+            arr = (ctypes.c_uint32 * num_cycles)()
+            self.lib.aegis_compute_tukey_burst_duties(num_cycles, tukey_alpha, arr)
+            return [int(arr[i]) for i in range(num_cycles)]
+        alpha = clamp_safe(tukey_alpha, 0.0, 1.0, 0.5)
+        out = []
+        for n in range(num_cycles):
+            u = (n + 0.5) / num_cycles if num_cycles > 1 else 0.5
+            w = 1.0
+            if alpha > 1e-4:
+                if u < 0.5 * alpha:
+                    w = 0.5 * (1.0 - math.cos((2.0 * math.pi * u) / alpha))
+                elif u > 1.0 - 0.5 * alpha:
+                    w = 0.5 * (1.0 - math.cos((2.0 * math.pi * (1.0 - u)) / alpha))
+            w = max(0.0, min(1.0, w))
+            duty = math.asin(w) / math.pi
+            ticks = min(PWM_PERIOD // 2, int(round(duty * PWM_PERIOD)))
+            out.append(ticks)
+        return out
 
     def process_frame(self, st, samples: list[int], c_mps: float):
         if self.lib:
@@ -125,6 +164,11 @@ class AegisCoreBackend:
             )
             return float(z_out), int(pk_env.value), int(pk_idx.value)
 
+        if len(samples) < 16:
+            st["dropout_frames"] += 1
+            return float(st["target_range_m"]), 0, -1
+
+        c = clamp_safe(c_mps, C_MIN_MPS, C_MAX_MPS, C_NOMINAL_MPS, st)
         win = 16
         rect = [abs(s - ADC_MID) for s in samples]
         rsum = 0
@@ -141,8 +185,8 @@ class AegisCoreBackend:
 
         if best_avg >= 115 and best_idx >= 0:
             tof_us = f32(st["blank_us"] + 0.5 * TX_BURST_US + float(best_idx))
-            z_meas = f32(0.5 * c_mps * (tof_us * 1e-6))
-            if 0.08 <= z_meas <= 0.55:
+            z_meas = f32(0.5 * c * (tof_us * 1e-6))
+            if math.isfinite(z_meas) and 0.08 <= z_meas <= 0.55:
                 a = st["iir_alpha"]
                 st["target_range_m"] = f32(f32(1.0 - a) * st["target_range_m"] + f32(a * z_meas))
                 st["locked_frames"] += 1
@@ -153,38 +197,25 @@ class AegisCoreBackend:
 
 
 def target_profile(frame_idx: int):
-    """Return (true_z_m, temp_c, occluded) over 400 frames (2.0 s @ 200 Hz)."""
     t = frame_idx * 0.005
-    temp_c = 20.0 + 15.0 * (t / 2.0)  # Drift 20 C -> 35 C
+    temp_c = 20.0 + 15.0 * (t / 2.0)
     if t < 0.50:
         z_m = 0.180
     elif t < 1.25:
-        z_m = 0.180 + 0.200 * ((t - 0.50) / 0.75)  # 180 mm -> 380 mm
-    elif t < 1.60:
-        z_m = 0.220
+        z_m = 0.180 + 0.200 * ((t - 0.50) / 0.75)
     else:
         z_m = 0.220
-    occluded = (1.75 <= t < 1.825)  # 15-frame acoustic occlusion
+    occluded = 1.75 <= t < 1.825
     return z_m, temp_c, occluded
 
 
-def synthesize_adc_frame(
-    rng: random.Random,
-    true_z_m: float,
-    c_true: float,
-    blank_us: float,
-    occluded: bool,
-    focal_gain_ratio: float,
-) -> list[int]:
-    """Generate 3000 12-bit 1 MSPS MCP6002 samples (3-sigma ring-down + echo + noise)."""
+def synthesize_adc_frame(rng, true_z_m, c_true, blank_us, occluded, focal_gain_ratio) -> list[int]:
     t_adc_start = TX_BURST_US + blank_us
     tof_center = 0.5 * TX_BURST_US + (2.0 * true_z_m / c_true) * 1e6
     echo_center_idx = tof_center - t_adc_start
-    echo_sigma_us = 48.0  # 8-cycle burst bandwidth envelope (~200 us FWHM)
-    # 1/r echo scaling (~620 counts peak @ 250 mm, modulated by actual quantized beam focus)
+    echo_sigma_us = 48.0
     echo_amp = 0.0 if occluded else (620.0 * (0.250 / true_z_m) * focal_gain_ratio)
 
-    # Precompute 40 kHz carrier phase table (25 samples per cycle)
     carrier = [math.sin(2.0 * math.pi * 0.04 * (i % 25)) for i in range(25)]
     samples = [0] * RX_SAMPLES
     for i in range(RX_SAMPLES):
@@ -202,28 +233,21 @@ def synthesize_adc_frame(
 
 
 def focal_coherence_ratio(ticks: list[int], true_z_m: float, c_true: float) -> float:
-    """Measure normalized focal-pressure efficiency (0..1) of quantized MCPWM ticks at true_z_m."""
     k = 2.0 * math.pi * FREQ_HZ / c_true
-    ideal = 0.0
     actual = 0j
     for ch in range(N_CH):
         x = (ch - 3.5) * PITCH_M
         r = math.hypot(x, true_z_m)
         phi_tx = (ticks[ch] / PWM_PERIOD) * 2.0 * math.pi
         actual += cmath.exp(1j * (phi_tx - k * r))
-        ideal += 1.0
-    return abs(actual) / ideal
+    return abs(actual) / N_CH
 
 
 def run_scenario(backend: AegisCoreBackend, blank_us: float, seed: int = 101) -> dict:
     rng = random.Random(seed)
     st = backend.new_tracker(init_range_m=0.250, blank_us=blank_us)
 
-    trace = []
-    err_steady_mm = []
-    err_ramp_mm = []
-    spl_loss_db_list = []
-    dropout_drift_mm = []
+    trace, err_steady_mm, err_ramp_mm, spl_loss_db_list, dropout_drift_mm = [], [], [], [], []
     pre_dropout_est = None
 
     for f in range(400):
@@ -237,7 +261,7 @@ def run_scenario(backend: AegisCoreBackend, blank_us: float, seed: int = 101) ->
         spl_loss_db = 20.0 * math.log10(max(coh, 1e-6))
 
         adc = synthesize_adc_frame(rng, true_z, c_true, blank_us, occluded, coh)
-        est_z, pk_env, pk_idx = backend.process_frame(st, adc, c_bme)
+        est_z, _, _ = backend.process_frame(st, adc, c_bme)
         err_mm = (est_z - true_z) * 1000.0
 
         t_s = round(f * 0.005, 3)
@@ -251,7 +275,7 @@ def run_scenario(backend: AegisCoreBackend, blank_us: float, seed: int = 101) ->
         if occluded and pre_dropout_est is not None:
             dropout_drift_mm.append(abs(est_z - pre_dropout_est) * 1000.0)
 
-        if f % 4 == 0:  # Store 100 decimated points for web portal plotting
+        if f % 4 == 0:
             trace.append({
                 "t_s": t_s,
                 "true_mm": round(true_z * 1000.0, 2),

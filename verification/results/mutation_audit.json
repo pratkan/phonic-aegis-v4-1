@@ -1,0 +1,85 @@
+{
+  "golden_rev42_verified": true,
+  "mutation_killed": 10,
+  "mutation_total": 10,
+  "mutation_kill_score_pct": 100.0,
+  "firmware_fuzz_10k": {
+    "iterations": 10000,
+    "execution_mode": "FLOAT32_MIRROR",
+    "safety_violations": 0,
+    "fault_clamps_triggered": 352,
+    "pass": true
+  },
+  "mutants": [
+    {
+      "id": "M01",
+      "name": "5V Rail on 3.3V RST Pin",
+      "gate": "silicon_audit.py",
+      "killed": true,
+      "evidence": "fatals=1, code=OVERVOLTAGE_5V_COLLISION"
+    },
+    {
+      "id": "M02",
+      "name": "PWM on Octal PSRAM GPIO35",
+      "gate": "silicon_audit.py",
+      "killed": true,
+      "evidence": "fatals=1, code=OCTAL_PSRAM_CONFLICT"
+    },
+    {
+      "id": "M03",
+      "name": "PWM on Strapping GPIO0",
+      "gate": "silicon_audit.py",
+      "killed": true,
+      "evidence": "fatals=1, code=STRAPPING_PIN_HAZARD"
+    },
+    {
+      "id": "M04",
+      "name": "Disconnected AFE Echo Feedback",
+      "gate": "silicon_audit.py",
+      "killed": true,
+      "evidence": "fatals=1, code=OPEN_CLOSED_LOOP_PATH"
+    },
+    {
+      "id": "M05",
+      "name": "2x4 Half-Row Fresnel Split Regression",
+      "gate": "compare_array_topology.py",
+      "killed": true,
+      "evidence": "split_v41=True (null=3.6 dB), split_v42=False"
+    },
+    {
+      "id": "M06",
+      "name": "180-deg Transducer Wiring Inversion (CH3/4)",
+      "gate": "acoustic_sim.py",
+      "killed": true,
+      "evidence": "boresight_drop=-8.97 dB (144.71 -> 135.75 dB)"
+    },
+    {
+      "id": "M07",
+      "name": "PWM_CH0 Routed 1.0 mm From CMRR_OUT",
+      "gate": "pcb_parasitics.py",
+      "killed": true,
+      "evidence": "min_clearance=0.0 mm (< 5.0 mm gate)"
+    },
+    {
+      "id": "M08",
+      "name": "400 us Blanking Regression (Occlusion False-Lock)",
+      "gate": "sil_closed_loop.py",
+      "killed": true,
+      "evidence": "400us_pass=False (drift=127.635 mm) vs 800us_pass=True"
+    },
+    {
+      "id": "M09",
+      "name": "10,000-Run NaN/Inf BME280 & Rail-Sat ADC Fuzz",
+      "gate": "firmware/aegis_core.c",
+      "killed": true,
+      "evidence": "violations=0/10000, clamps=352"
+    },
+    {
+      "id": "M10",
+      "name": "+5% Wavelength / Speed-of-Sound Solver Bug",
+      "gate": "hydrophone_benchmark.py",
+      "killed": true,
+      "evidence": "fraunhofer_rmse=8.073 dB (verdict_pass=False)"
+    }
+  ]
+}
