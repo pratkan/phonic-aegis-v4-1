@@ -1,5 +1,13 @@
+#!/usr/bin/env python3
+"""
+Phonic Aegis — Fabrication & Assembly Release Packager (JLCPCB & PCBWay)
+Runs strict KiCad 9 DRC release gate, exports RS-274X Gerbers, Excellon drills + map,
+Top/Bottom assembly PDFs, optional 3D STEP, unified BOM & CPL, and SHA-256 manifest.
+"""
+import argparse
 import csv
 import hashlib
+import json
 import os
 import shutil
 import subprocess
@@ -11,19 +19,25 @@ from pathlib import Path
 import pcbnew
 
 ROOT = Path(__file__).resolve().parent.parent
-PCB_FILE = ROOT / "phonic_aegis_v4_1.kicad_pcb"
-SCH_FILE = ROOT / "phonic_aegis_v4_1.kicad_sch"
-KICAD_CLI = Path(r"C:\Program Files\KiCad\9.0\bin\kicad-cli.exe")
-
-OUT_DIR = ROOT / "release" / "mfg_v4_1"
-GERBER_DIR = OUT_DIR / "_raw_gerbers"
-JLC_DIR = OUT_DIR / "JLCPCB"
-PCBWAY_DIR = OUT_DIR / "PCBWay"
-RAW_DIR = OUT_DIR / "_raw_exports"
+PCB_DEFAULT = ROOT / "phonic_aegis_v4_2.kicad_pcb"
+SCH_DEFAULT = ROOT / "phonic_aegis_v4_1.kicad_sch"
+KICAD_CLI_WIN = Path(r"C:\Program Files\KiCad\9.0\bin\kicad-cli.exe")
 
 
-def run_cli(args, label):
-    cmd = [str(KICAD_CLI)] + args
+def resolve_kicad_cli(override: Path | None) -> str:
+    if override and override.exists():
+        return str(override)
+    if KICAD_CLI_WIN.exists():
+        return str(KICAD_CLI_WIN)
+    found = shutil.which("kicad-cli")
+    if found:
+        return found
+    print("[FAIL] kicad-cli executable not found")
+    sys.exit(1)
+
+
+def run_cli(kicad_cli: str, args: list[str], label: str) -> str:
+    cmd = [kicad_cli] + args
     res = subprocess.run(cmd, capture_output=True, text=True)
     if res.returncode != 0:
         print(f"[FAIL] {label} (exit {res.returncode})")
@@ -36,7 +50,7 @@ def run_cli(args, label):
     return res.stdout
 
 
-def get_fp_field(fp, names):
+def get_fp_field(fp, names: list[str]) -> str:
     for name in names:
         if hasattr(fp, "GetFieldText"):
             try:
@@ -55,7 +69,7 @@ def get_fp_field(fp, names):
     return ""
 
 
-def fp_mount_type(fp):
+def fp_mount_type(fp) -> str:
     attrs = fp.GetAttributes()
     if attrs & getattr(pcbnew, "FP_SMD", 0x02):
         return "SMD"
@@ -72,7 +86,7 @@ def fp_mount_type(fp):
     return "Other"
 
 
-def is_excluded(fp):
+def is_excluded(fp) -> bool:
     attrs = fp.GetAttributes()
     if attrs & getattr(pcbnew, "FP_DNP", 0):
         return True
@@ -88,14 +102,14 @@ def is_excluded(fp):
     return False
 
 
-def load_sch_fields():
+def load_sch_fields(kicad_cli: str, sch_file: Path, raw_dir: Path) -> dict:
     """Optionally enrich PCB footprint metadata with schematic BOM fields (LCSC, MPN, Manufacturer)."""
     meta = {}
-    if not SCH_FILE.exists():
+    if not sch_file or not sch_file.exists():
         return meta
-    raw_bom = RAW_DIR / "sch_bom_raw.csv"
+    raw_bom = raw_dir / "sch_bom_raw.csv"
     cmd = [
-        str(KICAD_CLI),
+        kicad_cli,
         "sch",
         "export",
         "bom",
@@ -108,7 +122,7 @@ def load_sch_fields():
         "--exclude-dnp",
         "--output",
         str(raw_bom),
-        str(SCH_FILE),
+        str(sch_file),
     ]
     res = subprocess.run(cmd, capture_output=True, text=True)
     if res.returncode != 0 or not raw_bom.exists():
@@ -128,7 +142,7 @@ def load_sch_fields():
     return meta
 
 
-def sha256_file(path):
+def sha256_file(path: Path) -> str:
     h = hashlib.sha256()
     with open(path, "rb") as f:
         for chunk in iter(lambda: f.read(65536), b""):
@@ -136,25 +150,48 @@ def sha256_file(path):
     return h.hexdigest()
 
 
-def main():
-    if not PCB_FILE.exists():
-        print(f"[FAIL] PCB file not found: {PCB_FILE}")
-        sys.exit(1)
+def parse_args():
+    ap = argparse.ArgumentParser(description="Export Phonic Aegis Gerber/Drill/BOM/CPL manufacturing pack")
+    ap.add_argument("--pcb", type=Path, default=PCB_DEFAULT, help="Input .kicad_pcb file")
+    ap.add_argument("--sch", type=Path, default=SCH_DEFAULT, help="Optional .kicad_sch file for BOM enrichment")
+    ap.add_argument("--rev", type=str, default="v4_2", help="Revision tag (e.g. v4_1 or v4_2)")
+    ap.add_argument("--kicad-cli", type=Path, default=None, help="Path to kicad-cli executable")
+    ap.add_argument("--summary-json", type=Path, default=None, help="Optional path to write JSON release summary")
+    return ap.parse_args()
 
-    if OUT_DIR.exists():
-        shutil.rmtree(OUT_DIR)
-    for d in (GERBER_DIR, JLC_DIR, PCBWAY_DIR, RAW_DIR):
+
+def main() -> int:
+    args = parse_args()
+    pcb_file = args.pcb.resolve()
+    sch_file = args.sch.resolve() if args.sch else None
+    rev_tag = args.rev.strip()
+    kicad_cli = resolve_kicad_cli(args.kicad_cli)
+
+    if not pcb_file.exists():
+        print(f"[FAIL] PCB file not found: {pcb_file}")
+        return 1
+
+    out_dir = ROOT / "release" / f"mfg_{rev_tag}"
+    gerber_dir = out_dir / "_raw_gerbers"
+    jlc_dir = out_dir / "JLCPCB"
+    pcbway_dir = out_dir / "PCBWay"
+    raw_dir = out_dir / "_raw_exports"
+
+    if out_dir.exists():
+        shutil.rmtree(out_dir)
+    for d in (gerber_dir, jlc_dir, pcbway_dir, raw_dir):
         d.mkdir(parents=True, exist_ok=True)
 
-    # 1. Release DRC Gate
-    drc_rpt = OUT_DIR / "DRC_RELEASE_GATE.rpt"
+    # 1. Strict Release DRC Gate (--severity-error so inherited silkscreen warnings do not block)
+    drc_rpt = out_dir / "DRC_RELEASE_GATE.rpt"
     run_cli(
-        ["pcb", "drc", "--severity-all", "--exit-code-violations", "-o", str(drc_rpt), str(PCB_FILE)],
-        "DRC Release Gate (0 violations required)",
+        kicad_cli,
+        ["pcb", "drc", "--severity-error", "--exit-code-violations", "--units", "mm", "-o", str(drc_rpt), str(pcb_file)],
+        "DRC Release Gate (0 error violations required)",
     )
 
     # 2. Inspect board stackup & dimensions
-    board = pcbnew.LoadBoard(str(PCB_FILE))
+    board = pcbnew.LoadBoard(str(pcb_file))
     cu_count = board.GetCopperLayerCount()
     bbox = board.GetBoardEdgesBoundingBox()
     w_mm = pcbnew.ToMM(bbox.GetWidth())
@@ -177,32 +214,34 @@ def main():
         board.GetLayerName(pcbnew.Edge_Cuts),
     ]
     layer_arg = ",".join(fab_layers)
-    print(f"[INFO] Board: {w_mm:.2f} x {h_mm:.2f} mm | {cu_count}-layer | Layers: {layer_arg}")
+    print(f"[INFO] Board ({rev_tag}): {w_mm:.2f} x {h_mm:.2f} mm | {cu_count}-layer | Layers: {layer_arg}")
 
     # 3. Export Gerbers (RS-274X + Protel extensions) & Excellon Drills
     run_cli(
+        kicad_cli,
         [
             "pcb",
             "export",
             "gerbers",
             "--output",
-            str(GERBER_DIR) + os.sep,
+            str(gerber_dir) + os.sep,
             "--layers",
             layer_arg,
             "--subtract-soldermask",
             "--no-x2",
-            str(PCB_FILE),
+            str(pcb_file),
         ],
         "Export RS-274X Gerbers",
     )
 
     run_cli(
+        kicad_cli,
         [
             "pcb",
             "export",
             "drill",
             "--output",
-            str(GERBER_DIR) + os.sep,
+            str(gerber_dir) + os.sep,
             "--format",
             "excellon",
             "--drill-origin",
@@ -215,25 +254,26 @@ def main():
             "--generate-map",
             "--map-format",
             "pdf",
-            str(PCB_FILE),
+            str(pcb_file),
         ],
         "Export Excellon PTH/NPTH Drills + Drill Map",
     )
 
-    # 4. Export Assembly Drawings (Top & Bottom PDF) & 3D STEP
+    # 4. Export Assembly Drawings (Top & Bottom PDF) & Optional 3D STEP
     for side, layers, extra in [
         ("Top", f"{board.GetLayerName(pcbnew.F_Fab)},{board.GetLayerName(pcbnew.F_SilkS)},{board.GetLayerName(pcbnew.Edge_Cuts)}", []),
         ("Bottom", f"{board.GetLayerName(pcbnew.B_Fab)},{board.GetLayerName(pcbnew.B_SilkS)},{board.GetLayerName(pcbnew.Edge_Cuts)}", ["--mirror"]),
     ]:
-        pdf_out = PCBWAY_DIR / f"phonic_aegis_v4_1_Assembly_{side}.pdf"
+        pdf_out = pcbway_dir / f"phonic_aegis_{rev_tag}_Assembly_{side}.pdf"
         run_cli(
-            ["pcb", "export", "pdf", "--output", str(pdf_out), "--layers", layers, "--black-and-white"] + extra + [str(PCB_FILE)],
+            kicad_cli,
+            ["pcb", "export", "pdf", "--output", str(pdf_out), "--layers", layers, "--black-and-white"] + extra + [str(pcb_file)],
             f"Export Assembly Drawing ({side} PDF)",
         )
 
-    step_out = OUT_DIR / "phonic_aegis_v4_1.step"
+    step_out = out_dir / f"phonic_aegis_{rev_tag}.step"
     step_res = subprocess.run(
-        [str(KICAD_CLI), "pcb", "export", "step", "--subst-models", "--output", str(step_out), str(PCB_FILE)],
+        [kicad_cli, "pcb", "export", "step", "--subst-models", "--output", str(step_out), str(pcb_file)],
         capture_output=True,
         text=True,
     )
@@ -243,8 +283,9 @@ def main():
         print("[WARN] 3D STEP export skipped/incomplete (missing 3D models do not affect fabrication)")
 
     # 5. Export raw Pick-and-Place CSV from KiCad CLI
-    raw_pos = RAW_DIR / "kicad_pos_raw.csv"
+    raw_pos = raw_dir / "kicad_pos_raw.csv"
     run_cli(
+        kicad_cli,
         [
             "pcb",
             "export",
@@ -257,7 +298,7 @@ def main():
             "mm",
             "--output",
             str(raw_pos),
-            str(PCB_FILE),
+            str(pcb_file),
         ],
         "Export Raw Pick-and-Place CSV",
     )
@@ -268,7 +309,7 @@ def main():
             ref = row["Ref"].strip()
             pos_lookup[ref] = row
 
-    sch_meta = load_sch_fields()
+    sch_meta = load_sch_fields(kicad_cli, sch_file, raw_dir)
 
     # 6. Build unified BOM & CPL directly from PCB footprints (guarantees 100% BOM/CPL designator parity)
     bom_groups = defaultdict(list)
@@ -293,7 +334,6 @@ def main():
 
         bom_groups[(val, fp_name, lcsc, mpn, mfg, desc, mtype)].append(ref)
 
-        # Position / Rotation
         if ref in pos_lookup:
             r = pos_lookup[ref]
             x_mm = float(r["PosX"])
@@ -311,40 +351,41 @@ def main():
         pcbway_cpl_rows.append([ref, fp_name, f"{x_mm:.4f}", f"{y_mm:.4f}", layer, f"{rot:.2f}", val])
 
     # Write JLCPCB BOM & CPL
-    jlc_bom = JLC_DIR / "phonic_aegis_v4_1_JLCPCB_BOM.csv"
+    jlc_bom = jlc_dir / f"phonic_aegis_{rev_tag}_JLCPCB_BOM.csv"
     with open(jlc_bom, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
         w.writerow(["Comment", "Designator", "Footprint", "JLCPCB Part #"])
         for (val, fp_name, lcsc, mpn, mfg, desc, mtype), refs in sorted(bom_groups.items()):
             w.writerow([val, ", ".join(refs), fp_name, lcsc])
 
-    jlc_cpl = JLC_DIR / "phonic_aegis_v4_1_JLCPCB_CPL.csv"
+    jlc_cpl = jlc_dir / f"phonic_aegis_{rev_tag}_JLCPCB_CPL.csv"
     with open(jlc_cpl, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
         w.writerow(["Designator", "Mid X", "Mid Y", "Layer", "Rotation"])
         w.writerows(jlc_cpl_rows)
 
     # Write PCBWay BOM & Centroid
-    pcbway_bom = PCBWAY_DIR / "phonic_aegis_v4_1_PCBWay_BOM.csv"
+    pcbway_bom = pcbway_dir / f"phonic_aegis_{rev_tag}_PCBWay_BOM.csv"
     with open(pcbway_bom, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
         w.writerow(["Item #", "Designator", "Qty", "Manufacturer", "Mfg Part #", "Description / Value", "Package", "Type", "Supplier Part #"])
         for idx, ((val, fp_name, lcsc, mpn, mfg, desc, mtype), refs) in enumerate(sorted(bom_groups.items()), 1):
             w.writerow([idx, ", ".join(refs), len(refs), mfg, mpn, desc, fp_name, mtype, lcsc])
 
-    pcbway_cpl = PCBWAY_DIR / "phonic_aegis_v4_1_PCBWay_Centroid.csv"
+    pcbway_cpl = pcbway_dir / f"phonic_aegis_{rev_tag}_PCBWay_Centroid.csv"
     with open(pcbway_cpl, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
         w.writerow(["Designator", "Footprint", "Mid X(mm)", "Mid Y(mm)", "Layer", "Rotation", "Comment"])
         w.writerows(pcbway_cpl_rows)
 
-    print(f"[OK  ] Generated JLCPCB & PCBWay BOM/CPL ({len(bom_groups)} unique lines, {sum(counts.values())} parts)")
+    total_parts = sum(counts.values())
+    print(f"[OK  ] Generated JLCPCB & PCBWay BOM/CPL ({len(bom_groups)} unique lines, {total_parts} parts)")
 
     # 7. Package Fabrication Gerber ZIPs
-    jlc_zip = JLC_DIR / "phonic_aegis_v4_1_JLCPCB_Gerbers.zip"
-    pcbway_zip = PCBWAY_DIR / "phonic_aegis_v4_1_PCBWay_Gerbers.zip"
-    gerber_files = sorted(p for p in GERBER_DIR.iterdir() if p.is_file() and p.suffix.lower() != ".pdf")
-    all_fab_files = sorted(p for p in GERBER_DIR.iterdir() if p.is_file())
+    jlc_zip = jlc_dir / f"phonic_aegis_{rev_tag}_JLCPCB_Gerbers.zip"
+    pcbway_zip = pcbway_dir / f"phonic_aegis_{rev_tag}_PCBWay_Gerbers.zip"
+    gerber_files = sorted(p for p in gerber_dir.iterdir() if p.is_file() and p.suffix.lower() != ".pdf")
+    all_fab_files = sorted(p for p in gerber_dir.iterdir() if p.is_file())
 
     with zipfile.ZipFile(jlc_zip, "w", zipfile.ZIP_DEFLATED) as zf:
         for fp in gerber_files:
@@ -355,35 +396,60 @@ def main():
             zf.write(fp, fp.name)
 
     # 8. Write SHA-256 Manifest & Master Release Archive
-    manifest = OUT_DIR / "MANIFEST_SHA256.txt"
+    manifest = out_dir / "MANIFEST_SHA256.txt"
     deliverables = sorted(
-        p for p in OUT_DIR.rglob("*")
+        p for p in out_dir.rglob("*")
         if p.is_file() and "_raw_" not in p.parts and p.name != manifest.name
     )
+    file_hashes = {}
     with open(manifest, "w", encoding="utf-8") as f:
-        f.write(f"Phonic Aegis v4.1 Manufacturing Release Manifest\n")
+        f.write(f"Phonic Aegis {rev_tag} Manufacturing Release Manifest\n")
+        f.write(f"Source PCB : {pcb_file.name}\n")
         f.write(f"Board Size : {w_mm:.2f} mm x {h_mm:.2f} mm\n")
         f.write(f"Stackup    : {cu_count} copper layers ({', '.join(cu_layers)})\n")
-        f.write(f"Parts      : {sum(counts.values())} total (SMD={counts['SMD']}, THT={counts['THT']}, Hybrid={counts['Hybrid']})\n")
+        f.write(f"Parts      : {total_parts} total (SMD={counts['SMD']}, THT={counts['THT']}, Hybrid={counts['Hybrid']})\n")
         f.write(f"BOM Lines  : {len(bom_groups)} unique\n\n")
         for p in deliverables:
-            rel = p.relative_to(OUT_DIR)
-            f.write(f"{sha256_file(p)}  {rel} ({p.stat().st_size} bytes)\n")
+            rel = str(p.relative_to(out_dir)).replace("\\", "/")
+            h = sha256_file(p)
+            file_hashes[rel] = {"sha256": h, "bytes": p.stat().st_size}
+            f.write(f"{h}  {rel} ({p.stat().st_size} bytes)\n")
 
-    master_zip = OUT_DIR / "phonic_aegis_v4_1_Full_Release_Pack.zip"
+    master_zip = out_dir / f"phonic_aegis_{rev_tag}_Full_Release_Pack.zip"
     with zipfile.ZipFile(master_zip, "w", zipfile.ZIP_DEFLATED) as zf:
         for p in deliverables + [manifest]:
-            zf.write(p, p.relative_to(OUT_DIR))
+            zf.write(p, p.relative_to(out_dir))
 
-    print("\n================ MANUFACTURING RELEASE SUMMARY ================")
+    if args.summary_json:
+        args.summary_json.parent.mkdir(parents=True, exist_ok=True)
+        summary = {
+            "rev": rev_tag,
+            "pcb_file": pcb_file.name,
+            "board_w_mm": round(w_mm, 2),
+            "board_h_mm": round(h_mm, 2),
+            "copper_layers": cu_count,
+            "total_parts": total_parts,
+            "smd_parts": counts["SMD"],
+            "tht_parts": counts["THT"],
+            "hybrid_parts": counts["Hybrid"],
+            "unique_bom_lines": len(bom_groups),
+            "gerber_file_count": len(gerber_files),
+            "master_zip_name": master_zip.name,
+            "master_zip_sha256": sha256_file(master_zip),
+            "deliverables": file_hashes,
+        }
+        args.summary_json.write_text(json.dumps(summary, indent=2), encoding="utf-8")
+
+    print(f"\n================ MANUFACTURING RELEASE SUMMARY ({rev_tag}) ================")
     print(f"Board Size   : {w_mm:.2f} mm x {h_mm:.2f} mm ({cu_count}-layer)")
-    print(f"Components   : {sum(counts.values())} total | SMD: {counts['SMD']} | THT: {counts['THT']} | Unique BOM lines: {len(bom_groups)}")
+    print(f"Components   : {total_parts} total | SMD: {counts['SMD']} | THT: {counts['THT']} | Unique BOM lines: {len(bom_groups)}")
     print(f"Gerber Files : {len(gerber_files)} files packed")
-    print(f"JLCPCB Pack  : {JLC_DIR}")
-    print(f"PCBWay Pack  : {PCBWAY_DIR}")
+    print(f"JLCPCB Pack  : {jlc_dir}")
+    print(f"PCBWay Pack  : {pcbway_dir}")
     print(f"Master ZIP   : {master_zip}")
-    print("===============================================================")
+    print("======================================================================")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

@@ -23,3 +23,4 @@ DRC.rpt
 DRC_FINAL.rpt
 verification/results/*.rpt
 verification/results/netlist.xml
+release/
