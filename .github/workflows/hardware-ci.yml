@@ -33,6 +33,9 @@ jobs:
             kicad-cli pcb drc --severity-all --units mm --output verification/results/DRC_WARNINGS.rpt phonic_aegis_v4_1.kicad_pcb &&
             kicad-cli pcb drc --severity-error --exit-code-violations --units mm --output verification/results/DRC_FINAL.rpt phonic_aegis_v4_1.kicad_pcb &&
             python3 verification/silicon_audit.py --pcb phonic_aegis_v4_1.kicad_pcb --out verification/results/silicon_audit_v4_1_baseline.json --allow-fail &&
+            kicad-cli pcb drc --severity-all --exit-code-violations --units mm --output verification/results/DRC_V4_2.rpt phonic_aegis_v4_2.kicad_pcb &&
+            python3 verification/silicon_audit.py --pcb phonic_aegis_v4_2.kicad_pcb --out verification/results/silicon_audit_v4_2.json &&
+            python3 verification/generate_rev42_pcb.py --verify-only &&
             python3 verification/monte_carlo_bvd.py &&
             python3 verification/compare_array_topology.py &&
             python3 verification/pcb_parasitics.py &&
@@ -48,7 +51,7 @@ jobs:
         run: |
           python3 verification/sil_closed_loop.py --require-native
           python3 verification/meta_test_ci_gates.py --c-native-only
-          python3 -c "import json; d=json.load(open('verification/results/sil_closed_loop.json')); m=json.load(open('verification/results/mutation_audit.json')); assert 'COMPILED_C_NATIVE' in d['execution_mode']; assert d['rev42_800us_blanking']['pass'] is True; assert d['rev41_400us_blanking']['pass'] is False; assert m['mutation_killed'] == m['mutation_total'] == 10; print('ALL CI GATES PASS:', d['execution_mode'], '| Mutation:', m['mutation_kill_score_pct'], '%')"
+          python3 -c "import json; d=json.load(open('verification/results/sil_closed_loop.json')); m=json.load(open('verification/results/mutation_audit.json')); assert 'COMPILED_C_NATIVE' in d['execution_mode']; assert d['rev42_800us_blanking']['pass'] is True; assert d['rev41_400us_blanking']['pass'] is False; r42=json.load(open('verification/results/rev42_closure.json')); assert m['mutation_killed'] == m['mutation_total'] == 10; assert r42['drc_v42']['violations'] == 0 and r42['drc_v42']['unconnected'] == 0; assert r42['silicon_audit_v42']['fatal_count'] == 0 and r42['silicon_audit_v42']['warning_count'] == 0; print('ALL CI GATES PASS:', d['execution_mode'], '| Mutation:', m['mutation_kill_score_pct'], '% | Rev4.2: 0 DRC / 0 Fatal')"
           python3 verification/build_adversarial_portal.py
 
       - name: Upload GitHub Pages Artifact

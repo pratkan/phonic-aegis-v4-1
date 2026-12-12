@@ -76,6 +76,11 @@
       <div class="note">Caught in CI after KiCad ERC/DRC passed</div>
     </div>
     <div class="kpi">
+      <div class="lbl">Rev 4.2 Physical PCB</div>
+      <div class="val good">0 DRC / 0 Fatal</div>
+      <div class="note">0 unconnected &middot; 144.71 dB @ +0.0&deg;</div>
+    </div>
+    <div class="kpi">
       <div class="lbl">Rev 4.2 Column Rewire</div>
       <div class="val good">+7.91 dB @ 0&deg;</div>
       <div class="note">136.80 &rarr; 144.71 dB; kills &plusmn;4.5&deg; split</div>
@@ -206,6 +211,24 @@
         <tr><td><b>2-Layer Copper Parasitics</b></td><td>Native KiCad 9 pcbnew track/via/pour extraction</td><td>Max TX R<sub>dc</sub> = 191.46 m&Omega;; Max L<sub>loop</sub> = 113.8 nH; TX&harr;AFE clearance = <b>8.5 mm</b>; overlaps = <b>0</b>; B.Cu slots = 17.1%</td><td><span class="pill good">ISOLATED</span></td></tr>
       </tbody>
     </table>
+  </div>
+
+  <!-- SECTION 8: PHYSICAL REV 4.2 CLOSURE & VISUAL COPPER DIFF -->
+  <div class="card" id="rev42-closure">
+    <h2>8. Physical Rev 4.2 KiCad 9 Closure &amp; Automated Copper Diff (v4.1 &rarr; v4.2)</h2>
+    <p class="lead"><code>phonic_aegis_v4_2.kicad_pcb</code> closes every Rev 4.1 silicon, acoustic, and structural-crosstalk defect in real KiCad 9 copper&mdash;enforced with zero tolerance in CI (<code>--severity-all --exit-code-violations</code>, no <code>--allow-fail</code>).</p>
+    <table style="margin-bottom:16px">
+      <thead><tr><th>Closure Gate</th><th>Rev 4.1 Red Baseline</th><th>Rev 4.2 Physical Copper</th><th>CI Status</th></tr></thead>
+      <tbody>
+        <tr><td><b>KiCad 9 DRC (Strict)</b></td><td>Unremediated baseline</td><td><b>0</b> DRC violations &middot; <b>0</b> unconnected pads &middot; <b>0</b> footprint errors</td><td><span class="pill good">PASS</span></td></tr>
+        <tr><td><b>ESP32-S3 Silicon Contract</b></td><td><span class="bad">7 Fatal / 2 Warn</span></td><td><b>0 Fatal / 0 Warn</b> (zero-conflict DevKitC-1 v1.1 + AFE_CMRR_OUT &rarr; GPIO1)</td><td><span class="pill good">PASS</span></td></tr>
+        <tr><td><b>Physical Copper Acoustics</b></td><td>Split null (&plusmn;4.5&deg;), 136.80 dB</td><td>0&deg; &rarr; <b>+0.0&deg; @ 144.71 dB</b> (PSLL -6.21 dB) &middot; 14&deg; &rarr; <b>+14.0&deg; @ 143.39 dB</b></td><td><span class="pill good">VERIFIED</span></td></tr>
+        <tr><td><b>2-Layer TX&harr;AFE Isolation</b></td><td>15.44 mm / 0 overlaps</td><td>Min TX&harr;AFE clearance = <b>15.443 mm</b> &middot; Cross-layer overlaps = <b>0</b></td><td><span class="pill good">ISOLATED</span></td></tr>
+        <tr><td><b>FR4 Lamb-Wave Moat</b></td><td>Unslotted FR4 (53.8 &mu;s hit)</td><td><b>40.0 &times; 2.0 mm</b> milled <code>Edge.Cuts</code> cutout @ y=119.0..121.0 mm + F.Cu GND refill</td><td><span class="pill good">MILLED</span></td></tr>
+        <tr><td><b>Copper Delta (v4.1 &rarr; v4.2)</b></td><td>2&times;4 half-rows + 7 pin faults</td><td><span class="bad">&minus;220</span> defective v4.1 tracks removed &middot; <span class="good">+270</span> verified v4.2 tracks added</td><td><span class="pill good">DIFFED</span></td></tr>
+      </tbody>
+    </table>
+    <img src="assets/pcb_diff_v41_v42.svg" alt="Phonic Aegis Rev 4.1 to Rev 4.2 Visual Copper Diff" style="width:100%;height:auto;border:1px solid var(--border);border-radius:10px;background:#070c17;display:block" />
   </div>
 </main>
 
