@@ -91,7 +91,7 @@ def build_html() -> str:
     ]
 
     mut_killed = mut.get("mutation_killed", 0)
-    mut_total = mut.get("mutation_total", 10)
+    mut_total = mut.get("mutation_total", 14)
     mut_pct = mut.get("mutation_kill_score_pct", 0.0)
     fuzz_n = mut.get("firmware_fuzz_10k", {}).get("iterations", 10000)
 
@@ -251,7 +251,7 @@ def build_html() -> str:
   <!-- SECTION 2: HARDWARE MUTATION TESTING -->
   <div class="card">
     <h2>2. Hardware Verification Mutation Testing ({mut_killed}/{mut_total} = {mut_pct}% Fault-Kill Score)</h2>
-    <p class="lead">To prove this CI pipeline cannot pass weak or mocked assertions, <code>meta_test_ci_gates.py</code> synthesizes a clean Rev 4.2 Golden PCB (0 Fatal, 0 Warn), injects 10 adversarial single-fault hardware/copper/firmware mutants, and runs {fuzz_n:,} randomized C-firmware fuzz checks on every push.</p>
+    <p class="lead">To prove this CI pipeline cannot pass weak or mocked assertions, <code>meta_test_ci_gates.py</code> synthesizes a clean Rev 4.2 Golden PCB (0 Fatal, 0 Warn), injects {mut_total} adversarial single-fault hardware/copper/firmware mutants, and runs {fuzz_n:,} randomized C-firmware fuzz checks on every push.</p>
     <table>
       <thead><tr><th>ID</th><th>Injected Adversarial Fault</th><th>Verification Gate</th><th>Measured Kill Evidence</th><th>Result</th></tr></thead>
       <tbody>{"".join(mut_rows)}</tbody>

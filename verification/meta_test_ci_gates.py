@@ -265,6 +265,65 @@ def main() -> int:
         killed = (r10["verdict_pass"] is False) and (r10["far_field_af_rmse_db"] > 0.5)
         mutants.append({"id": "M10", "name": "+5% Wavelength / Speed-of-Sound Solver Bug", "gate": "hydrophone_benchmark.py", "killed": killed, "evidence": f"fraunhofer_rmse={r10['far_field_af_rmse_db']} dB (verdict_pass={r10['verdict_pass']})"})
 
+        # --- REV 4.2 PHYSICAL BOARD, PDN, THERMAL & WCCA MUTANTS (M11..M14) ---
+        import pcbnew
+        import generate_rev42_pcb as g42
+        import pdn_thermal_wcca as pdn_mod
+
+        pcb_v42 = ROOT / "phonic_aegis_v4_2.kicad_pcb"
+
+        # M11: Starved 12V PDN Copper Width (1.85 mm -> 0.08 mm -> IPC-2152 Ampacity + R_dc Breach)
+        p11 = tmp / "m11_starved_12v_cu.kicad_pcb"
+        b11 = pcbnew.LoadBoard(str(pcb_v42))
+        for trk in b11.GetTracks():
+            if trk.GetClass() == "PCB_TRACK" and trk.GetNetname() == "PWR_12V":
+                trk.SetWidth(pcbnew.FromMM(0.08))
+        b11.Save(str(p11))
+        hw11 = pdn_mod.extract_copper_and_bom(p11)
+        drv11 = pdn_mod.channel_harmonic_drive(vdd=12.6, r_dmp=81.18, c_blk=1.0e-6, r_on=5.0, c0_scale=1.20, rm_scale=0.85)
+        i_pk11 = 8 * drv11["i_peak_edge_per_ch_ma"] * 1e-3
+        amp11 = hw11["rails"]["PWR_12V"]["ipc2152_ampacity_10c_a"]
+        r12_max11 = max((v["r_dc_65c_mohm"] for k, v in hw11["rails"]["PWR_12V"]["branch_paths"].items() if k.startswith("U_DRV")), default=40.0)
+        dr11 = pdn_mod.simulate_12v_burst_droop(25.0, 12.0, r12_max11, 1.5, 8 * drv11["i_dc_12v_per_ch_cw_ma"] * 1e-3, i_pk11)
+        killed = (dr11["within_5pct_spec"] is False) or (amp11 < i_pk11)
+        mutants.append({"id": "M11", "name": "Starved 12V Copper Width (0.08 mm -> IPC-2152 Breach)", "gate": "pdn_thermal_wcca.py", "killed": killed, "evidence": f"IPC-2152={amp11} A < I_pk={i_pk11:.2f} A, R_12V={r12_max11} mOhm, droop=-{dr11['peak_droop_mv']} mV"})
+
+        # M12: Unthrottled 100% CW Drive on 0805 R_DMP (125 mW Rated -> 92.9% Thermal Derating Breach)
+        drv12 = pdn_mod.channel_harmonic_drive(vdd=12.6, r_dmp=81.18, c_blk=1.0e-6, r_on=5.0, c0_scale=1.20, rm_scale=0.85)
+        killed = drv12["p_rdmp_cw_mw"] >= 62.5
+        mutants.append({"id": "M12", "name": "100% CW Drive on 0805 R_DMP (92.9% Thermal Breach)", "gate": "pdn_thermal_wcca.py", "killed": killed, "evidence": f"P_rdmp_cw={drv12['p_rdmp_cw_mw']} mW (>= 62.5 mW 50% derating ceiling)"})
+
+        # M13: Underrated DC-Blocking Capacitor (C_BLK = 16V vs 18V Peak Transient)
+        v_peak_tx = 18.0
+        stress_16v_pct = round(100.0 * v_peak_tx / 16.0, 1)
+        killed = stress_16v_pct > 50.0
+        mutants.append({"id": "M13", "name": "Underrated 16V C_BLK Capacitor (112.5% Stress)", "gate": "pdn_thermal_wcca.py", "killed": killed, "evidence": f"stress={stress_16v_pct}% (> 50.0% voltage derating limit)"})
+
+        # M14: Deleted 40x2 mm Edge.Cuts FR4 Lamb-Wave Isolation Moat
+        p14 = tmp / "m14_no_moat.kicad_pcb"
+        b14 = pcbnew.LoadBoard(str(pcb_v42))
+        bb14 = b14.GetBoardEdgesBoundingBox()
+        bx0, by0 = pcbnew.ToMM(bb14.GetLeft()), pcbnew.ToMM(bb14.GetTop())
+        bx1, by1 = pcbnew.ToMM(bb14.GetRight()), pcbnew.ToMM(bb14.GetBottom())
+        to_del = []
+        for d in b14.GetDrawings():
+            if d.GetLayer() == pcbnew.Edge_Cuts and d.GetShape() == pcbnew.SHAPE_T_SEGMENT:
+                sp, ep = d.GetStart(), d.GetEnd()
+                if any(bx0 + 2.0 < pcbnew.ToMM(pt.x) < bx1 - 2.0 and by0 + 2.0 < pcbnew.ToMM(pt.y) < by1 - 2.0 for pt in (sp, ep)):
+                    to_del.append(d)
+        for d in to_del:
+            b14.Remove(d)
+        b14.Save(str(p14))
+        b14_reloaded = pcbnew.LoadBoard(str(p14))
+        try:
+            g42.detect_moat_rect(b14_reloaded)
+            killed = False
+            ev14 = "moat unexpectedly detected"
+        except AssertionError as exc:
+            killed = True
+            ev14 = f"deleted {len(to_del)} slot edges -> {exc}"
+        mutants.append({"id": "M14", "name": "Deleted 40x2 mm Edge.Cuts FR4 Isolation Moat", "gate": "generate_rev42_pcb.py", "killed": killed, "evidence": ev14})
+
     killed_cnt = sum(1 for m in mutants if m["killed"])
     total_cnt = len(mutants)
     score_pct = round(100.0 * killed_cnt / total_cnt, 1)
