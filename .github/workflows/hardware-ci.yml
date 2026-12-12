@@ -46,7 +46,7 @@ jobs:
 
       - name: Run Native GCC (-Werror) Compiled-C SIL, 10k Fuzz Gate & Build Adversarial Portal
         run: |
-          python3 verification/sil_closed_loop.py
+          python3 verification/sil_closed_loop.py --require-native
           python3 verification/meta_test_ci_gates.py --c-native-only
           python3 -c "import json; d=json.load(open('verification/results/sil_closed_loop.json')); m=json.load(open('verification/results/mutation_audit.json')); assert 'COMPILED_C_NATIVE' in d['execution_mode']; assert d['rev42_800us_blanking']['pass'] is True; assert d['rev41_400us_blanking']['pass'] is False; assert m['mutation_killed'] == m['mutation_total'] == 10; print('ALL CI GATES PASS:', d['execution_mode'], '| Mutation:', m['mutation_kill_score_pct'], '%')"
           python3 verification/build_adversarial_portal.py

@@ -13,6 +13,7 @@ import random
 import shutil
 import struct
 import subprocess
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -72,7 +73,7 @@ class TrackerStruct(ctypes.Structure):
 class AegisCoreBackend:
     """Loads compiled C shared library via gcc when present, else IEEE-754 float32 mirror."""
 
-    def __init__(self):
+    def __init__(self, require_native: bool = False):
         self.mode = "FLOAT32_MIRROR"
         self.lib = None
         compiler = shutil.which("gcc") or shutil.which("clang")
@@ -97,6 +98,15 @@ class AegisCoreBackend:
                 lib.aegis_process_adc_frame.restype = ctypes.c_float
                 self.lib = lib
                 self.mode = f"COMPILED_C_NATIVE ({Path(compiler).name})"
+            else:
+                print(f"[ERR] Native C compile failed (rc={proc.returncode}): {' '.join(cmd)}", file=sys.stderr)
+                if proc.stderr:
+                    print(proc.stderr, file=sys.stderr)
+        elif require_native:
+            print(f"[ERR] compiler={compiler}, C_SRC_exists={C_SRC.exists()}", file=sys.stderr)
+
+        if require_native and self.lib is None:
+            raise RuntimeError("Native C compilation required (--require-native) but failed.")
 
     def new_tracker(self, init_range_m: float, blank_us: float):
         if self.lib:
@@ -308,9 +318,10 @@ def run_scenario(backend: AegisCoreBackend, blank_us: float, seed: int = 101) ->
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", type=Path, default=OUT_JSON)
+    ap.add_argument("--require-native", action="store_true", help="Fail immediately if gcc/clang compilation fails")
     args = ap.parse_args()
 
-    backend = AegisCoreBackend()
+    backend = AegisCoreBackend(require_native=args.require_native)
     rev41 = run_scenario(backend, blank_us=400.0, seed=101)
     rev42 = run_scenario(backend, blank_us=800.0, seed=101)
 
