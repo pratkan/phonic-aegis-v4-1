@@ -81,6 +81,11 @@
       <div class="note">0 unconnected &middot; 144.71 dB @ +0.0&deg;</div>
     </div>
     <div class="kpi">
+      <div class="lbl">PDN &amp; Thermal (v4.2)</div>
+      <div class="val good">&minus;63.8 mV / 27.4&deg;C</div>
+      <div class="note">+15.6&deg;C IEC 60601 margin &middot; 4.644 mW R<sub>DMP</sub></div>
+    </div>
+    <div class="kpi">
       <div class="lbl">Rev 4.2 Column Rewire</div>
       <div class="val good">+7.91 dB @ 0&deg;</div>
       <div class="note">136.80 &rarr; 144.71 dB; kills &plusmn;4.5&deg; split</div>
@@ -229,6 +234,24 @@
       </tbody>
     </table>
     <img src="assets/pcb_diff_v41_v42.svg" alt="Phonic Aegis Rev 4.1 to Rev 4.2 Visual Copper Diff" style="width:100%;height:auto;border:1px solid var(--border);border-radius:10px;background:#070c17;display:block" />
+  </div>
+
+  <!-- SECTION 9: PDN, THERMAL ENVELOPE & WCCA -->
+  <div class="card" id="pdn-thermal-wcca">
+    <h2>9. PDN Transient Droop, Thermal Envelope &amp; Worst-Case Circuit Analysis (WCCA)</h2>
+    <p class="lead">Extracted directly from <code>phonic_aegis_v4_2.kicad_pcb</code> power-rail tracks and BOM packages. Quantifies IPC-2152 ampacity, MLCC DC-bias derated 12 V burst droop, IEC 60601-1 wearable surface temperature, and Extreme-Value / RSS circuit corners.</p>
+    <table style="margin-bottom:16px">
+      <thead><tr><th>Subsystem / Audit Gate</th><th>Worst-Case Model &amp; Copper Extraction</th><th>Quantified Rev 4.2 Result</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td><b>Power Rail Copper (IPC-2152)</b></td><td>1 oz Cu, &Delta;T=10&deg;C, Dijkstra shortest path @ 65&deg;C</td><td>12V: <b>3.74 A</b> (1.85 mm, max R=15.08 m&Omega;) &middot; 5V: 1.34 A &middot; 3.3V: 1.12 A</td><td><span class="pill good">PASS</span></td></tr>
+        <tr><td><b>12 V 8-Ch Burst Droop</b></td><td>200 &mu;s 40 kHz burst (I<sub>dc</sub>=0.135 A, I<sub>pk</sub>=1.17 A), 50% MLCC DC-bias</td><td>Current 25 &mu;F eff MLCC: <b>&minus;63.8 mV (&minus;0.53%)</b> &rarr; V<sub>min</sub>=11.936 V &middot; +220 &mu;F bulk: &minus;35.4 mV</td><td><span class="pill good">PASS (&lt;5%)</span></td></tr>
+        <tr><td><b>R<sub>DMP1..8</sub> &amp; Driver Thermal</b></td><td>VDD +5%, C<sub>0</sub> +20%, R<sub>m</sub> &minus;15%, 0805 (125 mW)</td><td>4% Pulsed: <b>4.644 mW (3.7%)</b> &middot; 100% CW stress: <span class="warn">116.1 mW (92.9% &rarr; use 1206 for CW)</span></td><td><span class="pill good">PASS (PULSED)</span></td></tr>
+        <tr><td><b>Wearable Skin Envelope</b></td><td>IEC 60601-1 (43.0&deg;C limit), 254.75 cm&sup2; natural convection</td><td>Board surface = <b>27.4&deg;C</b> @ 25&deg;C amb (margin <b>+15.6&deg;C</b>; total P=1.23 W)</td><td><span class="pill good">SAFE</span></td></tr>
+        <tr><td><b>U<sub>AFE1</sub> MCP6002 WCCA</b></td><td>100k/10k 1% diff-amp, 1.0 MHz GBWP, 0.6 V/&mu;s SR</td><td>DC Gain 9.802..10.202 &middot; 40 kHz Gain=<b>9.15 (-0.77 dB)</b> &middot; Loop gain=<b>7.1 dB</b> &middot; CMRR(1%)=48.8 dB (MCP6022 upgrade rec)</td><td><span class="pill warn">ADVISORY</span></td></tr>
+        <tr><td><b>Bias, C<sub>BLK</sub> &amp; I2C Corners</b></td><td>VREF_1V65 (&plusmn;3% rail + 1% R), 1 &mu;F 100 V film, 4.7 k&Omega; pull-ups</td><td>VREF=1.58..1.721 V &middot; HPF=143.3..178.6 Hz &middot; C<sub>BLK</sub> stress=<b>18.0%</b> &middot; I2C t<sub>r</sub>=139.4/313.6 ns (2.2k for 400 kHz WC)</td><td><span class="pill good">PASS</span></td></tr>
+      </tbody>
+    </table>
+    <img src="assets/pdn_thermal_wcca.svg" alt="Phonic Aegis Rev 4.2 PDN Burst Droop and Thermal WCCA Stress" style="width:100%;height:auto;border:1px solid var(--border);border-radius:10px;background:#070c17;display:block" />
   </div>
 </main>
 
