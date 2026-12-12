@@ -13,6 +13,9 @@
 #define AEGIS_BLANK_REV42_US     800.0f      /* 3-sigma -30 dB ring-down safe */
 #define AEGIS_ADC_MIDSCALE       2048
 #define AEGIS_ECHO_THRESH_COUNTS 180
+#define AEGIS_C_MIN_MPS          320.0f      /* -18 C physical air floor */
+#define AEGIS_C_MAX_MPS          370.0f      /* +64 C physical air ceiling */
+#define AEGIS_C_NOMINAL_MPS      343.2f      /* 20 C fallback on BME280 NaN/fault */
 
 typedef struct {
     float target_range_m;
@@ -20,11 +23,11 @@ typedef struct {
     float blank_us;
     int   locked_frames;
     int   dropout_frames;
+    int   fault_clamps;
 } aegis_tracker_t;
 
 void aegis_tracker_init(aegis_tracker_t *st, float init_range_m, float blank_us);
 
-/* Rev 4.2 8-column focal law solver + exact 160 MHz (6.25 ns) MCPWM tick quantizer */
 void aegis_compute_mcpwm_ticks(
     float target_z_m,
     float steer_deg,
@@ -32,7 +35,12 @@ void aegis_compute_mcpwm_ticks(
     uint32_t out_start_ticks[AEGIS_NUM_CHANNELS]
 );
 
-/* 1 MSPS 12-bit ADC-DMA envelope detector + unbiased ToF IIR beam-lock update */
+void aegis_compute_tukey_burst_duties(
+    int num_cycles,
+    float tukey_alpha,
+    uint32_t *out_duty_ticks
+);
+
 float aegis_process_adc_frame(
     aegis_tracker_t *st,
     const uint16_t *adc_samples,
