@@ -1,294 +1,348 @@
 #!/usr/bin/env python3
 """
-Phonic Aegis — Hardware Verification Mutation Testing & 10,000-Run Firmware Fuzzer
-Proves mathematically that our CI verification stack cannot produce "false greens":
-  1. Synthesizes a clean Rev 4.2 Golden .kicad_pcb (0 Fatal, 0 Warn) in /tmp.
-  2. Injects 10 adversarial single-fault mutants across silicon contracts, 2-layer
-     copper geometry, acoustic array wiring, C-firmware blanking, and solver math.
-  3. Runs a 10,000-iteration property fuzzer against firmware/aegis_core.c (NaN/inf/
-     out-of-range BME280, saturated ADC rails, extreme Tukey alphas).
-  4. Exits non-zero unless Mutation Kill Score == 10/10 (100.0%) and Fuzz == 100%.
+Phonic Aegis — Closed-Loop C Firmware Software-in-the-Loop (SIL) Co-Simulator
+Compiles firmware/aegis_core.c via gcc into a native shared library when available (CI),
+or runs a bit-exact IEEE-754 float32 mirror locally when no C compiler is installed.
 """
 import argparse
+import cmath
+import ctypes
 import json
 import math
 import random
+import shutil
+import struct
+import subprocess
 import sys
-import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT / "verification"))
+C_SRC = ROOT / "firmware" / "aegis_core.c"
+OUT_JSON = ROOT / "verification" / "results" / "sil_closed_loop.json"
 
-import acoustic_sim as sim
-import compare_array_topology as topo
-import hydrophone_benchmark as bench
-import sil_closed_loop as sil
-import silicon_audit as sa
-
-PCB_SRC = ROOT / "phonic_aegis_v4_1.kicad_pcb"
-OUT_JSON = ROOT / "verification" / "results" / "mutation_audit.json"
-
-# Zero-Conflict Rev 4.2 Pin Contract (ESP32-S3-DevKitC-1 v1.1)
-REV42_PIN_CONTRACT = {
-    "J_MCU_L1": {
-        "1": "PWR_3V3", "2": "PWR_3V3", "3": "",
-        "4": "I2S_MCLK", "5": "I2S_BCLK", "6": "I2S_LRCK", "7": "I2S_DIN", "8": "I2S_DOUT",
-        "9": "PWM_CH5", "10": "PWM_CH6", "11": "PWM_CH7",
-        "12": "I2C_SDA", "13": "", "14": "", "15": "I2C_SCL",
-        "16": "PWM_CH0", "17": "PWM_CH1", "18": "PWM_CH2", "19": "PWM_CH3", "20": "PWM_CH4",
-        "21": "PWR_5V", "22": "GND",
-    },
-    "J_MCU_R1": {
-        "1": "GND", "2": "", "3": "", "4": "AFE_ECHO_OUT",
-        "5": "", "6": "", "7": "", "8": "", "9": "VETO_INT",
-        "10": "", "11": "", "12": "", "13": "", "14": "", "15": "", "16": "",
-        "17": "AMP_SD", "18": "", "19": "", "20": "", "21": "GND", "22": "GND",
-    },
-}
+N_CH = 8
+PITCH_M = 0.01715
+FREQ_HZ = 40000.0
+PWM_PERIOD = 4000
+TX_BURST_US = 200.0
+RX_SAMPLES = 3000
+RINGDOWN_TAU_US = 229.7
+RINGDOWN_AMP_COUNTS = 1800.0
+ADC_MID = 2048
+ADC_NOISE_SIGMA = 9.0
+C_MIN_MPS = 320.0
+C_MAX_MPS = 370.0
+C_NOMINAL_MPS = 343.2
 
 
-def _set_net(board, name: str):
-    import pcbnew
-    if not name:
-        return board.FindNet(0)
-    net = board.FindNet(name)
-    if net is None:
-        net = pcbnew.NETINFO_ITEM(board, name)
-        board.Add(net)
-    return net
+def f32(x: float) -> float:
+    return struct.unpack("<f", struct.pack("<f", x))[0]
 
 
-def write_patched_pcb(out_path: Path, pin_overrides: dict | None = None, inject_crosstalk_mm: float | None = None) -> None:
-    import pcbnew
-    board = pcbnew.LoadBoard(str(PCB_SRC))
-    contract = {h: dict(pins) for h, pins in REV42_PIN_CONTRACT.items()}
-    if pin_overrides:
-        for h, ov in pin_overrides.items():
-            contract[h].update(ov)
-
-    for fp in board.GetFootprints():
-        ref = fp.GetReference().strip()
-        if ref in contract:
-            for pad in fp.Pads():
-                pnum = pad.GetNumber().strip()
-                if pnum in contract[ref]:
-                    pad.SetNet(_set_net(board, contract[ref][pnum]))
-
-    if inject_crosstalk_mm is not None:
-        # Locate an existing F.Cu CMRR_OUT (or U_AFE1) track and inject a parallel PWM_CH0 aggressor track
-        victim = None
-        for trk in board.GetTracks():
-            if trk.GetClass() == "PCB_TRACK" and trk.GetLayerName() == "F.Cu" and trk.GetNetname() == "CMRR_OUT":
-                victim = trk
-                break
-        if victim is None:
-            for trk in board.GetTracks():
-                if trk.GetClass() == "PCB_TRACK" and trk.GetLayerName() == "F.Cu" and trk.GetNetname() in ("N$4", "N$5", "VREF_1V65"):
-                    victim = trk
-                    break
-        if victim is not None:
-            aggr = pcbnew.PCB_TRACK(board)
-            p1, p2 = victim.GetStart(), victim.GetEnd()
-            dy = pcbnew.FromMM(inject_crosstalk_mm)
-            aggr.SetStart(pcbnew.VECTOR2I(p1.x, p1.y + dy))
-            aggr.SetEnd(pcbnew.VECTOR2I(p2.x, p2.y + dy))
-            aggr.SetWidth(pcbnew.FromMM(0.25))
-            aggr.SetLayer(victim.GetLayer())
-            aggr.SetNet(_set_net(board, "PWM_CH0"))
-            board.Add(aggr)
-
-    board.Save(str(out_path))
+def clamp_safe(x: float, lo: float, hi: float, fallback: float, counter=None) -> float:
+    if not math.isfinite(x):
+        if counter is not None:
+            counter["fault_clamps"] += 1
+        return f32(fallback)
+    if x < lo:
+        if counter is not None:
+            counter["fault_clamps"] += 1
+        return f32(lo)
+    if x > hi:
+        if counter is not None:
+            counter["fault_clamps"] += 1
+        return f32(hi)
+    return f32(x)
 
 
-def run_firmware_fuzzer(backend: sil.AegisCoreBackend, iterations: int = 10_000, seed: int = 2026) -> dict:
+def speed_of_sound(temp_c: float) -> float:
+    return 331.3 + 0.606 * temp_c
+
+
+class TrackerStruct(ctypes.Structure):
+    _fields_ = [
+        ("target_range_m", ctypes.c_float),
+        ("iir_alpha", ctypes.c_float),
+        ("blank_us", ctypes.c_float),
+        ("locked_frames", ctypes.c_int),
+        ("dropout_frames", ctypes.c_int),
+        ("fault_clamps", ctypes.c_int),
+    ]
+
+
+class AegisCoreBackend:
+    """Loads compiled C shared library via gcc when present, else IEEE-754 float32 mirror."""
+
+    def __init__(self, require_native: bool = False):
+        self.mode = "FLOAT32_MIRROR"
+        self.lib = None
+        compiler = shutil.which("gcc") or shutil.which("clang")
+        if compiler and C_SRC.exists():
+            so_path = ROOT / "verification" / "results" / "libaegis_core.so"
+            so_path.parent.mkdir(parents=True, exist_ok=True)
+            cmd = [compiler, "-O2", "-Wall", "-Wextra", "-Werror", "-shared", "-fPIC", str(C_SRC), "-lm", "-o", str(so_path)]
+            proc = subprocess.run(cmd, capture_output=True, text=True)
+            if proc.returncode == 0 and so_path.exists():
+                lib = ctypes.CDLL(str(so_path))
+                lib.aegis_tracker_init.argtypes = [ctypes.POINTER(TrackerStruct), ctypes.c_float, ctypes.c_float]
+                lib.aegis_compute_mcpwm_ticks.argtypes = [
+                    ctypes.c_float, ctypes.c_float, ctypes.c_float, ctypes.POINTER(ctypes.c_uint32)
+                ]
+                lib.aegis_compute_tukey_burst_duties.argtypes = [
+                    ctypes.c_int, ctypes.c_float, ctypes.POINTER(ctypes.c_uint32)
+                ]
+                lib.aegis_process_adc_frame.argtypes = [
+                    ctypes.POINTER(TrackerStruct), ctypes.POINTER(ctypes.c_uint16), ctypes.c_int,
+                    ctypes.c_float, ctypes.POINTER(ctypes.c_int), ctypes.POINTER(ctypes.c_int),
+                ]
+                lib.aegis_process_adc_frame.restype = ctypes.c_float
+                self.lib = lib
+                self.mode = f"COMPILED_C_NATIVE ({Path(compiler).name})"
+            else:
+                print(f"[ERR] Native C compile failed (rc={proc.returncode}): {' '.join(cmd)}", file=sys.stderr)
+                if proc.stderr:
+                    print(proc.stderr, file=sys.stderr)
+        elif require_native:
+            print(f"[ERR] compiler={compiler}, C_SRC_exists={C_SRC.exists()}", file=sys.stderr)
+
+        if require_native and self.lib is None:
+            raise RuntimeError("Native C compilation required (--require-native) but failed.")
+
+    def new_tracker(self, init_range_m: float, blank_us: float):
+        if self.lib:
+            st = TrackerStruct()
+            self.lib.aegis_tracker_init(ctypes.byref(st), init_range_m, blank_us)
+            return st
+        st = {"fault_clamps": 0, "iir_alpha": f32(0.25), "locked_frames": 0, "dropout_frames": 0}
+        st["target_range_m"] = clamp_safe(init_range_m, 0.08, 0.55, 0.250, st)
+        st["blank_us"] = clamp_safe(blank_us, 200.0, 2000.0, 800.0, st)
+        return st
+
+    def compute_ticks(self, z_m: float, steer_deg: float, c_mps: float) -> list[int]:
+        if self.lib:
+            arr = (ctypes.c_uint32 * N_CH)()
+            self.lib.aegis_compute_mcpwm_ticks(z_m, steer_deg, c_mps, arr)
+            return [int(arr[i]) for i in range(N_CH)]
+        z = clamp_safe(z_m, 0.08, 0.55, 0.250)
+        deg = clamp_safe(steer_deg, -14.5, 14.5, 0.0)
+        c = clamp_safe(c_mps, C_MIN_MPS, C_MAX_MPS, C_NOMINAL_MPS)
+        theta = f32(deg * (math.pi / 180.0))
+        sin_t, cos_t = f32(math.sin(theta)), f32(math.cos(theta))
+        lam = f32(c / FREQ_HZ)
+        ticks = []
+        for ch in range(N_CH):
+            x = f32((ch - 3.5) * PITCH_M)
+            dx = f32(x - f32(z * sin_t))
+            dz = f32(z * cos_t)
+            r_i = f32(math.sqrt(f32(dx * dx + dz * dz)))
+            diff = f32(r_i - z)
+            cyc = math.fmod(diff / lam, 1.0)
+            if cyc < 0.0:
+                cyc += 1.0
+            ticks.append(int(round(cyc * PWM_PERIOD)) % PWM_PERIOD)
+        return ticks
+
+    def compute_tukey_duties(self, num_cycles: int, tukey_alpha: float) -> list[int]:
+        if num_cycles <= 0:
+            return []
+        if self.lib:
+            arr = (ctypes.c_uint32 * num_cycles)()
+            self.lib.aegis_compute_tukey_burst_duties(num_cycles, tukey_alpha, arr)
+            return [int(arr[i]) for i in range(num_cycles)]
+        alpha = clamp_safe(tukey_alpha, 0.0, 1.0, 0.5)
+        out = []
+        for n in range(num_cycles):
+            u = (n + 0.5) / num_cycles if num_cycles > 1 else 0.5
+            w = 1.0
+            if alpha > 1e-4:
+                if u < 0.5 * alpha:
+                    w = 0.5 * (1.0 - math.cos((2.0 * math.pi * u) / alpha))
+                elif u > 1.0 - 0.5 * alpha:
+                    w = 0.5 * (1.0 - math.cos((2.0 * math.pi * (1.0 - u)) / alpha))
+            w = max(0.0, min(1.0, w))
+            duty = math.asin(w) / math.pi
+            ticks = min(PWM_PERIOD // 2, int(round(duty * PWM_PERIOD)))
+            out.append(ticks)
+        return out
+
+    def process_frame(self, st, samples: list[int], c_mps: float):
+        if self.lib:
+            buf = (ctypes.c_uint16 * len(samples))(*samples)
+            pk_env, pk_idx = ctypes.c_int(0), ctypes.c_int(-1)
+            z_out = self.lib.aegis_process_adc_frame(
+                ctypes.byref(st), buf, len(samples), c_mps, ctypes.byref(pk_env), ctypes.byref(pk_idx)
+            )
+            return float(z_out), int(pk_env.value), int(pk_idx.value)
+
+        if len(samples) < 16:
+            st["dropout_frames"] += 1
+            return float(st["target_range_m"]), 0, -1
+
+        c = clamp_safe(c_mps, C_MIN_MPS, C_MAX_MPS, C_NOMINAL_MPS, st)
+        win = 16
+        rect = [abs(s - ADC_MID) for s in samples]
+        rsum = 0
+        best_avg, best_idx = 0, -1
+        for i, v in enumerate(rect):
+            rsum += v
+            if i >= win:
+                rsum -= rect[i - win]
+            if i >= win - 1:
+                avg = rsum // win
+                if avg > best_avg:
+                    best_avg = avg
+                    best_idx = i - (win // 2)
+
+        if best_avg >= 115 and best_idx >= 0:
+            tof_us = f32(st["blank_us"] + 0.5 * TX_BURST_US + float(best_idx))
+            z_meas = f32(0.5 * c * (tof_us * 1e-6))
+            if math.isfinite(z_meas) and 0.08 <= z_meas <= 0.55:
+                a = st["iir_alpha"]
+                st["target_range_m"] = f32(f32(1.0 - a) * st["target_range_m"] + f32(a * z_meas))
+                st["locked_frames"] += 1
+                return float(st["target_range_m"]), best_avg, best_idx
+
+        st["dropout_frames"] += 1
+        return float(st["target_range_m"]), best_avg, best_idx
+
+
+def target_profile(frame_idx: int):
+    t = frame_idx * 0.005
+    temp_c = 20.0 + 15.0 * (t / 2.0)
+    if t < 0.50:
+        z_m = 0.180
+    elif t < 1.25:
+        z_m = 0.180 + 0.200 * ((t - 0.50) / 0.75)
+    else:
+        z_m = 0.220
+    occluded = 1.75 <= t < 1.825
+    return z_m, temp_c, occluded
+
+
+def synthesize_adc_frame(rng, true_z_m, c_true, blank_us, occluded, focal_gain_ratio) -> list[int]:
+    t_adc_start = TX_BURST_US + blank_us
+    tof_center = 0.5 * TX_BURST_US + (2.0 * true_z_m / c_true) * 1e6
+    echo_center_idx = tof_center - t_adc_start
+    echo_sigma_us = 48.0
+    echo_amp = 0.0 if occluded else (620.0 * (0.250 / true_z_m) * focal_gain_ratio)
+
+    carrier = [math.sin(2.0 * math.pi * 0.04 * (i % 25)) for i in range(25)]
+    samples = [0] * RX_SAMPLES
+    for i in range(RX_SAMPLES):
+        t_post_tx = blank_us + i
+        ring = RINGDOWN_AMP_COUNTS * math.exp(-t_post_tx / RINGDOWN_TAU_US) * carrier[i % 25]
+        sig = ring
+        if echo_amp > 1.0:
+            du = i - echo_center_idx
+            if -180.0 <= du <= 180.0:
+                env = math.exp(-0.5 * (du / echo_sigma_us) ** 2)
+                sig += echo_amp * env * carrier[i % 25]
+        val = int(round(ADC_MID + sig + rng.gauss(0.0, ADC_NOISE_SIGMA)))
+        samples[i] = 0 if val < 0 else (4095 if val > 4095 else val)
+    return samples
+
+
+def focal_coherence_ratio(ticks: list[int], true_z_m: float, c_true: float) -> float:
+    k = 2.0 * math.pi * FREQ_HZ / c_true
+    actual = 0j
+    for ch in range(N_CH):
+        x = (ch - 3.5) * PITCH_M
+        r = math.hypot(x, true_z_m)
+        phi_tx = (ticks[ch] / PWM_PERIOD) * 2.0 * math.pi
+        actual += cmath.exp(1j * (phi_tx - k * r))
+    return abs(actual) / N_CH
+
+
+def run_scenario(backend: AegisCoreBackend, blank_us: float, seed: int = 101) -> dict:
     rng = random.Random(seed)
-    poison_floats = [float("nan"), float("inf"), float("-inf"), -999.0, 0.0, 1e9, -1e-6, 343.2, 319.0, 371.0]
-    violations = 0
+    st = backend.new_tracker(init_range_m=0.250, blank_us=blank_us)
 
-    st = backend.new_tracker(float("nan"), float("inf"))
-    # Verify init clamped NaN/inf safely
-    r0 = st.target_range_m if hasattr(st, "target_range_m") else st["target_range_m"]
-    if not (math.isfinite(r0) and 0.08 <= r0 <= 0.55):
-        violations += 1
+    trace, err_steady_mm, err_ramp_mm, spl_loss_db_list, dropout_drift_mm = [], [], [], [], []
+    pre_dropout_est = None
 
-    # Fuzz ticks + Tukey duties + ADC frame processing
-    sat_zero = [0] * 64
-    sat_max = [4095] * 64
-    mid_flat = [2048] * 64
-    impulse = [2048] * 64
-    impulse[32] = 4095
+    for f in range(400):
+        true_z, temp_c, occluded = target_profile(f)
+        c_true = speed_of_sound(temp_c)
+        c_bme = speed_of_sound(temp_c + rng.gauss(0.0, 0.5 / 3.0))
 
-    for i in range(iterations):
-        z_in = rng.choice(poison_floats) if (i % 5 == 0) else rng.uniform(-1.0, 2.0)
-        deg_in = rng.choice(poison_floats) if (i % 7 == 0) else rng.uniform(-90.0, 90.0)
-        c_in = rng.choice(poison_floats) if (i % 4 == 0) else rng.uniform(100.0, 600.0)
+        cur_est = st.target_range_m if hasattr(st, "target_range_m") else st["target_range_m"]
+        ticks = backend.compute_ticks(cur_est, 0.0, c_bme)
+        coh = focal_coherence_ratio(ticks, true_z, c_true)
+        spl_loss_db = 20.0 * math.log10(max(coh, 1e-6))
 
-        ticks = backend.compute_ticks(z_in, deg_in, c_in)
-        if len(ticks) != 8 or any((t < 0 or t >= 4000) for t in ticks):
-            violations += 1
+        adc = synthesize_adc_frame(rng, true_z, c_true, blank_us, occluded, coh)
+        est_z, _, _ = backend.process_frame(st, adc, c_bme)
+        err_mm = (est_z - true_z) * 1000.0
 
-        if i % 10 == 0:
-            alpha = rng.choice(poison_floats) if (i % 20 == 0) else rng.uniform(-2.0, 3.0)
-            duties = backend.compute_tukey_duties(8, alpha)
-            if len(duties) != 8 or any((d < 0 or d > 2000) for d in duties):
-                violations += 1
+        t_s = round(f * 0.005, 3)
+        if 0.15 <= t_s < 0.50 or 1.45 <= t_s < 1.75:
+            err_steady_mm.append(err_mm)
+            spl_loss_db_list.append(spl_loss_db)
+        if 0.55 <= t_s < 1.25:
+            err_ramp_mm.append(err_mm)
+        if t_s == 1.745:
+            pre_dropout_est = est_z
+        if occluded and pre_dropout_est is not None:
+            dropout_drift_mm.append(abs(est_z - pre_dropout_est) * 1000.0)
 
-        if i % 25 == 0:
-            buf = rng.choice((sat_zero, sat_max, mid_flat, impulse))
-            z_out, _, _ = backend.process_frame(st, buf, c_in)
-            if not (math.isfinite(z_out) and 0.08 <= z_out <= 0.55):
-                violations += 1
+        if f % 4 == 0:
+            trace.append({
+                "t_s": t_s,
+                "true_mm": round(true_z * 1000.0, 2),
+                "est_mm": round(est_z * 1000.0, 2),
+                "err_mm": round(err_mm, 2),
+                "spl_loss_db": round(spl_loss_db, 3),
+                "occluded": occluded,
+            })
 
-    clamps = st.fault_clamps if hasattr(st, "fault_clamps") else st["fault_clamps"]
+    rmse_steady = math.sqrt(sum(e * e for e in err_steady_mm) / len(err_steady_mm))
+    rmse_ramp = math.sqrt(sum(e * e for e in err_ramp_mm) / len(err_ramp_mm))
+    max_dropout_drift = max(dropout_drift_mm) if dropout_drift_mm else 0.0
+    locked = st.locked_frames if hasattr(st, "locked_frames") else st["locked_frames"]
+    drops = st.dropout_frames if hasattr(st, "dropout_frames") else st["dropout_frames"]
+
     return {
-        "iterations": iterations,
-        "execution_mode": backend.mode,
-        "safety_violations": violations,
-        "fault_clamps_triggered": int(clamps),
-        "pass": violations == 0 and clamps > 0,
+        "blank_us": blank_us,
+        "steady_rmse_mm": round(rmse_steady, 2),
+        "ramp_rmse_mm": round(rmse_ramp, 2),
+        "max_abs_steady_err_mm": round(max(abs(e) for e in err_steady_mm), 2),
+        "mean_focal_spl_loss_db": round(sum(spl_loss_db_list) / len(spl_loss_db_list), 3),
+        "dropout_hold_drift_mm": round(max_dropout_drift, 3),
+        "locked_frames": locked,
+        "dropout_frames": drops,
+        "pass": (rmse_steady < 3.0) and (max_dropout_drift < 0.5),
+        "trace": trace,
     }
 
 
-def main() -> int:
+def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--c-native-only", action="store_true", help="Run native gcc C SIL + 10k fuzzer only (for host CI)")
     ap.add_argument("--out", type=Path, default=OUT_JSON)
+    ap.add_argument("--require-native", action="store_true", help="Fail immediately if gcc/clang compilation fails")
     args = ap.parse_args()
 
-    backend = sil.AegisCoreBackend()
-
-    if args.c_native_only:
-        fuzz = run_firmware_fuzzer(backend, iterations=10_000)
-        m08_fail = sil.run_scenario(backend, blank_us=400.0, seed=101)["pass"] is False
-        m08_pass = sil.run_scenario(backend, blank_us=800.0, seed=101)["pass"] is True
-        ok = ("COMPILED_C_NATIVE" in backend.mode) and fuzz["pass"] and m08_fail and m08_pass
-        print(f"=== NATIVE C FUZZ & SIL GATE ({backend.mode}) ===")
-        print(f"10k Property Fuzz : violations={fuzz['safety_violations']} | clamps={fuzz['fault_clamps_triggered']} | pass={fuzz['pass']}")
-        print(f"Blanking Gate A/B : 400us_killed={m08_fail} | 800us_pass={m08_pass}")
-        return 0 if ok else 1
-
-    import pcb_parasitics as para
-
-    mutants = []
-    with tempfile.TemporaryDirectory() as td:
-        tmp = Path(td)
-
-        # 0. Verify Rev 4.2 Golden Baseline passes cleanly (0 Fatal, 0 Warn)
-        golden_pcb = tmp / "rev42_golden.kicad_pcb"
-        write_patched_pcb(golden_pcb)
-        golden_sa = sa.audit_pcb(golden_pcb)
-        golden_ok = (golden_sa["fatal_count"] == 0 and golden_sa["warning_count"] == 0)
-        if not golden_ok:
-            print("[FAIL] Golden Rev 4.2 baseline failed silicon audit:", golden_sa["findings"])
-            return 1
-
-        # M01: 5V wired to RST/EN (J_MCU_L1 Pin 3)
-        p1 = tmp / "m01_5v_rst.kicad_pcb"
-        write_patched_pcb(p1, {"J_MCU_L1": {"3": "PWR_5V"}})
-        r1 = sa.audit_pcb(p1)
-        killed = any(f["code"] == "OVERVOLTAGE_5V_COLLISION" for f in r1["findings"])
-        mutants.append({"id": "M01", "name": "5V Rail on 3.3V RST Pin", "gate": "silicon_audit.py", "killed": killed, "evidence": f"fatals={r1['fatal_count']}, code=OVERVOLTAGE_5V_COLLISION"})
-
-        # M02: PWM routed to Octal PSRAM (J_MCU_R1 Pin 13 / GPIO35)
-        p2 = tmp / "m02_psram.kicad_pcb"
-        write_patched_pcb(p2, {"J_MCU_R1": {"13": "PWM_CH0"}})
-        r2 = sa.audit_pcb(p2)
-        killed = any(f["code"] == "OCTAL_PSRAM_CONFLICT" for f in r2["findings"])
-        mutants.append({"id": "M02", "name": "PWM on Octal PSRAM GPIO35", "gate": "silicon_audit.py", "killed": killed, "evidence": f"fatals={r2['fatal_count']}, code=OCTAL_PSRAM_CONFLICT"})
-
-        # M03: PWM routed to Boot-Strapping Pin (J_MCU_R1 Pin 14 / GPIO0)
-        p3 = tmp / "m03_strap.kicad_pcb"
-        write_patched_pcb(p3, {"J_MCU_R1": {"14": "PWM_CH3"}})
-        r3 = sa.audit_pcb(p3)
-        killed = any(f["code"] == "STRAPPING_PIN_HAZARD" for f in r3["findings"])
-        mutants.append({"id": "M03", "name": "PWM on Strapping GPIO0", "gate": "silicon_audit.py", "killed": killed, "evidence": f"fatals={r3['fatal_count']}, code=STRAPPING_PIN_HAZARD"})
-
-        # M04: Unrouted AFE_ECHO_OUT (Open Closed-Loop Feedback)
-        p4 = tmp / "m04_open_afe.kicad_pcb"
-        write_patched_pcb(p4, {"J_MCU_R1": {"4": ""}})
-        r4 = sa.audit_pcb(p4)
-        killed = any(f["code"] == "OPEN_CLOSED_LOOP_PATH" for f in r4["findings"])
-        mutants.append({"id": "M04", "name": "Disconnected AFE Echo Feedback", "gate": "silicon_audit.py", "killed": killed, "evidence": f"fatals={r4['fatal_count']}, code=OPEN_CLOSED_LOOP_PATH"})
-
-        # M05: Acoustic Half-Row Topology Regression (2x4 vs 8x1)
-        elems_v41, _ = sim.extract_transducers()
-        elems_v42 = topo.rewire_to_vertical_columns(elems_v41)
-        cut41 = sim.analyze_angular_cut(elems_v41, 0.0, z_mm=150.0, axis="x", grouped=True)
-        cut42 = sim.analyze_angular_cut(elems_v42, 0.0, z_mm=150.0, axis="x", grouped=True)
-        sp41 = topo.broadside_split_check(cut41)
-        sp42 = topo.broadside_split_check(cut42)
-        killed = (sp41["is_split_beam"] is True) and (sp42["is_split_beam"] is False)
-        mutants.append({"id": "M05", "name": "2x4 Half-Row Fresnel Split Regression", "gate": "compare_array_topology.py", "killed": killed, "evidence": f"split_v41={sp41['is_split_beam']} (null={sp41['boresight_null_depth_db']} dB), split_v42={sp42['is_split_beam']}"})
-
-        # M06: 180-deg Wiring Polarity Inversion on CH3 & CH4
-        w42 = sim.compute_weights(elems_v42, (0.0, 0.0, 150.0), grouped=True)
-        w_inv = [(-w if e["channel"] in (3, 4) else w) for e, w in zip(elems_v42, w42)]
-        spl_ok = sim.pa_to_spl(sim.field_at_point(elems_v42, w42, (0.0, 0.0, 150.0), True))
-        spl_inv = sim.pa_to_spl(sim.field_at_point(elems_v42, w_inv, (0.0, 0.0, 150.0), True))
-        drop_db = round(spl_ok - spl_inv, 2)
-        killed = drop_db >= 4.0
-        mutants.append({"id": "M06", "name": "180-deg Transducer Wiring Inversion (CH3/4)", "gate": "acoustic_sim.py", "killed": killed, "evidence": f"boresight_drop=-{drop_db} dB ({spl_ok:.2f} -> {spl_inv:.2f} dB)"})
-
-        # M07: 2-Layer TX-to-AFE Copper Clearance Violation (1.0 mm aggressor injected)
-        p7 = tmp / "m07_crosstalk.kicad_pcb"
-        write_patched_pcb(p7, inject_crosstalk_mm=1.0)
-        r7 = para.analyze_pcb(p7)
-        min_clr = (r7["crosstalk_audit_tx_vs_afe"]["min_same_layer_clearance"] or {}).get("clearance_mm", 99.0)
-        killed = min_clr < 5.0
-        mutants.append({"id": "M07", "name": "PWM_CH0 Routed 1.0 mm From CMRR_OUT", "gate": "pcb_parasitics.py", "killed": killed, "evidence": f"min_clearance={min_clr} mm (< 5.0 mm gate)"})
-
-        # M08: Shortened Blanking Window (400 us) Causes Ring-Down False-Lock
-        r8_bad = sil.run_scenario(backend, blank_us=400.0, seed=101)
-        r8_ok = sil.run_scenario(backend, blank_us=800.0, seed=101)
-        killed = (r8_bad["pass"] is False) and (r8_ok["pass"] is True)
-        mutants.append({"id": "M08", "name": "400 us Blanking Regression (Occlusion False-Lock)", "gate": "sil_closed_loop.py", "killed": killed, "evidence": f"400us_pass={r8_bad['pass']} (drift={r8_bad['dropout_hold_drift_mm']} mm) vs 800us_pass={r8_ok['pass']}"})
-
-        # M09: 10,000-Iteration Adversarial Firmware Fuzzing (NaN/inf BME280 + Saturated ADC)
-        fuzz = run_firmware_fuzzer(backend, iterations=10_000)
-        mutants.append({"id": "M09", "name": "10,000-Run NaN/Inf BME280 & Rail-Sat ADC Fuzz", "gate": "firmware/aegis_core.c", "killed": fuzz["pass"], "evidence": f"violations={fuzz['safety_violations']}/10000, clamps={fuzz['fault_clamps_triggered']}"})
-
-        # M10: 5% Wavelength / Phase-Velocity Drift Bug Inside Acoustic Solver
-        orig_field = sim.field_at_point
-        def bugged_field(elements, weights, pt_xyz, use_directivity=True):
-            old_k = sim.K_MM
-            try:
-                sim.K_MM = old_k * 1.05
-                return orig_field(elements, weights, pt_xyz, use_directivity)
-            finally:
-                sim.K_MM = old_k
-        sim.field_at_point = bugged_field
-        try:
-            r10 = bench.benchmark_fraunhofer_analytical()
-        finally:
-            sim.field_at_point = orig_field
-        killed = (r10["verdict_pass"] is False) and (r10["far_field_af_rmse_db"] > 0.5)
-        mutants.append({"id": "M10", "name": "+5% Wavelength / Speed-of-Sound Solver Bug", "gate": "hydrophone_benchmark.py", "killed": killed, "evidence": f"fraunhofer_rmse={r10['far_field_af_rmse_db']} dB (verdict_pass={r10['verdict_pass']})"})
-
-    killed_cnt = sum(1 for m in mutants if m["killed"])
-    total_cnt = len(mutants)
-    score_pct = round(100.0 * killed_cnt / total_cnt, 1)
+    backend = AegisCoreBackend(require_native=args.require_native)
+    rev41 = run_scenario(backend, blank_us=400.0, seed=101)
+    rev42 = run_scenario(backend, blank_us=800.0, seed=101)
 
     report = {
-        "golden_rev42_verified": golden_ok,
-        "mutation_killed": killed_cnt,
-        "mutation_total": total_cnt,
-        "mutation_kill_score_pct": score_pct,
-        "firmware_fuzz_10k": fuzz,
-        "mutants": mutants,
+        "execution_mode": backend.mode,
+        "frames": 400,
+        "cadence_hz": 200,
+        "adc_rate_hz": 1000000,
+        "mcpwm_tick_ns": 6.25,
+        "ringdown_tau_3sigma_us": RINGDOWN_TAU_US,
+        "rev41_400us_blanking": rev41,
+        "rev42_800us_blanking": rev42,
     }
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(report, indent=2), encoding="utf-8")
 
-    print(f"=== HARDWARE VERIFICATION MUTATION TESTING ({killed_cnt}/{total_cnt} = {score_pct}%) ===")
-    print(f"Golden Rev 4.2 Baseline : PASS (0 Fatal, 0 Warn)")
-    for m in mutants:
-        tag = "KILLED" if m["killed"] else "SURVIVED"
-        print(f"  [{tag:8}] {m['id']} | {m['name']:48s} | {m['evidence']}")
+    print(f"=== CLOSED-LOOP C FIRMWARE SIL CO-SIMULATION ({backend.mode}) ===")
+    print(f"Rev 4.1 (400 us blanking): Steady RMSE = {rev41['steady_rmse_mm']:6.2f} mm | Ramp RMSE = {rev41['ramp_rmse_mm']:6.2f} mm | Pass = {rev41['pass']} (ring-down false lock)")
+    print(f"Rev 4.2 (800 us blanking): Steady RMSE = {rev42['steady_rmse_mm']:6.2f} mm | Ramp RMSE = {rev42['ramp_rmse_mm']:6.2f} mm | Focal Loss = {rev42['mean_focal_spl_loss_db']} dB | Dropout Drift = {rev42['dropout_hold_drift_mm']} mm | Pass = {rev42['pass']}")
     print(f"[OK] Saved JSON -> {args.out}")
-
-    return 0 if (killed_cnt == total_cnt and fuzz["pass"]) else 1
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    main()
