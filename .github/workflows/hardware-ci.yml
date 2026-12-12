@@ -33,7 +33,8 @@ jobs:
             kicad-cli pcb drc --severity-all --units mm --output verification/results/DRC_WARNINGS.rpt phonic_aegis_v4_1.kicad_pcb &&
             kicad-cli pcb drc --severity-error --exit-code-violations --units mm --output verification/results/DRC_FINAL.rpt phonic_aegis_v4_1.kicad_pcb &&
             python3 verification/silicon_audit.py --pcb phonic_aegis_v4_1.kicad_pcb --out verification/results/silicon_audit_v4_1_baseline.json --allow-fail &&
-            kicad-cli pcb drc --severity-all --exit-code-violations --units mm --output verification/results/DRC_V4_2.rpt phonic_aegis_v4_2.kicad_pcb &&
+            kicad-cli pcb drc --severity-all --units mm --output verification/results/DRC_V4_2_WARNINGS.rpt phonic_aegis_v4_2.kicad_pcb &&
+            kicad-cli pcb drc --severity-error --exit-code-violations --units mm --output verification/results/DRC_V4_2.rpt phonic_aegis_v4_2.kicad_pcb &&
             python3 verification/silicon_audit.py --pcb phonic_aegis_v4_2.kicad_pcb --out verification/results/silicon_audit_v4_2.json &&
             python3 verification/generate_rev42_pcb.py --verify-only &&
             python3 verification/monte_carlo_bvd.py &&

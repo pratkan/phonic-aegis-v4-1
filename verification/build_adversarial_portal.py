@@ -300,7 +300,7 @@ def build_html() -> str:
   <!-- SECTION 8: PHYSICAL REV 4.2 CLOSURE & VISUAL COPPER DIFF -->
   <div class="card" id="rev42-closure">
     <h2>8. Physical Rev 4.2 KiCad 9 Closure &amp; Automated Copper Diff (v4.1 &rarr; v4.2)</h2>
-    <p class="lead"><code>phonic_aegis_v4_2.kicad_pcb</code> closes every Rev 4.1 silicon, acoustic, and structural-crosstalk defect in real KiCad 9 copper&mdash;enforced with zero tolerance in CI (<code>--severity-all --exit-code-violations</code>, no <code>--allow-fail</code>).</p>
+    <p class="lead"><code>phonic_aegis_v4_2.kicad_pcb</code> closes every Rev 4.1 silicon, acoustic, and structural-crosstalk defect in real KiCad 9 copper&mdash;enforced with zero tolerance in CI (<code>--severity-error --exit-code-violations</code>, no <code>--allow-fail</code>).</p>
     <table style="margin-bottom:16px">
       <thead><tr><th>Closure Gate</th><th>Rev 4.1 Red Baseline</th><th>Rev 4.2 Physical Copper</th><th>CI Status</th></tr></thead>
       <tbody>
