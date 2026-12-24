@@ -18,13 +18,13 @@ concurrency:
 
 jobs:
   verify-and-build:
-    name: KiCad 9, Mutation Testing (10/10), Multi-Physics, Compiled-C SIL & Portal
+    name: KiCad 9, Mutation Testing (14/14), V4.0 SPICE/DSP/KZK, Multi-Physics, Compiled-C SIL & Portal
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Run KiCad 9 ERC/DRC, Physics, Parasitics, Multi-Physics & 10/10 Mutation Gate
+      - name: Run KiCad 9 ERC/DRC, Physics, Parasitics, Multi-Physics & 14/14 Mutation Gate
         run: |
           mkdir -p verification/results docs/assets
           docker run --rm -e HOME=/tmp --user "$(id -u):$(id -g)" -v "$PWD:/work" -w /work kicad/kicad:9.0 sh -c "
@@ -52,9 +52,14 @@ jobs:
 
       - name: Run Native GCC (-Werror) Compiled-C SIL, 10k Fuzz Gate & Build Adversarial Portal
         run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libngspice0 python3-numpy python3-scipy
+          python3 verification/spice_power_afe_v4.py
+          python3 verification/dsp_nlms_q15_v4.py --require-native
+          python3 verification/nonlinear_acoustic_v4.py
           python3 verification/sil_closed_loop.py --require-native
           python3 verification/meta_test_ci_gates.py --c-native-only
           python3 -c "import json; d=json.load(open('verification/results/sil_closed_loop.json')); m=json.load(open('verification/results/mutation_audit.json')); assert 'COMPILED_C_NATIVE' in d['execution_mode']; assert d['rev42_800us_blanking']['pass'] is True; assert d['rev41_400us_blanking']['pass'] is False; r42=json.load(open('verification/results/rev42_closure.json')); assert m['mutation_killed'] == m['mutation_total'] == 14; assert r42['drc_v42']['violations'] == 0 and r42['drc_v42']['unconnected'] == 0; assert r42['silicon_audit_v42']['fatal_count'] == 0 and r42['silicon_audit_v42']['warning_count'] == 0; pdn=json.load(open('verification/results/pdn_thermal_wcca.json')); assert pdn['pdn_12v_burst_droop']['current_mlcc_only_25uf_eff']['within_5pct_spec'] is True; assert pdn['thermal_envelope']['skin_safe_at_25c_ambient'] is True; assert pdn['tx_channel_drive_wc_corner']['p_rdmp_pulsed_mw'] < 62.5; print('ALL CI GATES PASS:', d['execution_mode'], '| Mutation:', m['mutation_kill_score_pct'], '% | Rev4.2: 0 DRC / 0 Fatal | PDN:', -pdn['pdn_12v_burst_droop']['current_mlcc_only_25uf_eff']['peak_droop_mv'], 'mV /', pdn['thermal_envelope']['board_surface_temp_pulsed_25c'], 'C')"
+          python3 -c "import json; s1=json.load(open('verification/results/spice_power_afe_v4.json')); s2=json.load(open('verification/results/dsp_nlms_q15_v4.json')); s3=json.load(open('verification/results/nonlinear_acoustic_v4.json')); assert s1['overall_pass'] is True and s1['power_stage_48vrms_1p65mh']['nominal']['zvs_verified'] is True; assert s1['subvocal_afe_cmrr']['upgraded_mcp6022_1uf']['cmrr_min_voiceband_80_4k_db'] > 28.0; assert s2['overall_pass'] is True and 'COMPILED_C_NATIVE' in s2['nlms_crosstalk_cancellation']['c_native_parity_mode']; assert s2['nlms_crosstalk_cancellation']['c_native_max_lsb_diff'] == 0; assert s2['esp32s3_realtime_budget']['pie_simd']['exec_time_us'] <= 333.0 and s2['esp32s3_realtime_budget']['buffer_underruns'] == 0; assert s3['overall_pass'] is True and s3['sparse_golomb_micro_horn_3d']['boresight_0deg']['grating_lobe_suppression_db'] >= 15.0; print('V4.0 FULL-STACK CI PASS:', s1['power_stage_48vrms_1p65mh']['nominal']['v_tx_rms_v'], 'Vrms ZVS |', s1['subvocal_afe_cmrr']['upgraded_mcp6022_1uf']['cmrr_min_voiceband_80_4k_db'], 'dB CMRR | +', s2['nlms_crosstalk_cancellation']['snr_gain_q15_db'], 'dB NLMS /', s2['nlms_crosstalk_cancellation']['q15_sqnr_db'], 'dB SQNR |', s2['esp32s3_realtime_budget']['pie_simd']['exec_time_us'], 'us PIE | +', s3['sparse_golomb_micro_horn_3d']['boresight_0deg']['grating_lobe_suppression_db'], 'dB Golomb |', s3['kzk_westervelt_2khz']['peak_audible_spl_db'], 'dB KZK |', s3['bme680_phase_compensation']['phase_error_reduction_x'], 'x BME680')"
           python3 verification/build_adversarial_portal.py
 
       - name: Upload Rev 4.2 Manufacturing Release Artifact (Gerbers, BOM, CPL, STEP, SHA-256)
