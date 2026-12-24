@@ -444,7 +444,7 @@ def render_svg(pwr: dict, afe: dict) -> None:
     lines.append(f'<polyline fill="none" stroke="#f59e0b" stroke-width="1.3" opacity="0.85" points="{pts_sw}"/>')
     lines.append(f'<rect x="{p1x+14}" y="330" width="{p1w-28}" height="52" fill="#090e1a" rx="6"/>')
     lines.append(f'<text x="{p1x+22}" y="348" fill="#38bdf8" font-size="10" font-weight="700">&#9644; V_tx ({nom["v_tx_rms_v"]} Vrms)  <tspan fill="#22c55e">&#9644; I_L ({nom["i_l_pk_ma"]} mApk)</tspan></text>')
-    lines.append(f'<text x="{p1x+22}" y="366" fill="#f59e0b" font-size="10">&#9644; V_swp (12V H-bridge) &middot; Isat margin: {nom["i_sat_headroom_ratio"]}x</text>')
+    lines.append(f'<text x="{p1x+22}" y="366" fill="#f59e0b" font-size="10">&#9644; V_swp (12V H-bridge) &#183; Isat margin: {nom["i_sat_headroom_ratio"]}x</text>')
 
     # --- Panel 2: Open & Short Fault Protection ---
     p2x, p2y, p2w, p2h = 388, 14, 360, 382

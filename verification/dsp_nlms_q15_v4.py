@@ -358,7 +358,7 @@ def render_svg(t, s, d, e_f64, e_q15_f, metrics, budget):
     lines.append(f'<polyline fill="none" stroke="#22c55e" stroke-width="2.1" points="{pts_res}"/>')
     lines.append(f'<rect x="{p1x+14}" y="330" width="{p1w-28}" height="52" fill="#090e1a" rx="6"/>')
     lines.append(f'<text x="{p1x+22}" y="348" fill="#ef4444" font-size="10" font-weight="700">&#9644; Raw Crosstalk  <tspan fill="#22c55e">&#9644; Q15 NLMS Residual</tspan></text>')
-    lines.append(f'<text x="{p1x+22}" y="366" fill="#94a3b8" font-size="10">ERLE (pause): {metrics["erle_pause_q15_db"]} dB &middot; Converged &lt; {metrics["convergence_time_ms"]} ms</text>')
+    lines.append(f'<text x="{p1x+22}" y="366" fill="#94a3b8" font-size="10">ERLE (pause): {metrics["erle_pause_q15_db"]} dB &#183; Converged &lt; {metrics["convergence_time_ms"]} ms</text>')
 
     # --- Panel 2: Bit-Exact Q15 vs Float64 Sub-Vocal Waveform & Quantization Noise ---
     p2x, p2y, p2w, p2h = 388, 14, 360, 382
@@ -394,12 +394,12 @@ def render_svg(t, s, d, e_f64, e_q15_f, metrics, budget):
     lines.append(f'<polyline fill="none" stroke="#f59e0b" stroke-width="1.3" points="{pts_err}"/>')
     lines.append(f'<rect x="{p2x+14}" y="330" width="{p2w-28}" height="52" fill="#090e1a" rx="6"/>')
     lines.append(f'<text x="{p2x+22}" y="348" fill="#38bdf8" font-size="10" font-weight="700">&#9644; Float64  <tspan fill="#22c55e">--- Q15 Fixed</tspan>  <tspan fill="#64748b">... Clean Speech</tspan></text>')
-    lines.append(f'<text x="{p2x+22}" y="366" fill="#f59e0b" font-size="10">&#9644; 50x Quantization Error &middot; Clamps: {metrics["q15_sat_clamps"]}</text>')
+    lines.append(f'<text x="{p2x+22}" y="366" fill="#f59e0b" font-size="10">&#9644; 50x Quantization Error &#183; Clamps: {metrics["q15_sat_clamps"]}</text>')
 
     # --- Panel 3: ESP32-S3 240 MHz Cycle Budget vs 333.3 us Real-Time Ceiling ---
     p3x, p3y, p3w, p3h = 762, 14, 364, 382
     lines.append(f'<rect x="{p3x}" y="{p3y}" width="{p3w}" height="{p3h}" fill="#0f172a" stroke="#2b3952" stroke-width="1.2" rx="8"/>')
-    lines.append(f'<text x="{p3x+14}" y="38" fill="#38bdf8" font-size="13" font-weight="700">3. ESP32-S3 Real-Time Budget (&le;333 &mu;s)</text>')
+    lines.append(f'<text x="{p3x+14}" y="38" fill="#38bdf8" font-size="13" font-weight="700">3. ESP32-S3 Real-Time Budget (&#8804;333 &#956;s)</text>')
     simd = budget["pie_simd"]
     scal = budget["scalar_c99"]
     lines.append(f'<text x="{p3x+14}" y="54" fill="#94a3b8" font-size="10.2">PIE SIMD: {simd["exec_time_us"]} us ({simd["cpu_load_pct"]}%) | 0 / {budget["simulated_frames"]} underruns</text>')

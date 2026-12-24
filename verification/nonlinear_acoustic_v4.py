@@ -526,7 +526,7 @@ def render_svg(dir3d: dict, kzk_1k: dict, kzk_2k: dict, bme: dict) -> None:
     for ang in (-60, -30, 0, 30, 60):
         xx = dx(ang)
         lines.append(f'<line x1="{xx:.1f}" y1="{ay0}" x2="{xx:.1f}" y2="{ay0+ah}" stroke="#1e293b"/>')
-        lines.append(f'<text x="{xx:.1f}" y="{ay0+ah+13}" fill="#64748b" font-size="9.5" text-anchor="middle">{ang}&deg;</text>')
+        lines.append(f'<text x="{xx:.1f}" y="{ay0+ah+13}" fill="#64748b" font-size="9.5" text-anchor="middle">{ang}&#176;</text>')
 
     dw = dir3d["_waves"]
     pts_u = " ".join(f"{dx(a):.1f},{dy(v):.1f}" for a, v in zip(dw["az_deg"], dw["u_0"]))
@@ -559,7 +559,7 @@ def render_svg(dir3d: dict, kzk_1k: dict, kzk_2k: dict, bme: dict) -> None:
 
     lines.append(f'<rect x="{p1x+14}" y="330" width="{p1w-28}" height="52" fill="#090e1a" rx="6"/>')
     lines.append(f'<text x="{p1x+22}" y="348" fill="#22c55e" font-size="10" font-weight="700">&#9644; Golomb+Horn ({b0["golomb_horn_worst_sidelobe_db"]} dB) <tspan fill="#ef4444">&#9644; Unif 16mm ({b0["uniform_16mm_worst_grating_lobe_db"]} dB)</tspan></text>')
-    lines.append(f'<text x="{p1x+22}" y="366" fill="#94a3b8" font-size="10">Steered +20&deg; supp: +{dir3d["steered_20deg"]["grating_lobe_suppression_db"]} dB &middot; HPBW={dir3d["hpbw_3db_deg"]}&deg;</text>')
+    lines.append(f'<text x="{p1x+22}" y="366" fill="#94a3b8" font-size="10">Steered +20&#176; supp: +{dir3d["steered_20deg"]["grating_lobe_suppression_db"]} dB &#183; HPBW={dir3d["hpbw_3db_deg"]}&#176;</text>')
 
     # --- Panel 2: KZK / Westervelt Nonlinear Paraxial SPL vs Distance ---
     p2x, p2y, p2w, p2h = 388, 14, 360, 382
@@ -597,13 +597,13 @@ def render_svg(dir3d: dict, kzk_1k: dict, kzk_2k: dict, bme: dict) -> None:
 
     lines.append(f'<rect x="{p2x+14}" y="330" width="{p2w-28}" height="52" fill="#090e1a" rx="6"/>')
     lines.append(f'<text x="{p2x+22}" y="348" fill="#38bdf8" font-size="10" font-weight="700">&#9644; 40kHz Carrier  <tspan fill="#22c55e">&#9644; 2kHz Audio</tspan>  <tspan fill="#f59e0b">&#9644; 1kHz Audio</tspan></text>')
-    lines.append(f'<text x="{p2x+22}" y="366" fill="#94a3b8" font-size="10">15&deg; off-axis audio reject @1.5m: {kzk_2k["audible_offaxis_15deg_rejection_at_1p5m_db"]} dB &middot; &alpha;40k={kzk_1k["alpha_40khz_db_m"]} dB/m</text>')
+    lines.append(f'<text x="{p2x+22}" y="366" fill="#94a3b8" font-size="10">15&#176; off-axis audio reject @1.5m: {kzk_2k["audible_offaxis_15deg_rejection_at_1p5m_db"]} dB &#183; &#945;40k={kzk_1k["alpha_40khz_db_m"]} dB/m</text>')
 
     # --- Panel 3: BME680 Speed-of-Sound Phase-Error Compensation Curves ---
     p3x, p3y, p3w, p3h = 762, 14, 364, 382
     lines.append(f'<rect x="{p3x}" y="{p3y}" width="{p3w}" height="{p3h}" fill="#0f172a" stroke="#2b3952" stroke-width="1.2" rx="8"/>')
     lines.append(f'<text x="{p3x+14}" y="38" fill="#38bdf8" font-size="13" font-weight="700">3. BME680 c(T,RH) Phase Compensation</text>')
-    lines.append(f'<text x="{p3x+14}" y="54" fill="#94a3b8" font-size="10.2">Worst err: {bme["max_uncompensated_phase_err_deg"]}&deg; -> {bme["max_bme680_compensated_phase_err_deg"]}&deg; ({bme["phase_error_reduction_x"]}x cut)</text>')
+    lines.append(f'<text x="{p3x+14}" y="54" fill="#94a3b8" font-size="10.2">Worst err: {bme["max_uncompensated_phase_err_deg"]}&#176; -> {bme["max_bme680_compensated_phase_err_deg"]}&#176; ({bme["phase_error_reduction_x"]}x cut)</text>')
 
     cx0, cy0, cw, ch = p3x + 44, 72, p3w - 58, 236
     lines.append(f'<rect x="{cx0}" y="{cy0}" width="{cw}" height="{ch}" fill="#090e1a" stroke="#1e293b"/>')
@@ -617,11 +617,11 @@ def render_svg(dir3d: dict, kzk_1k: dict, kzk_2k: dict, bme: dict) -> None:
     for tick in (0, 20, 40, 60, 80):
         yy = py(tick)
         lines.append(f'<line x1="{cx0}" y1="{yy:.1f}" x2="{cx0+cw}" y2="{yy:.1f}" stroke="#1e293b"/>')
-        lines.append(f'<text x="{cx0-5}" y="{yy+3:.1f}" fill="#64748b" font-size="9.5" text-anchor="end">{tick}&deg;</text>')
+        lines.append(f'<text x="{cx0-5}" y="{yy+3:.1f}" fill="#64748b" font-size="9.5" text-anchor="end">{tick}&#176;</text>')
     for tc in (0, 10, 20, 30, 40):
         xx = tx(tc)
         lines.append(f'<line x1="{xx:.1f}" y1="{cy0}" x2="{xx:.1f}" y2="{cy0+ch}" stroke="#1e293b"/>')
-        lines.append(f'<text x="{xx:.1f}" y="{cy0+ch+13}" fill="#64748b" font-size="9.5" text-anchor="middle">{tc}&deg;C</text>')
+        lines.append(f'<text x="{xx:.1f}" y="{cy0+ch+13}" fill="#64748b" font-size="9.5" text-anchor="middle">{tc}&#176;C</text>')
 
     bwv = bme["_waves"]
     pts_u90 = " ".join(f"{tx(t):.1f},{py(v):.1f}" for t, v in zip(bwv["temp_c"], bwv["uncomp_90rh"]))
@@ -633,7 +633,7 @@ def render_svg(dir3d: dict, kzk_1k: dict, kzk_2k: dict, bme: dict) -> None:
 
     lines.append(f'<rect x="{p3x+14}" y="330" width="{p3w-28}" height="52" fill="#090e1a" rx="6"/>')
     lines.append(f'<text x="{p3x+22}" y="348" fill="#ef4444" font-size="10" font-weight="700">&#9644; Uncomp (90% RH)  <tspan fill="#22c55e">&#9644; BME680 Comp (WC)</tspan></text>')
-    lines.append(f'<text x="{p3x+22}" y="366" fill="#94a3b8" font-size="10">Beam squint @30&deg;: {bme["max_beam_squint_uncomp_deg"]}&deg; -> {bme["max_beam_squint_comp_deg"]}&deg; &middot; MCPWM={bme["mcpwm_phase_step_deg"]}&deg;/tick</text>')
+    lines.append(f'<text x="{p3x+22}" y="366" fill="#94a3b8" font-size="10">Beam squint @30&#176;: {bme["max_beam_squint_uncomp_deg"]}&#176; -> {bme["max_beam_squint_comp_deg"]}&#176; &#183; MCPWM={bme["mcpwm_phase_step_deg"]}&#176;/tick</text>')
 
     lines.append("</svg>")
     OUT_SVG.parent.mkdir(parents=True, exist_ok=True)
