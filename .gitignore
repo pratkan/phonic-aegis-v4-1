@@ -24,3 +24,8 @@ DRC_FINAL.rpt
 verification/results/*.rpt
 verification/results/netlist.xml
 release/
+~*.lck
+
+# KiCad temp/backup
+*-bak
+*.fp_lib_cache

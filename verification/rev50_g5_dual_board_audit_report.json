@@ -1,0 +1,430 @@
+{
+  "project": "Phonic Aegis Rev 5.0 (Option B Dual-Board Stack)",
+  "audit_gate": "G5_HARDWARE_RELEASE",
+  "timestamp_utc": "2026-12-25T20:04:40.396024+00:00",
+  "overall_status": "PASS",
+  "gates": [
+    {
+      "gate": "G5.1",
+      "name": "Artifact Presence & KiCad CLI",
+      "passed": true,
+      "summary": "All 4 schematic/PCB artifacts present; kicad-cli=C:\\Program Files\\KiCad\\9.0\\bin\\kicad-cli.exe",
+      "details": {
+        "kicad_cli": "C:\\Program Files\\KiCad\\9.0\\bin\\kicad-cli.exe",
+        "missing_files": []
+      }
+    },
+    {
+      "gate": "G5.2",
+      "name": "KiCad 9.0 Schematic ERC (Board A + Board B)",
+      "passed": true,
+      "summary": "rev50_array: err=0, warn=41 | rev50_main: err=0, warn=136",
+      "details": {
+        "rev50_array": {
+          "ok": true,
+          "errors": 0,
+          "warnings": 41,
+          "error_types": {},
+          "warning_types": {
+            "lib_symbol_issues": 32,
+            "lib_symbol_mismatch": 9
+          },
+          "sample_errors": []
+        },
+        "rev50_main": {
+          "ok": true,
+          "errors": 0,
+          "warnings": 136,
+          "error_types": {},
+          "warning_types": {
+            "lib_symbol_mismatch": 95,
+            "multiple_net_names": 2,
+            "lib_symbol_issues": 39
+          },
+          "sample_errors": []
+        }
+      }
+    },
+    {
+      "gate": "G5.3",
+      "name": "KiCad 9.0 PCB DRC & Schematic Parity (Board A + Board B)",
+      "passed": true,
+      "summary": "rev50_array: err=0, unconn=0, parity=0, warn=0 | rev50_main: err=0, unconn=0, parity=0, warn=0",
+      "details": {
+        "rev50_array": {
+          "ok": true,
+          "errors": 0,
+          "warnings": 0,
+          "unconnected": 0,
+          "parity_errors": 0,
+          "error_types": {},
+          "warning_types": {},
+          "sample_errors": [],
+          "sample_unconnected": [],
+          "sample_parity": []
+        },
+        "rev50_main": {
+          "ok": true,
+          "errors": 0,
+          "warnings": 0,
+          "unconnected": 0,
+          "parity_errors": 0,
+          "error_types": {},
+          "warning_types": {},
+          "sample_errors": [],
+          "sample_unconnected": [],
+          "sample_parity": []
+        }
+      }
+    },
+    {
+      "gate": "G5.4",
+      "name": "Outline (180x155 mm) & 4-Layer Stackup/Zones",
+      "passed": true,
+      "summary": "Both boards 180.00x155.00 mm (delta 0.00 mm); A=2L, B=4L (In1 GND + 6 In2 zones)",
+      "details": {
+        "board_a": {
+          "copper_layers": 2,
+          "footprints": 41,
+          "pads": 100,
+          "tracks": 61,
+          "vias": 2,
+          "zones_total": 1,
+          "zones_by_layer": {
+            "B.Cu": [
+              "GND"
+            ]
+          },
+          "bbox_mm": {
+            "x": 0.0,
+            "y": 0.0,
+            "w": 180.0,
+            "h": 155.0
+          },
+          "hv_min_track_width_mm": {
+            "HV_40KHZ_CH0": 0.4,
+            "HV_40KHZ_CH1": 0.4,
+            "HV_40KHZ_CH2": 0.4,
+            "HV_40KHZ_CH3": 0.4,
+            "HV_40KHZ_CH4": 0.4,
+            "HV_40KHZ_CH5": 0.4,
+            "HV_40KHZ_CH6": 0.4,
+            "HV_40KHZ_CH7": 0.4
+          },
+          "refs": [
+            "C_TOF1",
+            "C_TOF2",
+            "H1",
+            "H2",
+            "H3",
+            "H4",
+            "J_MEZZ_HV",
+            "J_MEZZ_TOF",
+            "TCT1",
+            "TCT10",
+            "TCT11",
+            "TCT12",
+            "TCT13",
+            "TCT14",
+            "TCT15",
+            "TCT16",
+            "TCT17",
+            "TCT18",
+            "TCT19",
+            "TCT2",
+            "TCT20",
+            "TCT21",
+            "TCT22",
+            "TCT23",
+            "TCT24",
+            "TCT25",
+            "TCT26",
+            "TCT27",
+            "TCT28",
+            "TCT29",
+            "TCT3",
+            "TCT30",
+            "TCT31",
+            "TCT32",
+            "TCT4",
+            "TCT5",
+            "TCT6",
+            "TCT7",
+            "TCT8",
+            "TCT9",
+            "U_TOF1"
+          ]
+        },
+        "board_b": {
+          "copper_layers": 4,
+          "footprints": 134,
+          "pads": 539,
+          "tracks": 1238,
+          "vias": 322,
+          "zones_total": 7,
+          "zones_by_layer": {
+            "In1.Cu": [
+              "GND"
+            ],
+            "In2.Cu": [
+              "PWR_12V",
+              "V_BUS_DYN",
+              "PWR_12V",
+              "PWR_24V",
+              "PWR_3V3",
+              "PWR_3V3"
+            ]
+          },
+          "bbox_mm": {
+            "x": 0.0,
+            "y": 0.0,
+            "w": 180.0,
+            "h": 155.0
+          },
+          "hv_min_track_width_mm": {
+            "HV_40KHZ_CH0": 0.4,
+            "HV_40KHZ_CH1": 0.4,
+            "HV_40KHZ_CH2": 0.4,
+            "HV_40KHZ_CH3": 0.4,
+            "HV_40KHZ_CH4": 0.4,
+            "HV_40KHZ_CH5": 0.4,
+            "HV_40KHZ_CH6": 0.4,
+            "HV_40KHZ_CH7": 0.4
+          },
+          "refs": [
+            "C_12V_OUT",
+            "C_3V3_OUT",
+            "C_BOOT1",
+            "C_COMP1",
+            "C_DAC1",
+            "C_DRV0",
+            "C_DRV1",
+            "C_DRV2",
+            "C_DRV3",
+            "C_DRV4",
+            "C_DRV5",
+            "C_DRV6",
+            "C_DRV7",
+            "C_IN_BUCK1",
+            "C_IN_BUCK2",
+            "C_MCU1",
+            "C_MCU2",
+            "C_MCU3",
+            "C_MCU4",
+            "C_OSC1",
+            "C_OSC2",
+            "C_OUT_BUCK1",
+            "C_OUT_BUCK2",
+            "C_RCD0",
+            "C_RCD1",
+            "C_RCD2",
+            "C_RCD3",
+            "C_RCD4",
+            "C_RCD5",
+            "C_RCD6",
+            "C_RCD7",
+            "C_VBUS0",
+            "C_VBUS1",
+            "C_VBUS2",
+            "C_VBUS3",
+            "C_VBUS4",
+            "C_VBUS5",
+            "C_VBUS6",
+            "C_VBUS7",
+            "C_VETO1",
+            "D_RCD0",
+            "D_RCD1",
+            "D_RCD2",
+            "D_RCD3",
+            "D_RCD4",
+            "D_RCD5",
+            "D_RCD6",
+            "D_RCD7",
+            "D_VETO_LED",
+            "H1",
+            "H2",
+            "H3",
+            "H4",
+            "J_MEZZ_HV",
+            "J_MEZZ_TOF",
+            "J_PWR_IN",
+            "J_SWD",
+            "L_BUCK1",
+            "L_SER0",
+            "L_SER1",
+            "L_SER2",
+            "L_SER3",
+            "L_SER4",
+            "L_SER5",
+            "L_SER6",
+            "L_SER7",
+            "Q_DRV0",
+            "Q_DRV1",
+            "Q_DRV2",
+            "Q_DRV3",
+            "Q_DRV4",
+            "Q_DRV5",
+            "Q_DRV6",
+            "Q_DRV7",
+            "R_BUCK_EN",
+            "R_BUCK_RT",
+            "R_COMP1",
+            "R_EN_PD",
+            "R_FB_BOT",
+            "R_FB_DAC",
+            "R_FB_TOP",
+            "R_GA0",
+            "R_GA1",
+            "R_GA2",
+            "R_GA3",
+            "R_GA4",
+            "R_GA5",
+            "R_GA6",
+            "R_GA7",
+            "R_GATE_PD",
+            "R_GB0",
+            "R_GB1",
+            "R_GB2",
+            "R_GB3",
+            "R_GB4",
+            "R_GB5",
+            "R_GB6",
+            "R_GB7",
+            "R_I2C_SCL_PU",
+            "R_I2C_SDA_PU",
+            "R_RCD0",
+            "R_RCD1",
+            "R_RCD2",
+            "R_RCD3",
+            "R_RCD4",
+            "R_RCD5",
+            "R_RCD6",
+            "R_RCD7",
+            "R_TOF_INT_PU",
+            "R_VETO_LED",
+            "R_XSHUT_PU",
+            "T_CH0",
+            "T_CH1",
+            "T_CH2",
+            "T_CH3",
+            "T_CH4",
+            "T_CH5",
+            "T_CH6",
+            "T_CH7",
+            "U_BUCK1",
+            "U_DAC1",
+            "U_DRV0",
+            "U_DRV1",
+            "U_DRV2",
+            "U_DRV3",
+            "U_DRV4",
+            "U_DRV5",
+            "U_DRV6",
+            "U_DRV7",
+            "U_MCU1",
+            "U_REG12",
+            "U_REG3V3",
+            "U_VETO1",
+            "Y_MCU1"
+          ]
+        },
+        "errors": []
+      }
+    },
+    {
+      "gate": "G5.5",
+      "name": "M3 Mounting Hole Alignment (H1..H4)",
+      "passed": true,
+      "summary": "4/4 M3 holes aligned, max delta = 0.0000 mm (limit <= 0.02 mm)",
+      "details": {
+        "max_delta_mm": 0.0,
+        "holes": {
+          "H1": {
+            "board_a_mm": [
+              5.0,
+              5.0
+            ],
+            "board_b_mm": [
+              5.0,
+              5.0
+            ],
+            "delta_mm": 0.0
+          },
+          "H2": {
+            "board_a_mm": [
+              175.0,
+              5.0
+            ],
+            "board_b_mm": [
+              175.0,
+              5.0
+            ],
+            "delta_mm": 0.0
+          },
+          "H3": {
+            "board_a_mm": [
+              5.0,
+              150.0
+            ],
+            "board_b_mm": [
+              5.0,
+              150.0
+            ],
+            "delta_mm": 0.0
+          },
+          "H4": {
+            "board_a_mm": [
+              175.0,
+              150.0
+            ],
+            "board_b_mm": [
+              175.0,
+              150.0
+            ],
+            "delta_mm": 0.0
+          }
+        }
+      }
+    },
+    {
+      "gate": "G5.6",
+      "name": "Pin-for-Pin Mezzanine Mating (J_MEZZ_HV + J_MEZZ_TOF)",
+      "passed": true,
+      "summary": "22/22 pins mated, 8/8 HV channels verified, max delta = 0.0000 mm",
+      "details": {
+        "pins_checked": 22,
+        "max_delta_mm": 0.0,
+        "connectors": {
+          "J_MEZZ_HV": {
+            "pins": 16,
+            "max_delta_mm": 0.0
+          },
+          "J_MEZZ_TOF": {
+            "pins": 6,
+            "max_delta_mm": 0.0
+          }
+        },
+        "mismatches": []
+      }
+    },
+    {
+      "gate": "G5.7",
+      "name": "HV Bus Width & Subsystem Presence (Board B)",
+      "passed": true,
+      "summary": "U_MCU1 + 8/8 U_DRV0..7 present; 8/8 HV_40KHZ tracks min width = 0.40 mm (>= 0.35 mm)",
+      "details": {
+        "hv_min_track_width_mm": {
+          "HV_40KHZ_CH0": 0.4,
+          "HV_40KHZ_CH1": 0.4,
+          "HV_40KHZ_CH2": 0.4,
+          "HV_40KHZ_CH3": 0.4,
+          "HV_40KHZ_CH4": 0.4,
+          "HV_40KHZ_CH5": 0.4,
+          "HV_40KHZ_CH6": 0.4,
+          "HV_40KHZ_CH7": 0.4
+        },
+        "errors": []
+      }
+    }
+  ]
+}
