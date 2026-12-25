@@ -1,0 +1,96 @@
+{
+  "stage": "Stage 3: Nonlinear Acoustic & Metamaterial Field (Sparse Golomb + Conical Micro-Horn + KZK/Westervelt + BME680)",
+  "sparse_golomb_micro_horn_3d": {
+    "c0_m_s": 343.99,
+    "wavelength_mm": 8.6,
+    "golomb_y_ruler_marks": [
+      0,
+      1,
+      4,
+      6
+    ],
+    "mean_projected_x_pitch_mm": 4.78,
+    "aperture_x_mm": 148.2,
+    "aperture_y_mm": 102.0,
+    "element_count": 32,
+    "min_2d_euclidean_pitch_mm": 16.85,
+    "conical_horn_mouth_mm": 13.5,
+    "conical_horn_loading_gain_db": 3.42,
+    "hpbw_3db_deg": 2.5,
+    "directivity_index_3d_db": 24.78,
+    "boresight_0deg": {
+      "uniform_16mm_worst_grating_lobe_db": -4.56,
+      "golomb_horn_worst_sidelobe_db": -23.95,
+      "grating_lobe_suppression_db": 19.39
+    },
+    "steered_20deg": {
+      "uniform_16mm_worst_grating_lobe_db": 0.0,
+      "golomb_horn_worst_sidelobe_db": -20.94,
+      "grating_lobe_suppression_db": 20.94
+    }
+  },
+  "kzk_westervelt_1khz": {
+    "f_audio_hz": 1000.0,
+    "mod_index": 0.85,
+    "alpha_40khz_db_m": 1.318,
+    "alpha_80khz_db_m": 2.606,
+    "peak_audible_spl_db": 59.28,
+    "peak_audible_z_m": 1.7,
+    "audible_spl_by_distance_db": {
+      "0.25m": 55.92,
+      "0.50m": 56.81,
+      "1.00m": 54.51,
+      "1.50m": 58.28,
+      "2.00m": 58.05,
+      "3.00m": 57.52
+    },
+    "carrier_40khz_spl_by_distance_db": {
+      "0.25m": 125.44,
+      "0.50m": 129.11,
+      "1.00m": 126.62,
+      "2.00m": 120.01,
+      "3.00m": 115.15
+    },
+    "audible_offaxis_15deg_rejection_at_1p5m_db": 40.31
+  },
+  "kzk_westervelt_2khz": {
+    "f_audio_hz": 2000.0,
+    "mod_index": 0.85,
+    "alpha_40khz_db_m": 1.318,
+    "alpha_80khz_db_m": 2.606,
+    "peak_audible_spl_db": 68.73,
+    "peak_audible_z_m": 1.21,
+    "audible_spl_by_distance_db": {
+      "0.25m": 66.02,
+      "0.50m": 67.91,
+      "1.00m": 67.46,
+      "1.50m": 66.46,
+      "2.00m": 61.54,
+      "3.00m": 67.83
+    },
+    "carrier_40khz_spl_by_distance_db": {
+      "0.25m": 125.44,
+      "0.50m": 129.11,
+      "1.00m": 126.62,
+      "2.00m": 120.01,
+      "3.00m": 115.15
+    },
+    "audible_offaxis_15deg_rejection_at_1p5m_db": 37.56
+  },
+  "bme680_phase_compensation": {
+    "sensor": "Bosch BME680 (+/-0.5 C, +/-3% RH, +/-0.6 hPa)",
+    "c_nominal_20c_50rh_m_s": 343.99,
+    "c_range_0_to_45c_m_s": [
+      331.48,
+      362.45
+    ],
+    "steer_angle_deg": 30.0,
+    "mcpwm_phase_step_deg": 0.18,
+    "max_uncompensated_phase_err_deg": 76.14,
+    "max_bme680_compensated_phase_err_deg": 2.28,
+    "phase_error_reduction_x": 33.4,
+    "max_beam_squint_uncomp_deg": 1.79,
+    "max_beam_squint_comp_deg": 0.052
+  },
+  "overall_pass": true
+}

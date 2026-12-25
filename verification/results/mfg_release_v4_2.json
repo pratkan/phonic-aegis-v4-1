@@ -1,0 +1,121 @@
+{
+  "rev": "v4_2",
+  "pcb_file": "phonic_aegis_v4_2.kicad_pcb",
+  "board_w_mm": 151.63,
+  "board_h_mm": 168.01,
+  "copper_layers": 2,
+  "total_parts": 99,
+  "smd_parts": 46,
+  "tht_parts": 53,
+  "hybrid_parts": 0,
+  "unique_bom_lines": 21,
+  "gerber_file_count": 12,
+  "master_zip_name": "phonic_aegis_v4_2_Full_Release_Pack.zip",
+  "master_zip_sha256": "2be60fc9df5028312eca768bd9ea80c751135ef6b2625d80abc2b8cec9870160",
+  "deliverables": {
+    "_raw_exports/kicad_pos_raw.csv": {
+      "sha256": "96d7e3fd5ef3394e3de726d0da925ddea186befe6cbe193fd9cd07668fbabddf",
+      "bytes": 7597
+    },
+    "_raw_exports/sch_bom_raw.csv": {
+      "sha256": "36d54f5544e6f373568908840d534510e1dafaa3c1a015788cc802d30a15c184",
+      "bytes": 6920
+    },
+    "_raw_gerbers/phonic_aegis_v4_2-B_Cu.gbl": {
+      "sha256": "aa657ad3fd2b1d2a578a6e514626d610016467c34edc57c40b9bd0577594242e",
+      "bytes": 374682
+    },
+    "_raw_gerbers/phonic_aegis_v4_2-B_Mask.gbs": {
+      "sha256": "23f126bb1f98b60c5ebf7a9073e0c03daeb6096c420ba0f3417a26b88ef773a1",
+      "bytes": 8801
+    },
+    "_raw_gerbers/phonic_aegis_v4_2-B_Paste.gbp": {
+      "sha256": "2d5baf5d2a90bf51a148eb4948356f0bc8074186ec9a9ca23faca4a5da2c4ef1",
+      "bytes": 511
+    },
+    "_raw_gerbers/phonic_aegis_v4_2-B_Silkscreen.gbo": {
+      "sha256": "22c3cd2f266af69a45a66c2005059d077e95d1e98ee134c805177d88fda9f75d",
+      "bytes": 8813
+    },
+    "_raw_gerbers/phonic_aegis_v4_2-Edge_Cuts.gm1": {
+      "sha256": "c268f8417239322e20be5a2c069b024c1b10a3ba9669b524549cc5cd7b6034a4",
+      "bytes": 974
+    },
+    "_raw_gerbers/phonic_aegis_v4_2-F_Cu.gtl": {
+      "sha256": "ab87a817d182c81f415d0a36f2ff5b403a9c3decc34efaf083aefd1204ce2aea",
+      "bytes": 55816
+    },
+    "_raw_gerbers/phonic_aegis_v4_2-F_Mask.gts": {
+      "sha256": "0b535730d74750d2ee4a129ffaa94605896b0b8bd0a8dc89b9839601ed4fe844",
+      "bytes": 13724
+    },
+    "_raw_gerbers/phonic_aegis_v4_2-F_Paste.gtp": {
+      "sha256": "ca788825b0a38c91d301498b56eea3713a42a86d9a07a773135aa136ce37556e",
+      "bytes": 5871
+    },
+    "_raw_gerbers/phonic_aegis_v4_2-F_Silkscreen.gto": {
+      "sha256": "52a062f93db22beeaaf164ce3fdeb4254cba282e58fecaa09e9e79ab7fd3a04d",
+      "bytes": 267609
+    },
+    "_raw_gerbers/phonic_aegis_v4_2-job.gbrjob": {
+      "sha256": "9816557e0caaf08d60251fe6f9642802b25edccf56272e910177a4279412c888",
+      "bytes": 2912
+    },
+    "_raw_gerbers/phonic_aegis_v4_2-NPTH-drl_map.pdf": {
+      "sha256": "e4a1ad1ed878baa14a8abeeb28f462b679d6d8e3c601fb3b45156515e2b6fefc",
+      "bytes": 3557
+    },
+    "_raw_gerbers/phonic_aegis_v4_2-NPTH.drl": {
+      "sha256": "d2cdd5a46e7168e9e7ae70684e79625355dbab622fff98af0b6c26fd58b17671",
+      "bytes": 281
+    },
+    "_raw_gerbers/phonic_aegis_v4_2-PTH-drl_map.pdf": {
+      "sha256": "39afdb5346b72be56da0efeb0972a8e7bd9edaaa25427011832d331b8acfe99a",
+      "bytes": 24905
+    },
+    "_raw_gerbers/phonic_aegis_v4_2-PTH.drl": {
+      "sha256": "dbe9ee949554f689294d6c49f8abd9e331b97cd28be317cc0e9c6e38559f735f",
+      "bytes": 4795
+    },
+    "DRC_RELEASE_GATE.rpt": {
+      "sha256": "ac53ddf1ce8bd0246ee07a7227af3fc58b7c5924ea3861d04a4f6ab28d74bc8f",
+      "bytes": 216
+    },
+    "JLCPCB/phonic_aegis_v4_2_JLCPCB_BOM.csv": {
+      "sha256": "a4472ded39c17de99f9cccdae5f5e85c227c7847c364c7efcd1d4923fc880c01",
+      "bytes": 1567
+    },
+    "JLCPCB/phonic_aegis_v4_2_JLCPCB_CPL.csv": {
+      "sha256": "68d20b3b0a29e393cf57c5b9b66133194c9585dd6a08749e045d388c79cc2397",
+      "bytes": 3934
+    },
+    "JLCPCB/phonic_aegis_v4_2_JLCPCB_Gerbers.zip": {
+      "sha256": "03cecc3b16f5461fe1621515748f95e242480acfd58b5c949fb4c958e5b9d9c0",
+      "bytes": 139580
+    },
+    "PCBWay/phonic_aegis_v4_2_Assembly_Bottom.pdf": {
+      "sha256": "1efad86d02771b855e89fd7e2e3736c1e51b19b7531e728530953d5b84db0927",
+      "bytes": 76246
+    },
+    "PCBWay/phonic_aegis_v4_2_Assembly_Top.pdf": {
+      "sha256": "cfcd198acf6031d184a8bb6f48fa41c65b38d0ebe6a6dbc0eef5088879479485",
+      "bytes": 181584
+    },
+    "PCBWay/phonic_aegis_v4_2_PCBWay_BOM.csv": {
+      "sha256": "508e2c7649e0243b5c87e11618ea8fc40f1b22ff7d49c8924b4c998002ef08a3",
+      "bytes": 1843
+    },
+    "PCBWay/phonic_aegis_v4_2_PCBWay_Centroid.csv": {
+      "sha256": "62ecdb02c9d9a2f3f059a351c08a12d780e3e81967987a22e9f80b1d1e8eafcb",
+      "bytes": 6240
+    },
+    "PCBWay/phonic_aegis_v4_2_PCBWay_Gerbers.zip": {
+      "sha256": "cf43d63bea6274fd7624d333ac7eb26ebf98eb51ea3a329fb488b7e73d0c2574",
+      "bytes": 163705
+    },
+    "phonic_aegis_v4_2.step": {
+      "sha256": "1d6586ddae2e63daf12c83795d98b60e803b53a6d107743fe13a0bd419de1a18",
+      "bytes": 3866914
+    }
+  }
+}

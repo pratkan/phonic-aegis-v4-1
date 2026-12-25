@@ -1,0 +1,58 @@
+{
+  "engine": "ngspice_shared_ctypes",
+  "power_stage_48vrms_1p65mh": {
+    "nominal": {
+      "inductance_mh": 1.65,
+      "c_tune_nf": 9.72,
+      "f_sw_khz": 40.0,
+      "v_tx_rms_v": 48.95,
+      "v_tx_pk_v": 70.04,
+      "i_l_rms_ma": 129.3,
+      "i_l_pk_ma": 179.5,
+      "i_sat_limit_a": 1.2,
+      "i_sat_headroom_ratio": 6.69,
+      "p_in_dc_w": 1.205,
+      "p_load_bvd_w": 1.173,
+      "zvs_efficiency_pct": 97.34,
+      "zvs_turnon_vds_v": -0.571,
+      "zvs_verified": true,
+      "within_48vrms_band": true
+    },
+    "open_fault": {
+      "v_tx_clamp_pk_v": 83.23,
+      "i_l_pk_ma": 228.9,
+      "i_sat_safe": true,
+      "sim_completed": true,
+      "clamp_safe_lt_105v": true
+    },
+    "short_fault": {
+      "v_tx_pk_v": 0.04,
+      "i_l_pk_ma": 87.6,
+      "i_sat_safe": true,
+      "current_limited_below_nominal": true
+    }
+  },
+  "subvocal_afe_cmrr": {
+    "baseline_mcp6002_100nf": {
+      "c_hp_nf": 100.0,
+      "gbwp_mhz": 1.0,
+      "diff_gain_1khz_db": 14.57,
+      "diff_gain_40khz_db": 19.21,
+      "cmrr_min_voiceband_80_4k_db": 19.82,
+      "cmrr_1khz_db": 35.58,
+      "cmrr_40khz_db": 48.74,
+      "passes_28db_cmrr_spec": false
+    },
+    "upgraded_mcp6022_1uf": {
+      "c_hp_nf": 2200.0,
+      "gbwp_mhz": 10.0,
+      "diff_gain_1khz_db": 19.8,
+      "diff_gain_40khz_db": 19.79,
+      "cmrr_min_voiceband_80_4k_db": 46.69,
+      "cmrr_1khz_db": 48.75,
+      "cmrr_40khz_db": 48.77,
+      "passes_28db_cmrr_spec": true
+    }
+  },
+  "overall_pass": true
+}

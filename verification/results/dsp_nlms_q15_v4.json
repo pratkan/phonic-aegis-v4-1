@@ -1,0 +1,97 @@
+{
+  "stage": "Stage 2: Sub-Vocal NLMS & ESP32-S3 Q15 SIMD DSP",
+  "nlms_crosstalk_cancellation": {
+    "input_snr_db": -10.11,
+    "output_snr_f64_db": 13.62,
+    "output_snr_q15_db": 13.62,
+    "snr_gain_f64_db": 23.72,
+    "snr_gain_q15_db": 23.73,
+    "erle_pause_f64_db": 43.25,
+    "erle_pause_q15_db": 43.25,
+    "convergence_time_ms": 20.0,
+    "q15_sqnr_db": 69.12,
+    "max_abs_err_lsb": 1.99,
+    "q15_sat_clamps": 0,
+    "c_native_parity_mode": "PYTHON_BIT_EXACT_Q15_MIRROR",
+    "c_native_max_lsb_diff": 0
+  },
+  "esp32s3_realtime_budget": {
+    "mcu": "ESP32-S3 (Xtensa LX7 + PIE 128-bit SIMD)",
+    "clock_mhz": 240.0,
+    "fs_hz": 48000,
+    "frame_samples": 16,
+    "nlms_taps": 64,
+    "deadline_us": 333.33,
+    "deadline_cycles": 80000,
+    "pie_simd": {
+      "total_cycles": 6136,
+      "exec_time_us": 25.57,
+      "cpu_load_pct": 7.67,
+      "headroom_factor": 13.04,
+      "meets_333us_deadline": true,
+      "breakdown": [
+        {
+          "stage": "I2S DMA De-interleave + 2ch DC Biquad (Q15)",
+          "cycles": 384
+        },
+        {
+          "stage": "64-Tap FIR Dot Product (PIE 4 MAC/cyc x16)",
+          "cycles": 640
+        },
+        {
+          "stage": "O(1) Energy + DTD + 32-bit Norm Div (x16)",
+          "cycles": 672
+        },
+        {
+          "stage": "64-Tap Q31/Q15 Weight Update (PIE x16)",
+          "cycles": 1280
+        },
+        {
+          "stage": "Sub-Vocal VAD + 8-Ch MCPWM Phase LUT Prep",
+          "cycles": 680
+        },
+        {
+          "stage": "ISR + FreeRTOS Dispatch + Cache Miss Guard (2.5x)",
+          "cycles": 2480
+        }
+      ]
+    },
+    "scalar_c99": {
+      "total_cycles": 17056,
+      "exec_time_us": 71.07,
+      "cpu_load_pct": 21.32,
+      "headroom_factor": 4.69,
+      "meets_333us_deadline": true,
+      "breakdown": [
+        {
+          "stage": "I2S DMA De-interleave + 2ch DC Biquad (Q15)",
+          "cycles": 512
+        },
+        {
+          "stage": "64-Tap FIR Dot Product (Scalar MAC x16)",
+          "cycles": 4608
+        },
+        {
+          "stage": "O(1) Energy + DTD + 32-bit Norm Div (x16)",
+          "cycles": 736
+        },
+        {
+          "stage": "64-Tap Q31/Q15 Weight Update (Scalar x16)",
+          "cycles": 7040
+        },
+        {
+          "stage": "Sub-Vocal VAD + 8-Ch MCPWM Phase LUT Prep",
+          "cycles": 960
+        },
+        {
+          "stage": "ISR + FreeRTOS Dispatch + Cache Miss Guard (2.5x)",
+          "cycles": 3200
+        }
+      ]
+    },
+    "simd_speedup_x": 2.78,
+    "simulated_frames": 6000,
+    "buffer_underruns": 0
+  },
+  "overall_pass": true
+}

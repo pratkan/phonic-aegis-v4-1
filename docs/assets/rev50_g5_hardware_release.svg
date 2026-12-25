@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="410" viewBox="0 0 1200 410" style="background:#070c17;width:100%;height:auto;border-radius:10px;font-family:Segoe UI,system-ui,sans-serif">
+<rect x="0" y="0" width="1200" height="410" fill="#070c17" rx="10"/>
+<rect x="14" y="14" width="282" height="382" fill="#0f172a" stroke="#2b3952" rx="8"/>
+<text x="26" y="36" fill="#38bdf8" font-size="12" font-weight="700">1. G5a KiCad 9.0 ERC / DRC</text>
+<text x="26" y="52" fill="#94a3b8" font-size="9.5">phonic_aegis_v5_0.kicad_pcb</text>
+<rect x="52" y="68" width="232" height="224" fill="#090e1a" stroke="#1e293b"/>
+<rect x="66.0" y="292.0" width="26" height="4.0" fill="#22c55e" rx="2"/>
+<text x="79.0" y="286.0" fill="#22c55e" font-size="9.5" font-weight="700" text-anchor="middle">0</text>
+<text x="79.0" y="305" fill="#94a3b8" font-size="8.2" text-anchor="middle">ERC</text>
+<rect x="124.0" y="92.0" width="26" height="200.0" fill="#ef4444" rx="2"/>
+<text x="137.0" y="86.0" fill="#ef4444" font-size="9.5" font-weight="700" text-anchor="middle">178</text>
+<text x="137.0" y="305" fill="#94a3b8" font-size="8.2" text-anchor="middle">DRC</text>
+<rect x="182.0" y="248.2" width="26" height="43.8" fill="#ef4444" rx="2"/>
+<text x="195.0" y="242.2" fill="#ef4444" font-size="9.5" font-weight="700" text-anchor="middle">39</text>
+<text x="195.0" y="305" fill="#94a3b8" font-size="8.2" text-anchor="middle">Unconn</text>
+<rect x="240.0" y="292.0" width="26" height="4.0" fill="#22c55e" rx="2"/>
+<text x="253.0" y="286.0" fill="#22c55e" font-size="9.5" font-weight="700" text-anchor="middle">0</text>
+<text x="253.0" y="305" fill="#94a3b8" font-size="8.2" text-anchor="middle">Parity</text>
+<rect x="26" y="316" width="258" height="66" fill="#090e1a" rx="6"/>
+<text x="32" y="333" fill="#ef4444" font-size="9.2" font-weight="700">G5a KiCad: FAIL</text>
+<text x="32" y="349" fill="#cbd5e1" font-size="8.6">BOM: 99 parts &#183; 32x TCT40</text>
+<text x="32" y="365" fill="#94a3b8" font-size="8.4">Missing footprints: 0</text>
+<rect x="310" y="14" width="282" height="382" fill="#0f172a" stroke="#2b3952" rx="8"/>
+<text x="322" y="36" fill="#38bdf8" font-size="12" font-weight="700">2. G5b 32-Cap CW Power</text>
+<text x="322" y="52" fill="#94a3b8" font-size="9.5">G1 EE16 (n=1.45) + 470uH LC</text>
+<rect x="348" y="68" width="232" height="224" fill="#090e1a" stroke="#1e293b"/>
+<line x1="348" y1="254.7" x2="580" y2="254.7" stroke="#1e293b"/>
+<text x="344" y="257.7" fill="#64748b" font-size="8.2" text-anchor="end">0.05</text>
+<line x1="348" y1="217.3" x2="580" y2="217.3" stroke="#1e293b"/>
+<text x="344" y="220.3" fill="#64748b" font-size="8.2" text-anchor="end">0.10</text>
+<line x1="348" y1="180.0" x2="580" y2="180.0" stroke="#1e293b"/>
+<text x="344" y="183.0" fill="#64748b" font-size="8.2" text-anchor="end">0.15</text>
+<line x1="348" y1="142.7" x2="580" y2="142.7" stroke="#1e293b"/>
+<text x="344" y="145.7" fill="#64748b" font-size="8.2" text-anchor="end">0.20</text>
+<line x1="348" y1="105.3" x2="580" y2="105.3" stroke="#ef4444" stroke-dasharray="3,2"/>
+<text x="344" y="108.3" fill="#64748b" font-size="8.2" text-anchor="end">0.25</text>
+<rect x="370.0" y="148.7" width="34" height="143.3" fill="#22c55e" rx="2"/>
+<text x="387.0" y="143.7" fill="#e2e8f0" font-size="8.6" text-anchor="middle">0.192W</text>
+<text x="387.0" y="305" fill="#94a3b8" font-size="8.4" text-anchor="middle">510&#937;</text>
+<rect x="447.3" y="130.0" width="34" height="162.0" fill="#22c55e" rx="2"/>
+<text x="464.3" y="125.0" fill="#e2e8f0" font-size="8.6" text-anchor="middle">0.217W</text>
+<text x="464.3" y="305" fill="#94a3b8" font-size="8.4" text-anchor="middle">1200&#937;</text>
+<rect x="524.7" y="152.7" width="34" height="139.3" fill="#22c55e" rx="2"/>
+<text x="541.7" y="147.7" fill="#e2e8f0" font-size="8.6" text-anchor="middle">0.186W</text>
+<text x="541.7" y="305" fill="#94a3b8" font-size="8.4" text-anchor="middle">2000&#937;</text>
+<rect x="322" y="316" width="258" height="66" fill="#090e1a" rx="6"/>
+<text x="328" y="333" fill="#22c55e" font-size="9.0" font-weight="700">Peak 32-Cap Array: 7.79 W</text>
+<text x="328" y="349" fill="#cbd5e1" font-size="8.6">Buck Tj: 77.9&#176;C &#183; MCU: 67.8&#176;C</text>
+<text x="328" y="365" fill="#94a3b8" font-size="8.4">Derated limit: 105.0&#176;C @ Ta=45&#176;C</text>
+<rect x="606" y="14" width="282" height="382" fill="#0f172a" stroke="#2b3952" rx="8"/>
+<text x="618" y="36" fill="#38bdf8" font-size="12" font-weight="700">3. G5d Rev 5.0 HW Parity</text>
+<text x="618" y="52" fill="#94a3b8" font-size="9.5">PCB/BOM vs Rev 5.0 G1-G4 Spec</text>
+<rect x="618" y="68" width="258" height="224" fill="#090e1a" stroke="#1e293b" rx="6"/>
+<text x="628" y="94" fill="#cbd5e1" font-size="9.6">ESP32-S3 / MCU</text>
+<rect x="781" y="82" width="84" height="18" fill="#0f172a" stroke="#22c55e" rx="4"/>
+<text x="823" y="94" fill="#22c55e" font-size="8.8" font-weight="700" text-anchor="middle">PASS</text>
+<text x="628" y="127" fill="#cbd5e1" font-size="9.6">BME680 + I2C</text>
+<rect x="781" y="115" width="84" height="18" fill="#0f172a" stroke="#22c55e" rx="4"/>
+<text x="823" y="127" fill="#22c55e" font-size="8.8" font-weight="700" text-anchor="middle">PASS</text>
+<text x="628" y="160" fill="#cbd5e1" font-size="9.6">ToF + VETO_INT</text>
+<rect x="781" y="148" width="84" height="18" fill="#0f172a" stroke="#ef4444" rx="4"/>
+<text x="823" y="160" fill="#ef4444" font-size="8.8" font-weight="700" text-anchor="middle">ECO REQ</text>
+<text x="628" y="193" fill="#cbd5e1" font-size="9.6">G1 EE16 + LC</text>
+<rect x="781" y="181" width="84" height="18" fill="#0f172a" stroke="#ef4444" rx="4"/>
+<text x="823" y="193" fill="#ef4444" font-size="8.8" font-weight="700" text-anchor="middle">ECO REQ</text>
+<text x="628" y="226" fill="#cbd5e1" font-size="9.6">Dynamic V_bus</text>
+<rect x="781" y="214" width="84" height="18" fill="#0f172a" stroke="#ef4444" rx="4"/>
+<text x="823" y="226" fill="#ef4444" font-size="8.8" font-weight="700" text-anchor="middle">ECO REQ</text>
+<text x="628" y="259" fill="#cbd5e1" font-size="9.6">G2 Array Geom</text>
+<rect x="781" y="247" width="84" height="18" fill="#0f172a" stroke="#22c55e" rx="4"/>
+<text x="823" y="259" fill="#22c55e" font-size="8.8" font-weight="700" text-anchor="middle">PASS</text>
+<rect x="618" y="316" width="258" height="66" fill="#090e1a" rx="6"/>
+<text x="624" y="333" fill="#f59e0b" font-size="9.0" font-weight="700">Open ECO Blockers: 3</text>
+<text x="624" y="349" fill="#cbd5e1" font-size="8.4">TCT Grid: 8 cols x 8 rows</text>
+<text x="624" y="365" fill="#94a3b8" font-size="8.4">Span: 142.8x119.0 mm</text>
+<rect x="902" y="14" width="282" height="382" fill="#0f172a" stroke="#2b3952" rx="8"/>
+<text x="914" y="36" fill="#38bdf8" font-size="12" font-weight="700">4. Master Release Sign-Off</text>
+<text x="914" y="52" fill="#94a3b8" font-size="9.5">Gates G1-G5 &amp; SHA-256 Lock</text>
+<rect x="914" y="68" width="258" height="224" fill="#090e1a" stroke="#1e293b" rx="6"/>
+<text x="924" y="94" fill="#cbd5e1" font-size="9.6">G1 Analog/CW</text>
+<rect x="1077" y="82" width="84" height="18" fill="#0f172a" stroke="#22c55e" rx="4"/>
+<text x="1119" y="94" fill="#22c55e" font-size="8.8" font-weight="700" text-anchor="middle">PASS</text>
+<text x="924" y="127" fill="#cbd5e1" font-size="9.6">G2 3D/BVD</text>
+<rect x="1077" y="115" width="84" height="18" fill="#0f172a" stroke="#22c55e" rx="4"/>
+<text x="1119" y="127" fill="#22c55e" font-size="8.8" font-weight="700" text-anchor="middle">PASS</text>
+<text x="924" y="160" fill="#cbd5e1" font-size="9.6">G3 Speech/IMD</text>
+<rect x="1077" y="148" width="84" height="18" fill="#0f172a" stroke="#22c55e" rx="4"/>
+<text x="1119" y="160" fill="#22c55e" font-size="8.8" font-weight="700" text-anchor="middle">PASS</text>
+<text x="924" y="193" fill="#cbd5e1" font-size="9.6">G4 C99/Fuzz</text>
+<rect x="1077" y="181" width="84" height="18" fill="#0f172a" stroke="#22c55e" rx="4"/>
+<text x="1119" y="193" fill="#22c55e" font-size="8.8" font-weight="700" text-anchor="middle">PASS</text>
+<text x="924" y="226" fill="#cbd5e1" font-size="9.6">G5a/b KiCad+Th</text>
+<rect x="1077" y="214" width="84" height="18" fill="#0f172a" stroke="#ef4444" rx="4"/>
+<text x="1119" y="226" fill="#ef4444" font-size="8.8" font-weight="700" text-anchor="middle">FAIL</text>
+<text x="924" y="259" fill="#cbd5e1" font-size="9.6">G5d Rev50 HW</text>
+<rect x="1077" y="247" width="84" height="18" fill="#0f172a" stroke="#f59e0b" rx="4"/>
+<text x="1119" y="259" fill="#f59e0b" font-size="8.8" font-weight="700" text-anchor="middle">ECO REQ</text>
+<rect x="914" y="316" width="258" height="66" fill="#090e1a" rx="6"/>
+<text x="920" y="334" fill="#f59e0b" font-size="9.8" font-weight="700">RELEASE: HOLD (REV5 ECO)</text>
+<text x="920" y="351" fill="#cbd5e1" font-size="8.4">SHA-256: 62f9a53bbc359d458527bf0d...</text>
+<text x="920" y="366" fill="#94a3b8" font-size="8.2">UTC: 2026-12-25 13:13Z</text>
+</svg>

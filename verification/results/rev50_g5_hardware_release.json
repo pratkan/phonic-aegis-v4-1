@@ -1,0 +1,202 @@
+{
+  "gate": "Rev 5.0 Gate G5 -- KiCad ERC/DRC, 32-Cap Thermal, G1-G4 Matrix & Rev 5.0 HW ECO Parity",
+  "timestamp_utc": "2026-12-25T13:13:42.030895+00:00",
+  "kicad_version": "9.0.2",
+  "g5a_kicad_erc_drc": {
+    "kicad_cli": "C:\\Program Files\\KiCad\\9.0\\bin\\kicad-cli.exe",
+    "sch_path": "phonic_aegis_v5_0.kicad_sch",
+    "pcb_path": "phonic_aegis_v5_0.kicad_pcb",
+    "erc": {
+      "status": "PASS",
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0,
+      "exclusions": 0,
+      "unconnected_items": 0,
+      "parity_errors": 0,
+      "parity_warnings": 0
+    },
+    "drc": {
+      "status": "FAIL",
+      "exit_code": 5,
+      "errors": 178,
+      "warnings": 132,
+      "exclusions": 0,
+      "unconnected_items": 39,
+      "parity_errors": 0,
+      "parity_warnings": 0
+    },
+    "g5a_pass": false
+  },
+  "g5b_32cap_thermal_bom": {
+    "total_capsules": 32,
+    "assumptions": {
+      "t_ambient_c": 45.0,
+      "tj_derated_max_c": 105.0,
+      "capsule_cw_max_w": 0.25,
+      "capsule_c0_nf": 2.2,
+      "n_ratio": 1.4545,
+      "l_f_uh": 470.0,
+      "r_d_ohm": 1000.0,
+      "driver_rds_on_ohm": 0.35,
+      "driver_qg_nc": 12.0,
+      "driver_rtheta_ja_c_w": 55.0,
+      "core_loss_per_ch_w": 0.04,
+      "buck_efficiency": 0.9,
+      "buck_rtheta_ja_c_w": 38.0,
+      "mcu_power_w": 0.65,
+      "mcu_rtheta_ja_c_w": 35.0,
+      "vbus_cap_rated_v": 25.0
+    },
+    "per_rm_class": [
+      {
+        "rm_ohm": 510,
+        "v_bus_cw_v": 9.6,
+        "v_cap_rms_v": 9.89,
+        "capsule_power_w": 0.1919,
+        "capsule_margin_pct": 23.2,
+        "r_damp_ch_w": 0.0895,
+        "driver_loss_ch_w": 0.0096,
+        "driver_tj_c": 45.5,
+        "array_32cap_power_w": 7.25,
+        "buck_loss_w": 0.81,
+        "buck_tj_c": 75.6
+      },
+      {
+        "rm_ohm": 1200,
+        "v_bus_cw_v": 11.0,
+        "v_cap_rms_v": 16.14,
+        "capsule_power_w": 0.217,
+        "capsule_margin_pct": 13.2,
+        "r_damp_ch_w": 0.0574,
+        "driver_loss_ch_w": 0.0079,
+        "driver_tj_c": 45.4,
+        "array_32cap_power_w": 7.79,
+        "buck_loss_w": 0.87,
+        "buck_tj_c": 77.9
+      },
+      {
+        "rm_ohm": 2000,
+        "v_bus_cw_v": 12.0,
+        "v_cap_rms_v": 19.31,
+        "capsule_power_w": 0.1865,
+        "capsule_margin_pct": 25.4,
+        "r_damp_ch_w": 0.0456,
+        "driver_loss_ch_w": 0.0073,
+        "driver_tj_c": 45.4,
+        "array_32cap_power_w": 6.71,
+        "buck_loss_w": 0.75,
+        "buck_tj_c": 73.3
+      }
+    ],
+    "hotspots_c": {
+      "hbridge_driver_max_tj_c": 45.5,
+      "sync_buck_max_tj_c": 77.9,
+      "esp32_s3_mcu_tj_c": 67.8,
+      "derated_limit_c": 105.0
+    },
+    "vbus_cap_2x_derating_ok": true,
+    "thermal_math_pass": true,
+    "bom_summary": {
+      "source": "kicad_cli_export",
+      "bom_file": "rev50_exported_bom.csv",
+      "line_items": 99,
+      "tct_count": 32,
+      "missing_footprint_refs": [],
+      "bom_clean": true
+    },
+    "g5b_pass": true
+  },
+  "g5c_prior_gates": {
+    "G1": {
+      "file": "rev50_g1_transient_ngspice.json",
+      "status": "PASS",
+      "sha256": "c04f8bc9b2068b44e7aefa46752fea2f057df604203a86ee35751761fa4a8131"
+    },
+    "G2": {
+      "file": "rev50_g2_3d_acoustics_bvd.json",
+      "status": "PASS",
+      "sha256": "94aa8fb57cd6862d2ef49e923b76fa36379eff52d1aa629213726d9f06661878"
+    },
+    "G3": {
+      "file": "rev50_g3_g4_dsp_speech.json",
+      "status": "PASS",
+      "sha256": "6022b339c2284dc61bce51551bbb562cfb55456c0e8d33124137da5a0ae346c0"
+    },
+    "G4": {
+      "file": "rev50_g3_g4_dsp_speech.json",
+      "status": "PASS",
+      "sha256": "6022b339c2284dc61bce51551bbb562cfb55456c0e8d33124137da5a0ae346c0"
+    }
+  },
+  "g5d_rev50_hw_parity": {
+    "mcu_socket_or_ic": true,
+    "bme680_i2c_present": true,
+    "tof_interlock_ready": false,
+    "veto_int_unconnected": true,
+    "g1_ee16_lc_power_stage": false,
+    "legacy_v41_rdmp_detected": true,
+    "dynamic_vbus_control_net": false,
+    "tct_geometry": {
+      "count": 32,
+      "unique_x_cols": 8,
+      "unique_y_rows": 8,
+      "x_coords_mm": [
+        18.6,
+        22.8,
+        35.4,
+        56.4,
+        81.6,
+        111.0,
+        153.0,
+        161.4
+      ],
+      "y_coords_mm": [
+        20.5,
+        37.5,
+        54.5,
+        71.5,
+        88.5,
+        105.5,
+        122.5,
+        139.5
+      ],
+      "span_mm": [
+        142.8,
+        119.0
+      ],
+      "matched_arch": "ARCH_A_GOLOMB8",
+      "max_col_err_mm": 0.0
+    },
+    "eco_blockers": [
+      "Replace v4.1 82R R_DMP/C_BLK direct-drive stage with G1 EE16 N87 (n=1.4545) + 470uH LC + RCD clamp",
+      "Add MCU-controlled dynamic V_bus buck rail (1.5-12.0V, 12kHz BW) replacing fixed PWR_12V drive",
+      "Add VL53L4CD ToF header/sensor and route J_MCU_R1 VETO_INT to hardware gate-driver shutdown"
+    ],
+    "g5d_rev50_hw_pass": false
+  },
+  "g5c_fab_export": {
+    "exported": false,
+    "reason": "not_requested"
+  },
+  "release_manifest_sha256": "62f9a53bbc359d458527bf0d24feec0041f3516fd54b5641fca7d98354db5d50",
+  "artifact_hashes": {
+    "dsp_header": {
+      "path": "firmware\\include\\phonic_aegis_v50_dsp.h",
+      "sha256": "c8e1ebc9dbe93f02c488428355d62eb022c9f5e99dcb9cf0fee55cb53ae2802b"
+    },
+    "schematic": {
+      "path": "phonic_aegis_v5_0.kicad_sch",
+      "sha256": "1de32e3d8ef82f275535d3f5b363a043da0e56aca41683d52cdda0606f9d0027"
+    },
+    "pcb": {
+      "path": "phonic_aegis_v5_0.kicad_pcb",
+      "sha256": "780685a78ceeb4e277d2189064b8f7d9465762cbd6524a8cafd75af48949e6c0"
+    },
+    "bom": {
+      "path": "rev50_exported_bom.csv",
+      "sha256": "161cedb42cdf4305a70e0153f464b27a3c6c377cd51681fce84e5d46f45f0740"
+    }
+  },
+  "g5_pass": false
+}

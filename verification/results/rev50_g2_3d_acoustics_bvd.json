@@ -1,0 +1,514 @@
+{
+  "gate": "Rev 5.0 Gate G2 \u2014 True 3D Discrete Rayleigh-Westervelt, Real BVD Q_m & Dosimetry",
+  "asm_unit_cal_db": {
+    "at_0p30m": 117.01,
+    "at_1p50m": 102.89
+  },
+  "g1_cw_drive_vrms": 16.2,
+  "architectures": {
+    "arch_a_golomb8_8ch": {
+      "meta": {
+        "name": "Arch A: 8-Ch Sparse Golomb-8 (32x TCT40-16T)",
+        "n_ch": 8,
+        "r_elem_m": 0.005,
+        "spl_30cm_10v": 117.0,
+        "v_drive_rms": 16.2,
+        "min_pitch_mm": 16.8,
+        "size_mm": "158.8x135.0",
+        "fill_pct": 11.7
+      },
+      "westervelt": {
+        "audio": {
+          "1000Hz": {
+            "peak_spl_db": 75.05,
+            "peak_z_m": 0.3,
+            "spl_at_1m_db": 71.91,
+            "spl_at_1p5m_db": 70.58,
+            "spl_at_2m_db": 68.94,
+            "spl_at_3m_db": 66.03,
+            "audible_15deg_reject_db": 5.93,
+            "audible_max_sidelobe_ge15deg_db": -5.65
+          },
+          "2000Hz": {
+            "peak_spl_db": 83.9,
+            "peak_z_m": 0.3,
+            "spl_at_1m_db": 79.81,
+            "spl_at_1p5m_db": 78.48,
+            "spl_at_2m_db": 77.54,
+            "spl_at_3m_db": 75.49,
+            "audible_15deg_reject_db": 6.88,
+            "audible_max_sidelobe_ge15deg_db": -6.23
+          }
+        },
+        "dosimetry_40khz_cw_on_axis_db": {
+          "0.15m": 126.5,
+          "0.35m": 130.1,
+          "0.50m": 128.5,
+          "0.75m": 135.8,
+          "1.00m": 136.0,
+          "1.50m": 133.8,
+          "2.00m": 131.3,
+          "3.00m": 127.0
+        },
+        "dosimetry_40khz_cw_15deg_db": {
+          "0.15m": 137.5,
+          "0.35m": 116.0,
+          "0.50m": 132.2,
+          "0.75m": 133.7,
+          "1.00m": 132.0,
+          "1.50m": 128.2,
+          "2.00m": 124.9,
+          "3.00m": 119.7
+        }
+      },
+      "directivity_0deg": {
+        "steer_deg": 0.0,
+        "peak_az_deg": 0.0,
+        "hpbw_3db_deg": 2.0,
+        "max_carrier_sidelobe_db": -6.36,
+        "sidelobe_az_deg": 14.8
+      },
+      "directivity_20deg": {
+        "steer_deg": 20.0,
+        "peak_az_deg": 20.0,
+        "hpbw_3db_deg": 2.25,
+        "max_carrier_sidelobe_db": -3.47,
+        "sidelobe_az_deg": 1.5
+      }
+    },
+    "arch_b_dense_core_8ch": {
+      "meta": {
+        "name": "Arch B: 8-Ch Hybrid Dense-Core (32x TCT40-16T)",
+        "n_ch": 8,
+        "r_elem_m": 0.005,
+        "spl_30cm_10v": 117.0,
+        "v_drive_rms": 16.2,
+        "min_pitch_mm": 16.5,
+        "size_mm": "152.0x82.0",
+        "fill_pct": 20.2
+      },
+      "westervelt": {
+        "audio": {
+          "1000Hz": {
+            "peak_spl_db": 76.57,
+            "peak_z_m": 0.3,
+            "spl_at_1m_db": 73.82,
+            "spl_at_1p5m_db": 72.25,
+            "spl_at_2m_db": 70.68,
+            "spl_at_3m_db": 68.17,
+            "audible_15deg_reject_db": 7.64,
+            "audible_max_sidelobe_ge15deg_db": -7.62
+          },
+          "2000Hz": {
+            "peak_spl_db": 85.66,
+            "peak_z_m": 0.3,
+            "spl_at_1m_db": 82.41,
+            "spl_at_1p5m_db": 81.22,
+            "spl_at_2m_db": 80.01,
+            "spl_at_3m_db": 77.77,
+            "audible_15deg_reject_db": 9.54,
+            "audible_max_sidelobe_ge15deg_db": -9.51
+          }
+        },
+        "dosimetry_40khz_cw_on_axis_db": {
+          "0.15m": 145.4,
+          "0.35m": 139.8,
+          "0.50m": 137.2,
+          "0.75m": 138.5,
+          "1.00m": 137.4,
+          "1.50m": 134.4,
+          "2.00m": 131.7,
+          "3.00m": 127.1
+        },
+        "dosimetry_40khz_cw_15deg_db": {
+          "0.15m": 137.7,
+          "0.35m": 138.6,
+          "0.50m": 134.3,
+          "0.75m": 128.1,
+          "1.00m": 123.2,
+          "1.50m": 115.9,
+          "2.00m": 110.6,
+          "3.00m": 102.8
+        }
+      },
+      "directivity_0deg": {
+        "steer_deg": 0.0,
+        "peak_az_deg": 0.0,
+        "hpbw_3db_deg": 3.0,
+        "max_carrier_sidelobe_db": -5.18,
+        "sidelobe_az_deg": -27.0
+      },
+      "directivity_20deg": {
+        "steer_deg": 20.0,
+        "peak_az_deg": 20.0,
+        "hpbw_3db_deg": 3.0,
+        "max_carrier_sidelobe_db": -0.75,
+        "sidelobe_az_deg": -6.5
+      }
+    },
+    "arch_c_compact10_ma40": {
+      "meta": {
+        "name": "Arch C1: 32-Ch Compact 10mm (32x MA40S4S @ 7.07Vrms max)",
+        "n_ch": 32,
+        "r_elem_m": 0.0038,
+        "spl_30cm_10v": 120.0,
+        "v_drive_rms": 7.07,
+        "min_pitch_mm": 10.5,
+        "size_mm": "62.5x62.5",
+        "fill_pct": 37.2
+      },
+      "westervelt": {
+        "audio": {
+          "1000Hz": {
+            "peak_spl_db": 74.46,
+            "peak_z_m": 0.3,
+            "spl_at_1m_db": 71.44,
+            "spl_at_1p5m_db": 69.69,
+            "spl_at_2m_db": 68.13,
+            "spl_at_3m_db": 65.76,
+            "audible_15deg_reject_db": 8.87,
+            "audible_max_sidelobe_ge15deg_db": -8.87
+          },
+          "2000Hz": {
+            "peak_spl_db": 84.77,
+            "peak_z_m": 0.3,
+            "spl_at_1m_db": 81.28,
+            "spl_at_1p5m_db": 79.38,
+            "spl_at_2m_db": 77.87,
+            "spl_at_3m_db": 75.47,
+            "audible_15deg_reject_db": 10.98,
+            "audible_max_sidelobe_ge15deg_db": -10.98
+          }
+        },
+        "dosimetry_40khz_cw_on_axis_db": {
+          "0.15m": 150.1,
+          "0.35m": 144.8,
+          "0.50m": 141.7,
+          "0.75m": 138.0,
+          "1.00m": 135.3,
+          "1.50m": 131.1,
+          "2.00m": 128.0,
+          "3.00m": 123.1
+        },
+        "dosimetry_40khz_cw_15deg_db": {
+          "0.15m": 134.8,
+          "0.35m": 125.5,
+          "0.50m": 121.9,
+          "0.75m": 117.9,
+          "1.00m": 115.0,
+          "1.50m": 110.8,
+          "2.00m": 107.6,
+          "3.00m": 102.7
+        }
+      },
+      "directivity_0deg": {
+        "steer_deg": 0.0,
+        "peak_az_deg": 0.0,
+        "hpbw_3db_deg": 7.5,
+        "max_carrier_sidelobe_db": -6.27,
+        "sidelobe_az_deg": -53.5
+      },
+      "directivity_20deg": {
+        "steer_deg": 20.0,
+        "peak_az_deg": 19.75,
+        "hpbw_3db_deg": 7.75,
+        "max_carrier_sidelobe_db": -0.96,
+        "sidelobe_az_deg": -28.0
+      }
+    },
+    "arch_c_compact10_14v": {
+      "meta": {
+        "name": "Arch C2: 32-Ch Compact 10mm (32x TCT40-10T @ 14.0Vrms)",
+        "n_ch": 32,
+        "r_elem_m": 0.0038,
+        "spl_30cm_10v": 117.0,
+        "v_drive_rms": 14.0,
+        "min_pitch_mm": 10.5,
+        "size_mm": "62.5x62.5",
+        "fill_pct": 37.2
+      },
+      "westervelt": {
+        "audio": {
+          "1000Hz": {
+            "peak_spl_db": 80.33,
+            "peak_z_m": 0.3,
+            "spl_at_1m_db": 77.31,
+            "spl_at_1p5m_db": 75.56,
+            "spl_at_2m_db": 74.0,
+            "spl_at_3m_db": 71.63,
+            "audible_15deg_reject_db": 8.87,
+            "audible_max_sidelobe_ge15deg_db": -8.87
+          },
+          "2000Hz": {
+            "peak_spl_db": 90.64,
+            "peak_z_m": 0.3,
+            "spl_at_1m_db": 87.15,
+            "spl_at_1p5m_db": 85.24,
+            "spl_at_2m_db": 83.74,
+            "spl_at_3m_db": 81.34,
+            "audible_15deg_reject_db": 10.98,
+            "audible_max_sidelobe_ge15deg_db": -10.98
+          }
+        },
+        "dosimetry_40khz_cw_on_axis_db": {
+          "0.15m": 153.0,
+          "0.35m": 147.7,
+          "0.50m": 144.7,
+          "0.75m": 141.0,
+          "1.00m": 138.2,
+          "1.50m": 134.0,
+          "2.00m": 130.9,
+          "3.00m": 126.1
+        },
+        "dosimetry_40khz_cw_15deg_db": {
+          "0.15m": 137.7,
+          "0.35m": 128.4,
+          "0.50m": 124.8,
+          "0.75m": 120.8,
+          "1.00m": 117.9,
+          "1.50m": 113.7,
+          "2.00m": 110.5,
+          "3.00m": 105.7
+        }
+      },
+      "directivity_0deg": {
+        "steer_deg": 0.0,
+        "peak_az_deg": 0.0,
+        "hpbw_3db_deg": 7.5,
+        "max_carrier_sidelobe_db": -6.27,
+        "sidelobe_az_deg": -53.5
+      },
+      "directivity_20deg": {
+        "steer_deg": 20.0,
+        "peak_az_deg": 19.75,
+        "hpbw_3db_deg": 7.75,
+        "max_carrier_sidelobe_db": -0.96,
+        "sidelobe_az_deg": -28.0
+      }
+    }
+  },
+  "solid_piston_ref": {
+    "audio": {
+      "1000Hz": {
+        "peak_spl_db": 69.27,
+        "peak_z_m": 0.75,
+        "spl_at_1m_db": 68.88,
+        "spl_at_1p5m_db": 67.66,
+        "spl_at_2m_db": 66.37,
+        "spl_at_3m_db": 64.28,
+        "audible_15deg_reject_db": 12.47,
+        "audible_max_sidelobe_ge15deg_db": -12.47
+      },
+      "2000Hz": {
+        "peak_spl_db": 79.83,
+        "peak_z_m": 0.75,
+        "spl_at_1m_db": 79.49,
+        "spl_at_1p5m_db": 78.3,
+        "spl_at_2m_db": 77.01,
+        "spl_at_3m_db": 74.81,
+        "audible_15deg_reject_db": 15.33,
+        "audible_max_sidelobe_ge15deg_db": -15.33
+      }
+    },
+    "dosimetry_40khz_cw_on_axis_db": {},
+    "dosimetry_40khz_cw_15deg_db": {}
+  },
+  "bvd_modulation_imd": {
+    "Rm_510ohm": {
+      "q_m": 35.3,
+      "mech_bw_3db_hz": 1133.0,
+      "eq_fz_hz": 567.0,
+      "eq_fp_hz": 1790.0,
+      "tuned_fc_eq_fs": {
+        "pure_am": {
+          "thd_1khz_pct": 32.03,
+          "imd_2tone_pct": 21.07,
+          "f2_vs_f1_tilt_db": 8.9,
+          "lvl_vs_am_db": 0.0
+        },
+        "srt": {
+          "thd_1khz_pct": 15.63,
+          "imd_2tone_pct": 13.05,
+          "f2_vs_f1_tilt_db": 8.86,
+          "lvl_vs_am_db": -1.55
+        },
+        "ssb": {
+          "thd_1khz_pct": 0.0,
+          "imd_2tone_pct": 5.06,
+          "f2_vs_f1_tilt_db": 9.03,
+          "lvl_vs_am_db": -0.28
+        },
+        "leadlag_bvd_srt": {
+          "thd_1khz_pct": 6.91,
+          "imd_2tone_pct": 6.97,
+          "f2_vs_f1_tilt_db": 12.5,
+          "lvl_vs_am_db": 0.4
+        }
+      },
+      "detuned_plus150hz": {
+        "pure_am": {
+          "thd_1khz_pct": 33.71,
+          "imd_2tone_pct": 22.36,
+          "f2_vs_f1_tilt_db": 8.76,
+          "lvl_vs_am_db": 0.0
+        },
+        "srt": {
+          "thd_1khz_pct": 15.02,
+          "imd_2tone_pct": 12.7,
+          "f2_vs_f1_tilt_db": 8.72,
+          "lvl_vs_am_db": -1.56
+        },
+        "ssb": {
+          "thd_1khz_pct": 0.0,
+          "imd_2tone_pct": 5.92,
+          "f2_vs_f1_tilt_db": 8.59,
+          "lvl_vs_am_db": 0.79
+        },
+        "leadlag_bvd_srt": {
+          "thd_1khz_pct": 7.55,
+          "imd_2tone_pct": 7.09,
+          "f2_vs_f1_tilt_db": 12.35,
+          "lvl_vs_am_db": 0.4
+        }
+      }
+    },
+    "Rm_1200ohm": {
+      "q_m": 15.0,
+      "mech_bw_3db_hz": 2666.0,
+      "eq_fz_hz": 1333.0,
+      "eq_fp_hz": 4212.0,
+      "tuned_fc_eq_fs": {
+        "pure_am": {
+          "thd_1khz_pct": 51.99,
+          "imd_2tone_pct": 33.71,
+          "f2_vs_f1_tilt_db": 11.54,
+          "lvl_vs_am_db": 0.0
+        },
+        "srt": {
+          "thd_1khz_pct": 9.34,
+          "imd_2tone_pct": 8.73,
+          "f2_vs_f1_tilt_db": 11.49,
+          "lvl_vs_am_db": -1.61
+        },
+        "ssb": {
+          "thd_1khz_pct": 0.0,
+          "imd_2tone_pct": 7.67,
+          "f2_vs_f1_tilt_db": 11.66,
+          "lvl_vs_am_db": -0.33
+        },
+        "leadlag_bvd_srt": {
+          "thd_1khz_pct": 2.08,
+          "imd_2tone_pct": 2.62,
+          "f2_vs_f1_tilt_db": 14.36,
+          "lvl_vs_am_db": -0.74
+        }
+      },
+      "detuned_plus150hz": {
+        "pure_am": {
+          "thd_1khz_pct": 52.26,
+          "imd_2tone_pct": 33.9,
+          "f2_vs_f1_tilt_db": 11.58,
+          "lvl_vs_am_db": 0.0
+        },
+        "srt": {
+          "thd_1khz_pct": 9.09,
+          "imd_2tone_pct": 8.56,
+          "f2_vs_f1_tilt_db": 11.53,
+          "lvl_vs_am_db": -1.6
+        },
+        "ssb": {
+          "thd_1khz_pct": 0.0,
+          "imd_2tone_pct": 8.09,
+          "f2_vs_f1_tilt_db": 11.73,
+          "lvl_vs_am_db": 0.13
+        },
+        "leadlag_bvd_srt": {
+          "thd_1khz_pct": 2.03,
+          "imd_2tone_pct": 2.58,
+          "f2_vs_f1_tilt_db": 14.4,
+          "lvl_vs_am_db": -0.74
+        }
+      }
+    },
+    "Rm_2000ohm": {
+      "q_m": 9.0,
+      "mech_bw_3db_hz": 4443.0,
+      "eq_fz_hz": 2222.0,
+      "eq_fp_hz": 4500.0,
+      "tuned_fc_eq_fs": {
+        "pure_am": {
+          "thd_1khz_pct": 59.27,
+          "imd_2tone_pct": 39.48,
+          "f2_vs_f1_tilt_db": 13.17,
+          "lvl_vs_am_db": 0.0
+        },
+        "srt": {
+          "thd_1khz_pct": 5.32,
+          "imd_2tone_pct": 5.72,
+          "f2_vs_f1_tilt_db": 13.14,
+          "lvl_vs_am_db": -1.63
+        },
+        "ssb": {
+          "thd_1khz_pct": 0.0,
+          "imd_2tone_pct": 8.48,
+          "f2_vs_f1_tilt_db": 13.25,
+          "lvl_vs_am_db": -0.34
+        },
+        "leadlag_bvd_srt": {
+          "thd_1khz_pct": 1.87,
+          "imd_2tone_pct": 2.38,
+          "f2_vs_f1_tilt_db": 14.44,
+          "lvl_vs_am_db": -1.31
+        }
+      },
+      "detuned_plus150hz": {
+        "pure_am": {
+          "thd_1khz_pct": 59.33,
+          "imd_2tone_pct": 39.53,
+          "f2_vs_f1_tilt_db": 13.19,
+          "lvl_vs_am_db": 0.0
+        },
+        "srt": {
+          "thd_1khz_pct": 5.22,
+          "imd_2tone_pct": 5.63,
+          "f2_vs_f1_tilt_db": 13.16,
+          "lvl_vs_am_db": -1.63
+        },
+        "ssb": {
+          "thd_1khz_pct": 0.0,
+          "imd_2tone_pct": 8.68,
+          "f2_vs_f1_tilt_db": 13.37,
+          "lvl_vs_am_db": -0.13
+        },
+        "leadlag_bvd_srt": {
+          "thd_1khz_pct": 1.78,
+          "imd_2tone_pct": 2.3,
+          "f2_vs_f1_tilt_db": 14.46,
+          "lvl_vs_am_db": -1.32
+        }
+      }
+    }
+  },
+  "bme680_thermal_bias": {
+    "isolated_1hz_0p5C": {
+      "temp_bias_c": 0.5,
+      "squint_deg": 0.018,
+      "aperture_phase_err_deg": 1.7
+    },
+    "onboard_hot_5C": {
+      "temp_bias_c": 5.0,
+      "squint_deg": 0.174,
+      "aperture_phase_err_deg": 17.1
+    },
+    "onboard_hot_10C": {
+      "temp_bias_c": 10.0,
+      "squint_deg": 0.344,
+      "aperture_phase_err_deg": 33.7
+    },
+    "uncomp_22C_to_40C": {
+      "temp_bias_c": 18.0,
+      "squint_deg": 0.607,
+      "aperture_phase_err_deg": 59.5
+    }
+  }
+}

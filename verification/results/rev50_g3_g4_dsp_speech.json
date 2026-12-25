@@ -1,0 +1,160 @@
+{
+  "gate": "Rev 5.0 Gates G3 & G4 -- C99 DSP Firmware, Speech Fidelity & Fuzz Audit",
+  "g4_c99_build_and_fuzz": {
+    "compiled": true,
+    "compiler": "gcc (gcc.EXE)",
+    "sanitizers": "strict-C99 (no host ASan)",
+    "fuzz_stdout": [
+      "FUZZ_OK",
+      "BEAM_A 20.00 343.764 0 334 1337 1009 1014 1355 697 1366",
+      "BEAM_B 8.00 343.764 0 696 1401 1935 470 1004 1708 405"
+    ],
+    "max_c_vs_py_parity_err": 2.8e-06,
+    "beam_sign_and_clamp_verified": true,
+    "g4_pass": true
+  },
+  "g3_linearity_c99_chain": {
+    "510": {
+      "tuned_thd_pct": 4.69,
+      "tuned_imd_pct": 4.94,
+      "detuned150_thd_pct": 5.21,
+      "detuned150_imd_pct": 5.05,
+      "vbus_min_v": 2.59
+    },
+    "1200": {
+      "tuned_thd_pct": 1.84,
+      "tuned_imd_pct": 2.28,
+      "detuned150_thd_pct": 1.8,
+      "detuned150_imd_pct": 2.26,
+      "vbus_min_v": 3.07
+    },
+    "2000": {
+      "tuned_thd_pct": 1.71,
+      "tuned_imd_pct": 2.11,
+      "detuned150_thd_pct": 1.62,
+      "detuned150_imd_pct": 2.03,
+      "vbus_min_v": 4.53
+    }
+  },
+  "g3_speech_multiformant_1200r": {
+    "rev5_c99_mean_r_env": 0.9952,
+    "raw_am_mean_r_env": 0.9767,
+    "bass_400hz_recovery_db": 7.59,
+    "rev5_bands": [
+      {
+        "fc_hz": 315.0,
+        "r_env": 0.9795,
+        "tilt_vs_1k_db": -15.83
+      },
+      {
+        "fc_hz": 400.0,
+        "r_env": 0.9866,
+        "tilt_vs_1k_db": -11.94
+      },
+      {
+        "fc_hz": 500.0,
+        "r_env": 0.9927,
+        "tilt_vs_1k_db": -7.77
+      },
+      {
+        "fc_hz": 630.0,
+        "r_env": 0.997,
+        "tilt_vs_1k_db": -4.85
+      },
+      {
+        "fc_hz": 800.0,
+        "r_env": 0.9988,
+        "tilt_vs_1k_db": -2.36
+      },
+      {
+        "fc_hz": 1000.0,
+        "r_env": 0.9955,
+        "tilt_vs_1k_db": 0.0
+      },
+      {
+        "fc_hz": 1250.0,
+        "r_env": 0.9997,
+        "tilt_vs_1k_db": 2.49
+      },
+      {
+        "fc_hz": 1600.0,
+        "r_env": 0.9989,
+        "tilt_vs_1k_db": 5.02
+      },
+      {
+        "fc_hz": 2000.0,
+        "r_env": 0.9984,
+        "tilt_vs_1k_db": 7.09
+      },
+      {
+        "fc_hz": 2500.0,
+        "r_env": 0.9996,
+        "tilt_vs_1k_db": 8.62
+      },
+      {
+        "fc_hz": 3150.0,
+        "r_env": 1.0,
+        "tilt_vs_1k_db": 9.67
+      }
+    ],
+    "raw_am_bands": [
+      {
+        "fc_hz": 315.0,
+        "r_env": 0.9874,
+        "tilt_vs_1k_db": -22.79
+      },
+      {
+        "fc_hz": 400.0,
+        "r_env": 0.988,
+        "tilt_vs_1k_db": -19.53
+      },
+      {
+        "fc_hz": 500.0,
+        "r_env": 0.9915,
+        "tilt_vs_1k_db": -15.14
+      },
+      {
+        "fc_hz": 630.0,
+        "r_env": 0.995,
+        "tilt_vs_1k_db": -11.71
+      },
+      {
+        "fc_hz": 800.0,
+        "r_env": 0.9599,
+        "tilt_vs_1k_db": -7.49
+      },
+      {
+        "fc_hz": 1000.0,
+        "r_env": 0.843,
+        "tilt_vs_1k_db": 0.0
+      },
+      {
+        "fc_hz": 1250.0,
+        "r_env": 0.995,
+        "tilt_vs_1k_db": -1.22
+      },
+      {
+        "fc_hz": 1600.0,
+        "r_env": 0.993,
+        "tilt_vs_1k_db": 1.59
+      },
+      {
+        "fc_hz": 2000.0,
+        "r_env": 0.994,
+        "tilt_vs_1k_db": 4.36
+      },
+      {
+        "fc_hz": 2500.0,
+        "r_env": 0.9988,
+        "tilt_vs_1k_db": 6.1
+      },
+      {
+        "fc_hz": 3150.0,
+        "r_env": 0.9978,
+        "tilt_vs_1k_db": 8.49
+      }
+    ]
+  },
+  "g3_pass": true,
+  "overall_pass": true
+}

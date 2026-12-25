@@ -1,0 +1,39 @@
+{
+  "pcb_file": "phonic_aegis_v4_2.kicad_pcb",
+  "drc_v42": {
+    "violations": 0,
+    "unconnected": 0,
+    "footprint_errors": 0
+  },
+  "edge_cuts_moat_mm": {
+    "x1": 124.0,
+    "y1": 119.0,
+    "x2": 164.0,
+    "y2": 121.0,
+    "width_mm": 40.0,
+    "height_mm": 2.0
+  },
+  "copper_diff": {
+    "removed_segments": 220,
+    "added_segments": 270,
+    "kept_segments": 384
+  },
+  "silicon_audit_v42": {
+    "status": "PASS",
+    "fatal_count": 0,
+    "warning_count": 0
+  },
+  "parasitics_v42": {
+    "min_tx_afe_clearance_mm": 15.443,
+    "cross_layer_overlaps": 0,
+    "bcu_slot_ratio_pct": 18.4
+  },
+  "physical_acoustics_v42": {
+    "boresight_0deg_peak_deg": 0.0,
+    "boresight_0deg_spl_db": 144.71,
+    "boresight_0deg_psll_db": -6.21,
+    "steer_14deg_peak_deg": 14.0,
+    "steer_14deg_spl_db": 143.39,
+    "steer_14deg_psll_db": -0.93
+  }
+}
