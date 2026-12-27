@@ -25,3 +25,15 @@ Thumbs.db
 06_kicad_hex37_hardware/04_pcb_layout/_probe.*
 06_kicad_hex37_hardware/04_pcb_layout/_npth_test.*
 06_kicad_hex37_hardware/04_pcb_layout/hex37_carrier_routed.*
+
+# --- STAGE 07 DIGITAL TWIN & KICAD BACKUPS ---
+*.bak
+*.kicad_prl
+.venv/
+06_kicad_hex37_hardware/04_pcb_layout/3d_models/
+06_kicad_hex37_hardware/08_digital_twin/
+07_hex37_digital_twin_video/01_cad_export/*.glb
+07_hex37_digital_twin_video/02_spice_drive/*.txt
+07_hex37_digital_twin_video/03_acoustic_fields/
+07_hex37_digital_twin_video/04_blender_assets/
+07_hex37_digital_twin_video/05_final_video/

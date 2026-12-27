@@ -1,0 +1,44 @@
+* Phonic Aegis v5.2-Hex37 — Real TC4427 BTL + MA40S4S BVD Drive & Async hw_safe_n Kill
+.include "../../03_tier2_cosim_rtl_spice/tc4427_ma40s4s_bvd.inc"
+
+V_sup vdd_src 0 DC 12.0
+R_pdn vdd_src vdd_n1 0.015
+L_pdn vdd_n1 vdd_loc 8n
+C_dec vdd_loc 0 100n
+
+* Async hw_safe_n: HIGH for 0..354 us, drops in 12 ns mid-pulse during active pwm_p
+V_safe hw_safe_n 0 PWL(0 3.3  354.0u 3.3  354.012u 0.0  650u 0.0)
+
+* Raw 40 kHz 3-level BTL PWM (T = 25 us, D = 833/1250 -> 8.33 us pulse, H3 null)
+V_p_raw pwm_p_raw 0 PULSE(0 3.3 0u 5n 5n 8.33u 25u)
+V_n_raw pwm_n_raw 0 PULSE(0 3.3 12.5u 5n 5n 8.33u 25u)
+
+* Async FPGA hardware AND gate (zero clock dependency)
+B_gp pwm_p 0 V = v(pwm_p_raw) * u(v(hw_safe_n) - 1.65)
+B_gn pwm_n 0 V = v(pwm_n_raw) * u(v(hw_safe_n) - 1.65)
+
+X_drv pwm_p pwm_n out_p out_n vdd_loc 0 TC4427_BTL
+X_pzo out_p out_n MA40S4S_BVD
+
+.tran 50n 650u 0 50n
+.control
+  set noaskquit
+  set wr_singlescale
+  set wr_vecnames
+  run
+  let v_btl = v(out_p) - v(out_n)
+  let i_mot = i(v.x_pzo.v_msense)
+  let p_sup = -v(vdd_src) * i(v_sup)
+  meas tran v_btl_rms rms v_btl from=300u to=350u
+  meas tran i_mot_rms rms i_mot from=300u to=350u
+  meas tran p_sup_avg avg p_sup from=300u to=350u
+  meas tran vdd_min   min v(vdd_loc) from=300u to=350u
+  meas tran vdd_max   max v(vdd_loc) from=300u to=350u
+  let p_acoustic  = i_mot_rms * i_mot_rms * 1000
+  let p_sw_driver = p_sup_avg - p_acoustic
+  echo "=== STAGE2_HEX37_SPICE_OK ==="
+  print v_btl_rms i_mot_rms p_acoustic p_sw_driver p_sup_avg vdd_min vdd_max
+  wrdata hex37_spice_transient.txt v(hw_safe_n) v_btl i_mot v(vdd_loc)
+  quit
+.endc
+.end

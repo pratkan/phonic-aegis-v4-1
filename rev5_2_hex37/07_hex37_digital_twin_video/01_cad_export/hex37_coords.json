@@ -1,0 +1,442 @@
+{
+  "architecture": "v5.2-Hex37",
+  "stack_gap_mm": 14.5,
+  "board_center_kicad_mm": [
+    100.0,
+    100.0
+  ],
+  "transducer_count": 37,
+  "pitch_min_mm": 10.1999,
+  "pitch_max_mm": 10.2,
+  "transducers": [
+    {
+      "ref": "LS1",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 69.4,
+      "y_mm": 100.0,
+      "rot_deg": 0.0,
+      "dx_mm": -30.6,
+      "dy_mm": -0.0,
+      "hann_weight": 0.25
+    },
+    {
+      "ref": "LS2",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 74.5,
+      "y_mm": 91.1665,
+      "rot_deg": 0.0,
+      "dx_mm": -25.5,
+      "dy_mm": 8.8335,
+      "hann_weight": 0.275509
+    },
+    {
+      "ref": "LS3",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 79.6,
+      "y_mm": 82.3331,
+      "rot_deg": 0.0,
+      "dx_mm": -20.4,
+      "dy_mm": 17.6669,
+      "hann_weight": 0.275509
+    },
+    {
+      "ref": "LS4",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 84.7,
+      "y_mm": 73.4996,
+      "rot_deg": 0.0,
+      "dx_mm": -15.3,
+      "dy_mm": 26.5004,
+      "hann_weight": 0.25
+    },
+    {
+      "ref": "LS5",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 74.5,
+      "y_mm": 108.8335,
+      "rot_deg": 0.0,
+      "dx_mm": -25.5,
+      "dy_mm": -8.8335,
+      "hann_weight": 0.275509
+    },
+    {
+      "ref": "LS6",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 79.6,
+      "y_mm": 100.0,
+      "rot_deg": 0.0,
+      "dx_mm": -20.4,
+      "dy_mm": -0.0,
+      "hann_weight": 0.4375
+    },
+    {
+      "ref": "LS7",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 84.7,
+      "y_mm": 91.1665,
+      "rot_deg": 0.0,
+      "dx_mm": -15.3,
+      "dy_mm": 8.8335,
+      "hann_weight": 0.534768
+    },
+    {
+      "ref": "LS8",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 89.8,
+      "y_mm": 82.3331,
+      "rot_deg": 0.0,
+      "dx_mm": -10.2,
+      "dy_mm": 17.6669,
+      "hann_weight": 0.437501
+    },
+    {
+      "ref": "LS9",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 94.9,
+      "y_mm": 73.4996,
+      "rot_deg": 0.0,
+      "dx_mm": -5.1,
+      "dy_mm": 26.5004,
+      "hann_weight": 0.275509
+    },
+    {
+      "ref": "LS10",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 79.6,
+      "y_mm": 117.6669,
+      "rot_deg": 0.0,
+      "dx_mm": -20.4,
+      "dy_mm": -17.6669,
+      "hann_weight": 0.275509
+    },
+    {
+      "ref": "LS11",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 84.7,
+      "y_mm": 108.8335,
+      "rot_deg": 0.0,
+      "dx_mm": -15.3,
+      "dy_mm": -8.8335,
+      "hann_weight": 0.534768
+    },
+    {
+      "ref": "LS12",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 89.8,
+      "y_mm": 100.0,
+      "rot_deg": 0.0,
+      "dx_mm": -10.2,
+      "dy_mm": -0.0,
+      "hann_weight": 0.8125
+    },
+    {
+      "ref": "LS13",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 94.9,
+      "y_mm": 91.1665,
+      "rot_deg": 0.0,
+      "dx_mm": -5.1,
+      "dy_mm": 8.8335,
+      "hann_weight": 0.812499
+    },
+    {
+      "ref": "LS14",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 100.0,
+      "y_mm": 82.3331,
+      "rot_deg": 0.0,
+      "dx_mm": 0.0,
+      "dy_mm": 17.6669,
+      "hann_weight": 0.534769
+    },
+    {
+      "ref": "LS15",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 105.1,
+      "y_mm": 73.4996,
+      "rot_deg": 0.0,
+      "dx_mm": 5.1,
+      "dy_mm": 26.5004,
+      "hann_weight": 0.275509
+    },
+    {
+      "ref": "LS16",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 84.7,
+      "y_mm": 126.5004,
+      "rot_deg": 0.0,
+      "dx_mm": -15.3,
+      "dy_mm": -26.5004,
+      "hann_weight": 0.25
+    },
+    {
+      "ref": "LS17",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 89.8,
+      "y_mm": 117.6669,
+      "rot_deg": 0.0,
+      "dx_mm": -10.2,
+      "dy_mm": -17.6669,
+      "hann_weight": 0.437501
+    },
+    {
+      "ref": "LS18",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 94.9,
+      "y_mm": 108.8335,
+      "rot_deg": 0.0,
+      "dx_mm": -5.1,
+      "dy_mm": -8.8335,
+      "hann_weight": 0.812499
+    },
+    {
+      "ref": "LS19",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 100.0,
+      "y_mm": 100.0,
+      "rot_deg": 0.0,
+      "dx_mm": 0.0,
+      "dy_mm": -0.0,
+      "hann_weight": 1.0
+    },
+    {
+      "ref": "LS20",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 105.1,
+      "y_mm": 91.1665,
+      "rot_deg": 0.0,
+      "dx_mm": 5.1,
+      "dy_mm": 8.8335,
+      "hann_weight": 0.812499
+    },
+    {
+      "ref": "LS21",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 110.2,
+      "y_mm": 82.3331,
+      "rot_deg": 0.0,
+      "dx_mm": 10.2,
+      "dy_mm": 17.6669,
+      "hann_weight": 0.437501
+    },
+    {
+      "ref": "LS22",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 115.3,
+      "y_mm": 73.4996,
+      "rot_deg": 0.0,
+      "dx_mm": 15.3,
+      "dy_mm": 26.5004,
+      "hann_weight": 0.25
+    },
+    {
+      "ref": "LS23",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 94.9,
+      "y_mm": 126.5004,
+      "rot_deg": 0.0,
+      "dx_mm": -5.1,
+      "dy_mm": -26.5004,
+      "hann_weight": 0.275509
+    },
+    {
+      "ref": "LS24",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 100.0,
+      "y_mm": 117.6669,
+      "rot_deg": 0.0,
+      "dx_mm": 0.0,
+      "dy_mm": -17.6669,
+      "hann_weight": 0.534769
+    },
+    {
+      "ref": "LS25",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 105.1,
+      "y_mm": 108.8335,
+      "rot_deg": 0.0,
+      "dx_mm": 5.1,
+      "dy_mm": -8.8335,
+      "hann_weight": 0.812499
+    },
+    {
+      "ref": "LS26",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 110.2,
+      "y_mm": 100.0,
+      "rot_deg": 0.0,
+      "dx_mm": 10.2,
+      "dy_mm": -0.0,
+      "hann_weight": 0.8125
+    },
+    {
+      "ref": "LS27",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 115.3,
+      "y_mm": 91.1665,
+      "rot_deg": 0.0,
+      "dx_mm": 15.3,
+      "dy_mm": 8.8335,
+      "hann_weight": 0.534768
+    },
+    {
+      "ref": "LS28",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 120.4,
+      "y_mm": 82.3331,
+      "rot_deg": 0.0,
+      "dx_mm": 20.4,
+      "dy_mm": 17.6669,
+      "hann_weight": 0.275509
+    },
+    {
+      "ref": "LS29",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 105.1,
+      "y_mm": 126.5004,
+      "rot_deg": 0.0,
+      "dx_mm": 5.1,
+      "dy_mm": -26.5004,
+      "hann_weight": 0.275509
+    },
+    {
+      "ref": "LS30",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 110.2,
+      "y_mm": 117.6669,
+      "rot_deg": 0.0,
+      "dx_mm": 10.2,
+      "dy_mm": -17.6669,
+      "hann_weight": 0.437501
+    },
+    {
+      "ref": "LS31",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 115.3,
+      "y_mm": 108.8335,
+      "rot_deg": 0.0,
+      "dx_mm": 15.3,
+      "dy_mm": -8.8335,
+      "hann_weight": 0.534768
+    },
+    {
+      "ref": "LS32",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 120.4,
+      "y_mm": 100.0,
+      "rot_deg": 0.0,
+      "dx_mm": 20.4,
+      "dy_mm": -0.0,
+      "hann_weight": 0.4375
+    },
+    {
+      "ref": "LS33",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 125.5,
+      "y_mm": 91.1665,
+      "rot_deg": 0.0,
+      "dx_mm": 25.5,
+      "dy_mm": 8.8335,
+      "hann_weight": 0.275509
+    },
+    {
+      "ref": "LS34",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 115.3,
+      "y_mm": 126.5004,
+      "rot_deg": 0.0,
+      "dx_mm": 15.3,
+      "dy_mm": -26.5004,
+      "hann_weight": 0.25
+    },
+    {
+      "ref": "LS35",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 120.4,
+      "y_mm": 117.6669,
+      "rot_deg": 0.0,
+      "dx_mm": 20.4,
+      "dy_mm": -17.6669,
+      "hann_weight": 0.275509
+    },
+    {
+      "ref": "LS36",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 125.5,
+      "y_mm": 108.8335,
+      "rot_deg": 0.0,
+      "dx_mm": 25.5,
+      "dy_mm": -8.8335,
+      "hann_weight": 0.275509
+    },
+    {
+      "ref": "LS37",
+      "value": "MA40S4S",
+      "layer": "F.Cu",
+      "x_mm": 130.6,
+      "y_mm": 100.0,
+      "rot_deg": 0.0,
+      "dx_mm": 30.6,
+      "dy_mm": -0.0,
+      "hann_weight": 0.25
+    }
+  ],
+  "mounting_holes": [
+    {
+      "ref": "H1",
+      "dx_mm": -27.9,
+      "dy_mm": 27.9
+    },
+    {
+      "ref": "H3",
+      "dx_mm": -27.9,
+      "dy_mm": -27.9
+    },
+    {
+      "ref": "H4",
+      "dx_mm": 27.9,
+      "dy_mm": -27.9
+    },
+    {
+      "ref": "H2",
+      "dx_mm": 27.9,
+      "dy_mm": 27.9
+    }
+  ]
+}
