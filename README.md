@@ -102,7 +102,7 @@ docker run --rm -e HOME=/tmp --user "$(id -u):$(id -g)" -v "$PWD:/work" -w /work
 
 ## Interactive Digital Twin (Rev 5.2 Hex-37)
 
-* **Live Interactive Twin (Web):** [**Open Hex-37 Digital Twin**](https://pratkan.github.io/phonic-aegis-v4-1/rev5_2_hex37/06_kicad_hex37_hardware/08_digital_twin/hex37_digital_twin_viewer.html)  
+* **Live Interactive Twin (Web):** [**Open Hex-37 Digital Twin**](https://pratkan.github.io/phonic-aegis-v4-1/hex37_digital_twin_viewer.html)  
   *(Source HTML file: [`hex37_digital_twin_viewer.html`](rev5_2_hex37/06_kicad_hex37_hardware/08_digital_twin/hex37_digital_twin_viewer.html))*
 * **4-Panel Proof Figure:** [`hex37_digital_twin_v5_2.png`](rev5_2_hex37/06_kicad_hex37_hardware/08_digital_twin/hex37_digital_twin_v5_2.png)
 * **Verification JSON:** [`hex37_digital_twin_results.json`](rev5_2_hex37/06_kicad_hex37_hardware/08_digital_twin/hex37_digital_twin_results.json)
