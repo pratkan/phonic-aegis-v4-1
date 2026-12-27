@@ -1,0 +1,109 @@
+{
+  "hardware_rev": "Rev 5.2 Hex-37 Frozen (v5.2-hex37-fab-freeze)",
+  "geometry_source": "CSV:hex37_geometry.csv",
+  "n_elements": 37,
+  "pitch_mm": 10.2,
+  "pcb_diameter_mm": 90.2,
+  "electrical": {
+    "v_bus_v": 12.0,
+    "duty_she": 0.6664,
+    "v1_rms_v": 9.354,
+    "h3_suppression_dbc": -66.31,
+    "p_cap_per_ch_mw": 29.38,
+    "p_avg_per_ch_mw": 116.9,
+    "array_avg_power_w": 4.32,
+    "thermal_flux_mw_cm2": 67.7
+  },
+  "beam_matrix": {
+    "Uniform_0deg": {
+      "hpbw_deg": 7.8,
+      "peak_sll_gl_db": -16.81,
+      "gl_theta_deg": 70.1,
+      "gl_phi_deg": -90.0,
+      "spl_40k_1m_db": 140.33
+    },
+    "Uniform_15deg": {
+      "hpbw_deg": 7.9,
+      "peak_sll_gl_db": -7.81,
+      "gl_theta_deg": 48.2,
+      "gl_phi_deg": -139.9,
+      "spl_40k_1m_db": 140.33
+    },
+    "Uniform_30deg": {
+      "hpbw_deg": 8.8,
+      "peak_sll_gl_db": -1.66,
+      "gl_theta_deg": 36.0,
+      "gl_phi_deg": 125.3,
+      "spl_40k_1m_db": 140.33
+    },
+    "Hann_0deg": {
+      "hpbw_deg": 9.0,
+      "peak_sll_gl_db": -16.42,
+      "gl_theta_deg": 68.4,
+      "gl_phi_deg": -90.0,
+      "spl_40k_1m_db": 133.32
+    },
+    "Hann_15deg": {
+      "hpbw_deg": 9.3,
+      "peak_sll_gl_db": -7.7,
+      "gl_theta_deg": 47.6,
+      "gl_phi_deg": -140.5,
+      "spl_40k_1m_db": 133.32
+    },
+    "Hann_30deg": {
+      "hpbw_deg": 10.3,
+      "peak_sll_gl_db": -1.64,
+      "gl_theta_deg": 35.5,
+      "gl_phi_deg": 125.9,
+      "spl_40k_1m_db": 133.32
+    }
+  },
+  "ring_ladder_broke_maker": [
+    {
+      "max_ring": 0,
+      "n_elements": 1,
+      "hpbw_deg": 56.6,
+      "peak_sll_db": -0.86,
+      "carrier_spl_1m_db": 109.0,
+      "berktay_audio_rel_db": -62.7,
+      "est_total_power_w": 1.27,
+      "est_build_inr": 1800
+    },
+    {
+      "max_ring": 1,
+      "n_elements": 7,
+      "hpbw_deg": 18.0,
+      "peak_sll_db": -9.3,
+      "carrier_spl_1m_db": 125.9,
+      "berktay_audio_rel_db": -28.9,
+      "est_total_power_w": 1.97,
+      "est_build_inr": 5200
+    },
+    {
+      "max_ring": 2,
+      "n_elements": 19,
+      "hpbw_deg": 10.8,
+      "peak_sll_db": -15.81,
+      "carrier_spl_1m_db": 134.5,
+      "berktay_audio_rel_db": -11.6,
+      "est_total_power_w": 3.37,
+      "est_build_inr": 9800
+    },
+    {
+      "max_ring": 3,
+      "n_elements": 37,
+      "hpbw_deg": 7.8,
+      "peak_sll_db": -16.81,
+      "carrier_spl_1m_db": 140.3,
+      "berktay_audio_rel_db": 0.0,
+      "est_total_power_w": 5.47,
+      "est_build_inr": 19166
+    }
+  ],
+  "bme680_drift_20c_to_40c_at_30deg": {
+    "c_20c_50rh": 344.04,
+    "c_40c_80rh": 356.53,
+    "uncompensated_beam_deg": 31.21,
+    "pointing_error_saved_deg": 1.21
+  }
+}

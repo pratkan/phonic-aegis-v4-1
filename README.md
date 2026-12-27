@@ -99,3 +99,21 @@ docker run --rm -e HOME=/tmp --user "$(id -u):$(id -g)" -v "$PWD:/work" -w /work
   python3 verification/build_release_portal.py
 "
 ```
+
+## Interactive Digital Twin (Rev 5.2 Hex-37)
+
+* **Live Browser Twin (Offline HTML):** [`hex37_digital_twin_viewer.html`](rev5_2_hex37/06_kicad_hex37_hardware/08_digital_twin/hex37_digital_twin_viewer.html)  
+  *(GitHub Pages URL once Pages is enabled: `https://pratkan.github.io/phonic-aegis-v4-1/rev5_2_hex37/06_kicad_hex37_hardware/08_digital_twin/hex37_digital_twin_viewer.html`)*
+* **4-Panel Proof Figure:** [`hex37_digital_twin_v5_2.png`](rev5_2_hex37/06_kicad_hex37_hardware/08_digital_twin/hex37_digital_twin_v5_2.png)
+* **Verification JSON:** [`hex37_digital_twin_results.json`](rev5_2_hex37/06_kicad_hex37_hardware/08_digital_twin/hex37_digital_twin_results.json)
+
+## Evolution & Progress Across Variations
+
+| Variation | Core Architecture | Array / Transducers | Drive & Timing | Status / Key Metrics |
+| :--- | :--- | :--- | :--- | :--- |
+| **v1 (`MHABP-2026-X8`)** | Classic ESP32, 16 LEDC ch | 64× `TCT40-16T` | 8× `TC4427`, `TIP120` analog modulator | Archived baseline concept |
+| **v2.0** | Classic ESP32 dual-core RTOS | 64× `TCT40-16T` | Software-defined PWAM (removed `TIP120`) | Target BOM `< INR 3,500` |
+| **v4.1** *(Baseline PCB)* | ESP32-S3 + 8-ch Sparse Golomb | 32× `TCT40-16T` (16.5 mm pitch) | 4× `TC4427EPA` + `1.65 mH` toroids (48 Vrms) | 0-DRC KiCad 9.0 PCB; strong piezo AFE (`333.3 µs` Q15), failed SOA/grating lobes (`±31°`) |
+| **v5.0** *(Audit/Kill)* | Monolithic 2-board concept | 32× `TCT40-16T` + `EE16 N87` | 12 V LC + RCD clamp | **Failed CI (5/6 gates red):** 177 ERC warnings, 178 parity conflicts, 19 unannotated BOM refs |
+| **Rev 5.1 v4 (`D-Hex91`)** | Lattice `LFE5U-45F-6BG381C` FPGA | 91× `MA40S4S` (10.5 mm pitch) | 3-level BTL, `100 MHz` (`0.144°/LSB`), `D=833/1250` | **RTL Locked:** Timing closed @ `105.31 MHz` (`+0.50 ns` slack), `hw_safe_n` `11.714 ns` kill |
+| **Rev 5.2 (`Hex-37`)** *(Fab Freeze)* | Split-Brain: ESP32-S3 + Colorlight i9 SOM | 37× `MA40S4S` (10.2 mm pitch, 90.2 mm 4L PCB) | 37× `TC4427AEOA713` 12 V 3-level BTL (`H3 = -66.3 dBc`) | **RELEASED (`v5.2-hex37-fab-freeze`):** Gates 1–7 PASS, 0 strict KiCad 9.0 DRC, 290/290 BOM (`INR 19,166`), 24/24 SHA-256 sealed |
