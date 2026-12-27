@@ -22,6 +22,14 @@
 | [Schematic PDF](docs/assets/hex37_emitter_schematic.pdf) · [PCB Layout PDF](docs/assets/hex37_emitter_layout.pdf) · [KiCad PCB](rev5_2_hex37/06_kicad_hex37_hardware/04_pcb_layout/hex37_emitter.kicad_pcb) | [Schematic PDF](docs/assets/hex37_carrier_schematic.pdf) · [PCB Layout PDF](docs/assets/hex37_carrier_layout.pdf) · [KiCad PCB](rev5_2_hex37/06_kicad_hex37_hardware/04_pcb_layout/hex37_carrier.kicad_pcb) |
 
 <!-- REV52_HERO_END -->
+
+<!-- REV52_DOSSIER_START -->
+### Stage 09 — Unified Technical Dossier & Verification Seal (`v5.2-hex37-dossier-v2`)
+
+* **Unified Architecture & Multi-Physics Report (Stages 00–08):** [`PHONIC_AEGIS_V5_2_UNIFIED_DOSSIER.md`](rev5_2_hex37/09_unified_dossier/PHONIC_AEGIS_V5_2_UNIFIED_DOSSIER.md)
+* **Cryptographic Manifest (82/82 Artifacts + Stage 09 Seal):** [`SHA256_MANIFEST_DOSSIER.txt`](rev5_2_hex37/09_unified_dossier/SHA256_MANIFEST_DOSSIER.txt)
+* **Sealed Release Tag:** [`v5.2-hex37-dossier-v2`](https://github.com/pratkan/phonic-aegis-v4-1/tree/v5.2-hex37-dossier-v2) · Covers RTL silicon timing, NSGA-II physics, Verilator–ngspice co-sim, Bio-AFE stability, 4-layer KiCad 9.0 fab freeze, 3D k-Wave/OptiX twin, and Board B ESP32-S3 C-to-RTL co-sim (7/7 PASS).
+<!-- REV52_DOSSIER_END -->
 # Phonic Aegis v4.1
 
 [![Hardware CI/CD](https://github.com/pratkan/phonic-aegis-v4-1/actions/workflows/hardware-ci.yml/badge.svg)](https://github.com/pratkan/phonic-aegis-v4-1/actions/workflows/hardware-ci.yml)
