@@ -1,3 +1,27 @@
+<!-- REV52_HERO_START -->
+## Rev 5.2 (`Hex-37`) — Featured Hardware & Live Digital Twin
+
+* **Live Interactive Digital Twin + Schematic/PCB Viewer:** [**Open Hex-37 Digital Twin**](https://pratkan.github.io/phonic-aegis-v4-1/hex37_digital_twin_viewer.html)
+* **Hardware Spec:** Dual 4-layer circular PCBs (`90.0 mm` nominal dia / `45.0 mm` centerline radius, `0.15 mm` Edge.Cuts stroke), 37× `MA40S4S` @ `10.2 mm` hex pitch, 0 strict KiCad 9.0 DRC.
+
+![Rev 5.2 Hex-37 Digital Twin Verification](docs/assets/hex37_digital_twin_v5_2.png)
+
+### 3D Rendered Boards
+| Board A — Emitter (Top 3D) | Board A — Emitter (Bottom 3D) |
+| :---: | :---: |
+| ![Board A — Emitter (Top 3D)](docs/assets/hex37_emitter_3d_top.png) | ![Board A — Emitter (Bottom 3D)](docs/assets/hex37_emitter_3d_bottom.png) |
+
+| Board B — Carrier (Top 3D) | Board B — Carrier (Bottom 3D) |
+| :---: | :---: |
+| ![Board B — Carrier (Top 3D)](docs/assets/hex37_carrier_3d_top.png) | ![Board B — Carrier (Bottom 3D)](docs/assets/hex37_carrier_3d_bottom.png) |
+
+### Assembly Previews & CAD Files
+| Board A — Emitter Array (`hex37_emitter`) | Board B — Carrier (`hex37_carrier`) |
+| :---: | :---: |
+| ![Board A Emitter Assembly](docs/assets/board_a_emitter_assembly_preview.svg) | ![Board B Carrier Assembly](docs/assets/board_b_carrier_assembly_preview.svg) |
+| [Schematic PDF](docs/assets/hex37_emitter_schematic.pdf) · [PCB Layout PDF](docs/assets/hex37_emitter_layout.pdf) · [KiCad PCB](rev5_2_hex37/06_kicad_hex37_hardware/04_pcb_layout/hex37_emitter.kicad_pcb) | [Schematic PDF](docs/assets/hex37_carrier_schematic.pdf) · [PCB Layout PDF](docs/assets/hex37_carrier_layout.pdf) · [KiCad PCB](rev5_2_hex37/06_kicad_hex37_hardware/04_pcb_layout/hex37_carrier.kicad_pcb) |
+
+<!-- REV52_HERO_END -->
 # Phonic Aegis v4.1
 
 [![Hardware CI/CD](https://github.com/pratkan/phonic-aegis-v4-1/actions/workflows/hardware-ci.yml/badge.svg)](https://github.com/pratkan/phonic-aegis-v4-1/actions/workflows/hardware-ci.yml)

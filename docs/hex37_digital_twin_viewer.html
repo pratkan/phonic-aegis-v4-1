@@ -196,4 +196,56 @@ function update(){
 }
 ['steer','ring','win','temp','rh','vbus'].forEach(id => document.getElementById(id).addEventListener('input', update));
 update();
-</script></body></html>
+</script>
+
+
+<!-- REV52_SCHEM_PCB_VIEWER -->
+<section id="pcb-schem-viewer" style="margin:28px auto;max-width:1200px;padding:20px;background:#0f172a;border:1px solid #334155;border-radius:12px;color:#e2e8f0;font-family:system-ui,-apple-system,sans-serif;">
+  <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px;">
+    <div>
+      <h2 style="margin:0;font-size:1.25rem;color:#38bdf8;">Rev 5.2 (Hex-37) Schematic &amp; PCB Viewer</h2>
+      <p style="margin:4px 0 0;font-size:0.85rem;color:#94a3b8;">Offline-ready 3D renders, assembly SVGs, schematic PDFs, and 4-layer layout PDFs for both 90.0 mm circular PCBs.</p>
+    </div>
+    <div id="cad-tabs" style="display:flex;flex-wrap:wrap;gap:8px;">
+      <button type="button" onclick="showCad('assets/hex37_emitter_3d_top.png','img',this)" style="padding:7px 12px;border-radius:8px;border:1px solid #38bdf8;background:#1e293b;color:#f8fafc;cursor:pointer;font-size:0.85rem;">Board A 3D Top</button>
+      <button type="button" onclick="showCad('assets/hex37_emitter_3d_bottom.png','img',this)" style="padding:7px 12px;border-radius:8px;border:1px solid #334155;background:#1e293b;color:#f8fafc;cursor:pointer;font-size:0.85rem;">Board A 3D Bottom</button>
+      <button type="button" onclick="showCad('assets/hex37_carrier_3d_top.png','img',this)" style="padding:7px 12px;border-radius:8px;border:1px solid #334155;background:#1e293b;color:#f8fafc;cursor:pointer;font-size:0.85rem;">Board B 3D Top</button>
+      <button type="button" onclick="showCad('assets/hex37_carrier_3d_bottom.png','img',this)" style="padding:7px 12px;border-radius:8px;border:1px solid #334155;background:#1e293b;color:#f8fafc;cursor:pointer;font-size:0.85rem;">Board B 3D Bottom</button>
+      <button type="button" onclick="showCad('assets/board_a_emitter_assembly_preview.svg','img',this)" style="padding:7px 12px;border-radius:8px;border:1px solid #334155;background:#1e293b;color:#f8fafc;cursor:pointer;font-size:0.85rem;">Board A Assembly (SVG)</button>
+      <button type="button" onclick="showCad('assets/board_b_carrier_assembly_preview.svg','img',this)" style="padding:7px 12px;border-radius:8px;border:1px solid #334155;background:#1e293b;color:#f8fafc;cursor:pointer;font-size:0.85rem;">Board B Assembly (SVG)</button>
+      <button type="button" onclick="showCad('assets/hex37_emitter_schematic.pdf','pdf',this)" style="padding:7px 12px;border-radius:8px;border:1px solid #334155;background:#1e293b;color:#f8fafc;cursor:pointer;font-size:0.85rem;">Board A Schematic (PDF)</button>
+      <button type="button" onclick="showCad('assets/hex37_carrier_schematic.pdf','pdf',this)" style="padding:7px 12px;border-radius:8px;border:1px solid #334155;background:#1e293b;color:#f8fafc;cursor:pointer;font-size:0.85rem;">Board B Schematic (PDF)</button>
+      <button type="button" onclick="showCad('assets/hex37_emitter_layout.pdf','pdf',this)" style="padding:7px 12px;border-radius:8px;border:1px solid #334155;background:#1e293b;color:#f8fafc;cursor:pointer;font-size:0.85rem;">Board A PCB Layout (PDF)</button>
+      <button type="button" onclick="showCad('assets/hex37_carrier_layout.pdf','pdf',this)" style="padding:7px 12px;border-radius:8px;border:1px solid #334155;background:#1e293b;color:#f8fafc;cursor:pointer;font-size:0.85rem;">Board B PCB Layout (PDF)</button>
+      <a id="cad-open-link" href="assets/hex37_emitter_3d_top.png" target="_blank" rel="noopener" style="padding:7px 12px;border-radius:8px;border:1px solid #475569;background:#020617;color:#cbd5e1;text-decoration:none;font-size:0.85rem;">Open File ↗</a>
+      <a href="https://tracespace.io/view/" target="_blank" rel="noopener" style="padding:7px 12px;border-radius:8px;border:1px solid #475569;background:#020617;color:#38bdf8;text-decoration:none;font-size:0.85rem;">Gerber Viewer ↗</a>
+    </div>
+  </div>
+  <div style="background:#020617;border:1px solid #1e293b;border-radius:8px;overflow:hidden;min-height:480px;display:flex;align-items:center;justify-content:center;">
+    <img id="cad-img" src="assets/hex37_emitter_3d_top.png" alt="Rev 5.2 CAD Preview" style="max-width:100%;max-height:720px;display:block;" />
+    <iframe id="cad-pdf" src="" title="Rev 5.2 Vector PDF Viewer" style="width:100%;height:720px;border:0;display:none;"></iframe>
+  </div>
+  <script>
+    function showCad(src, mode, btn) {
+      var img = document.getElementById("cad-img");
+      var pdf = document.getElementById("cad-pdf");
+      var openLink = document.getElementById("cad-open-link");
+      document.querySelectorAll("#cad-tabs button").forEach(function(b) { b.style.borderColor = "#334155"; });
+      if (btn) btn.style.borderColor = "#38bdf8";
+      if (openLink) openLink.href = src;
+      if (mode === "pdf") {
+        img.style.display = "none";
+        pdf.src = src;
+        pdf.style.display = "block";
+      } else {
+        pdf.style.display = "none";
+        pdf.src = "";
+        img.src = src;
+        img.style.display = "block";
+      }
+    }
+  </script>
+</section>
+<!-- REV52_SCHEM_PCB_VIEWER_END -->
+
+</body></html>
