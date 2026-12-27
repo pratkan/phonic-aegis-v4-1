@@ -1,0 +1,2357 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>D:\CORTICAL EXOSLEEVE\CORTICAL EXOSLEEVE\phonic_aegis_pyramid_v5_2\06_kicad_hex37_hardware\03_schematics\hex37_carrier.kicad_sch</source>
+    <date>2026-12-27T00:55:05+0530</date>
+    <tool>Eeschema 9.0.2</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>hex37_carrier.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/1. Discrete Power Tree/" tstamps="/f6733de9-48e6-4976-bb7a-3548ff1cd722/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>b1_power_tree.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/2. Compute + BME680 LGA8/" tstamps="/e89117f9-f50f-44f3-b2f3-6739a51ceefd/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>b2_compute_fpga.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/3. Discrete Safety Interlock/" tstamps="/864e6f1b-3d64-4a66-b1bd-f66e284b6dbf/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>b3_safety_interlock.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="5" name="/4. Tier-3 Diff Piezo AFE/" tstamps="/cc510185-3aa6-4bb6-86eb-30ab9fb9df30/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>b4_diff_piezo_afe.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="J1">
+      <value>Mezz_50P_A</value>
+      <footprint>PA_HEX37:Mezz_2x25_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:Mezz_2x25_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="Mezz_2x25" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="hex37_carrier.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>516dec71-5e08-4701-ab07-15c725345cd5</tstamps>
+    </comp>
+    <comp ref="J2">
+      <value>Mezz_50P_B</value>
+      <footprint>PA_HEX37:Mezz_2x25_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:Mezz_2x25_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="Mezz_2x25" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="hex37_carrier.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e9700b87-5c43-473c-baa6-3c703020bc74</tstamps>
+    </comp>
+    <comp ref="C1">
+      <value>22uF_10V</value>
+      <footprint>PA_HEX37:C_1206</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:C_1206</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="C_0603" description=""/>
+      <property name="Sheetname" value="1. Discrete Power Tree"/>
+      <property name="Sheetfile" value="b1_power_tree.kicad_sch"/>
+      <sheetpath names="/1. Discrete Power Tree/" tstamps="/f6733de9-48e6-4976-bb7a-3548ff1cd722/"/>
+      <tstamps>f054de02-05d4-4f37-ab9d-7e51c5ba7915</tstamps>
+    </comp>
+    <comp ref="C2">
+      <value>22uF_10V</value>
+      <footprint>PA_HEX37:C_1206</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:C_1206</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="C_0603" description=""/>
+      <property name="Sheetname" value="1. Discrete Power Tree"/>
+      <property name="Sheetfile" value="b1_power_tree.kicad_sch"/>
+      <sheetpath names="/1. Discrete Power Tree/" tstamps="/f6733de9-48e6-4976-bb7a-3548ff1cd722/"/>
+      <tstamps>087aa104-4978-4617-b738-c5f7b28d8e94</tstamps>
+    </comp>
+    <comp ref="C3">
+      <value>10uF_10V</value>
+      <footprint>PA_HEX37:C_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:C_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="C_0603" description=""/>
+      <property name="Sheetname" value="1. Discrete Power Tree"/>
+      <property name="Sheetfile" value="b1_power_tree.kicad_sch"/>
+      <sheetpath names="/1. Discrete Power Tree/" tstamps="/f6733de9-48e6-4976-bb7a-3548ff1cd722/"/>
+      <tstamps>bd9c7b4e-8e42-4d7a-8a91-90980db1a551</tstamps>
+    </comp>
+    <comp ref="C10">
+      <value>1uF_25V</value>
+      <footprint>PA_HEX37:C_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:C_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="C_0603" description=""/>
+      <property name="Sheetname" value="1. Discrete Power Tree"/>
+      <property name="Sheetfile" value="b1_power_tree.kicad_sch"/>
+      <sheetpath names="/1. Discrete Power Tree/" tstamps="/f6733de9-48e6-4976-bb7a-3548ff1cd722/"/>
+      <tstamps>c319c429-cc4e-4156-ac00-fad3eeee9a1f</tstamps>
+    </comp>
+    <comp ref="C11">
+      <value>10uF_25V_X5R</value>
+      <footprint>PA_HEX37:C_1206</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:C_1206</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="C_0603" description=""/>
+      <property name="Sheetname" value="1. Discrete Power Tree"/>
+      <property name="Sheetfile" value="b1_power_tree.kicad_sch"/>
+      <sheetpath names="/1. Discrete Power Tree/" tstamps="/f6733de9-48e6-4976-bb7a-3548ff1cd722/"/>
+      <tstamps>90320c6d-abf7-4185-9f37-d02f297b901c</tstamps>
+    </comp>
+    <comp ref="C12">
+      <value>100nF_25V</value>
+      <footprint>PA_HEX37:C_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:C_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="C_0603" description=""/>
+      <property name="Sheetname" value="1. Discrete Power Tree"/>
+      <property name="Sheetfile" value="b1_power_tree.kicad_sch"/>
+      <sheetpath names="/1. Discrete Power Tree/" tstamps="/f6733de9-48e6-4976-bb7a-3548ff1cd722/"/>
+      <tstamps>ff8139f3-6600-4aba-b82e-2c95db480d14</tstamps>
+    </comp>
+    <comp ref="C13">
+      <value>100nF_25V</value>
+      <footprint>PA_HEX37:C_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:C_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="C_0603" description=""/>
+      <property name="Sheetname" value="1. Discrete Power Tree"/>
+      <property name="Sheetfile" value="b1_power_tree.kicad_sch"/>
+      <sheetpath names="/1. Discrete Power Tree/" tstamps="/f6733de9-48e6-4976-bb7a-3548ff1cd722/"/>
+      <tstamps>d280c8fe-b55d-4525-8b83-b7c9d8d19fa0</tstamps>
+    </comp>
+    <comp ref="C14">
+      <value>22uF_10V</value>
+      <footprint>PA_HEX37:C_1206</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:C_1206</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="C_0603" description=""/>
+      <property name="Sheetname" value="1. Discrete Power Tree"/>
+      <property name="Sheetfile" value="b1_power_tree.kicad_sch"/>
+      <sheetpath names="/1. Discrete Power Tree/" tstamps="/f6733de9-48e6-4976-bb7a-3548ff1cd722/"/>
+      <tstamps>c7934dc8-9b17-466d-964e-77a103c9a6d8</tstamps>
+    </comp>
+    <comp ref="C15">
+      <value>1uF_10V</value>
+      <footprint>PA_HEX37:C_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:C_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="C_0603" description=""/>
+      <property name="Sheetname" value="1. Discrete Power Tree"/>
+      <property name="Sheetfile" value="b1_power_tree.kicad_sch"/>
+      <sheetpath names="/1. Discrete Power Tree/" tstamps="/f6733de9-48e6-4976-bb7a-3548ff1cd722/"/>
+      <tstamps>626efd4a-718f-46d1-ac2b-fb839d3f712a</tstamps>
+    </comp>
+    <comp ref="D1">
+      <value>SS34</value>
+      <footprint>PA_HEX37:D_SMA</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:D_SMA</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="D_SCHOTTKY" description=""/>
+      <property name="Sheetname" value="1. Discrete Power Tree"/>
+      <property name="Sheetfile" value="b1_power_tree.kicad_sch"/>
+      <sheetpath names="/1. Discrete Power Tree/" tstamps="/f6733de9-48e6-4976-bb7a-3548ff1cd722/"/>
+      <tstamps>7f92dfc4-f239-4752-820d-0597fbe9f4ac</tstamps>
+    </comp>
+    <comp ref="D2">
+      <value>SS34</value>
+      <footprint>PA_HEX37:D_SMA</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:D_SMA</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="D_SCHOTTKY" description=""/>
+      <property name="Sheetname" value="1. Discrete Power Tree"/>
+      <property name="Sheetfile" value="b1_power_tree.kicad_sch"/>
+      <sheetpath names="/1. Discrete Power Tree/" tstamps="/f6733de9-48e6-4976-bb7a-3548ff1cd722/"/>
+      <tstamps>8b282a32-5a52-462f-8e85-3ebc1dd2718e</tstamps>
+    </comp>
+    <comp ref="D3">
+      <value>SMBJ15A</value>
+      <footprint>PA_HEX37:D_SMB</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:D_SMB</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="D_TVS" description=""/>
+      <property name="Sheetname" value="1. Discrete Power Tree"/>
+      <property name="Sheetfile" value="b1_power_tree.kicad_sch"/>
+      <sheetpath names="/1. Discrete Power Tree/" tstamps="/f6733de9-48e6-4976-bb7a-3548ff1cd722/"/>
+      <tstamps>8274c55a-e20a-47ce-8a51-9929009900e5</tstamps>
+    </comp>
+    <comp ref="FB1">
+      <value>BLM18PG121</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="FB_0603" description=""/>
+      <property name="Sheetname" value="1. Discrete Power Tree"/>
+      <property name="Sheetfile" value="b1_power_tree.kicad_sch"/>
+      <sheetpath names="/1. Discrete Power Tree/" tstamps="/f6733de9-48e6-4976-bb7a-3548ff1cd722/"/>
+      <tstamps>71b0b174-9762-4307-a168-6816efb8320d</tstamps>
+    </comp>
+    <comp ref="J3">
+      <value>TYPE-C-31-M-12</value>
+      <footprint>PA_HEX37:USB_C_HRO_16P</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:USB_C_HRO_16P</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="USB_C_HRO_16P" description=""/>
+      <property name="Sheetname" value="1. Discrete Power Tree"/>
+      <property name="Sheetfile" value="b1_power_tree.kicad_sch"/>
+      <sheetpath names="/1. Discrete Power Tree/" tstamps="/f6733de9-48e6-4976-bb7a-3548ff1cd722/"/>
+      <tstamps>e626d7f2-48bb-46ab-94b1-843ac3da0945</tstamps>
+    </comp>
+    <comp ref="J4">
+      <value>BAT_3S_11.1V</value>
+      <footprint>PA_HEX37:Conn_1x02_Power</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:Conn_1x02_Power</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="1. Discrete Power Tree"/>
+      <property name="Sheetfile" value="b1_power_tree.kicad_sch"/>
+      <sheetpath names="/1. Discrete Power Tree/" tstamps="/f6733de9-48e6-4976-bb7a-3548ff1cd722/"/>
+      <tstamps>26058d77-e466-4801-a9e9-b134da761217</tstamps>
+    </comp>
+    <comp ref="L1">
+      <value>15uH_3A</value>
+      <footprint>PA_HEX37:L_6x6_PWR</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:L_6x6_PWR</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="L_PWR" description=""/>
+      <property name="Sheetname" value="1. Discrete Power Tree"/>
+      <property name="Sheetfile" value="b1_power_tree.kicad_sch"/>
+      <sheetpath names="/1. Discrete Power Tree/" tstamps="/f6733de9-48e6-4976-bb7a-3548ff1cd722/"/>
+      <tstamps>2a044298-329b-4b3e-8408-632b0274808b</tstamps>
+    </comp>
+    <comp ref="R1">
+      <value>0R_StarGnd</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="1. Discrete Power Tree"/>
+      <property name="Sheetfile" value="b1_power_tree.kicad_sch"/>
+      <sheetpath names="/1. Discrete Power Tree/" tstamps="/f6733de9-48e6-4976-bb7a-3548ff1cd722/"/>
+      <tstamps>9e936c20-de46-481b-9c9f-81e7d6802850</tstamps>
+    </comp>
+    <comp ref="R21">
+      <value>1k</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="1. Discrete Power Tree"/>
+      <property name="Sheetfile" value="b1_power_tree.kicad_sch"/>
+      <sheetpath names="/1. Discrete Power Tree/" tstamps="/f6733de9-48e6-4976-bb7a-3548ff1cd722/"/>
+      <tstamps>914ef47c-8ca6-45d0-879b-5ccfdd9ad5bf</tstamps>
+    </comp>
+    <comp ref="R22">
+      <value>24k_1%</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="1. Discrete Power Tree"/>
+      <property name="Sheetfile" value="b1_power_tree.kicad_sch"/>
+      <sheetpath names="/1. Discrete Power Tree/" tstamps="/f6733de9-48e6-4976-bb7a-3548ff1cd722/"/>
+      <tstamps>c6a67ba9-b033-4bf0-8bdd-013915b5c9fe</tstamps>
+    </comp>
+    <comp ref="R23">
+      <value>100k</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="1. Discrete Power Tree"/>
+      <property name="Sheetfile" value="b1_power_tree.kicad_sch"/>
+      <sheetpath names="/1. Discrete Power Tree/" tstamps="/f6733de9-48e6-4976-bb7a-3548ff1cd722/"/>
+      <tstamps>cc735c3a-9275-41eb-8192-9713df103515</tstamps>
+    </comp>
+    <comp ref="R24">
+      <value>75k_1%</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="1. Discrete Power Tree"/>
+      <property name="Sheetfile" value="b1_power_tree.kicad_sch"/>
+      <sheetpath names="/1. Discrete Power Tree/" tstamps="/f6733de9-48e6-4976-bb7a-3548ff1cd722/"/>
+      <tstamps>38c16c36-8af2-42c2-b475-18a0a24ebaee</tstamps>
+    </comp>
+    <comp ref="R25">
+      <value>10.2k_1%</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="1. Discrete Power Tree"/>
+      <property name="Sheetfile" value="b1_power_tree.kicad_sch"/>
+      <sheetpath names="/1. Discrete Power Tree/" tstamps="/f6733de9-48e6-4976-bb7a-3548ff1cd722/"/>
+      <tstamps>84b98312-3578-4441-b4b1-ead7d0cf7c29</tstamps>
+    </comp>
+    <comp ref="U1">
+      <value>CH221K</value>
+      <footprint>PA_HEX37:SOT_23_6</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:SOT_23_6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="CH221K_PD" description=""/>
+      <property name="Sheetname" value="1. Discrete Power Tree"/>
+      <property name="Sheetfile" value="b1_power_tree.kicad_sch"/>
+      <sheetpath names="/1. Discrete Power Tree/" tstamps="/f6733de9-48e6-4976-bb7a-3548ff1cd722/"/>
+      <tstamps>709760a0-f780-4b7f-b62f-839c0fee0375</tstamps>
+    </comp>
+    <comp ref="U9">
+      <value>TPS54302DDCR</value>
+      <footprint>PA_HEX37:SOT_23_6</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:SOT_23_6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="TPS54302_BUCK" description=""/>
+      <property name="Sheetname" value="1. Discrete Power Tree"/>
+      <property name="Sheetfile" value="b1_power_tree.kicad_sch"/>
+      <sheetpath names="/1. Discrete Power Tree/" tstamps="/f6733de9-48e6-4976-bb7a-3548ff1cd722/"/>
+      <tstamps>9a213d12-21ea-4ecd-8c66-1cc19afac7a8</tstamps>
+    </comp>
+    <comp ref="U10">
+      <value>AMS1117-3.3</value>
+      <footprint>PA_HEX37:SOT_223_3_TabPin2</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:SOT_223_3_TabPin2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="AMS1117_3V3" description=""/>
+      <property name="Sheetname" value="1. Discrete Power Tree"/>
+      <property name="Sheetfile" value="b1_power_tree.kicad_sch"/>
+      <sheetpath names="/1. Discrete Power Tree/" tstamps="/f6733de9-48e6-4976-bb7a-3548ff1cd722/"/>
+      <tstamps>a6272a8d-ce7d-4cdf-8bf4-cd6251adc09a</tstamps>
+    </comp>
+    <comp ref="U11">
+      <value>AP2112K-3.3</value>
+      <footprint>PA_HEX37:SOT_23_5</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:SOT_23_5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="AP2112K_3V3" description=""/>
+      <property name="Sheetname" value="1. Discrete Power Tree"/>
+      <property name="Sheetfile" value="b1_power_tree.kicad_sch"/>
+      <sheetpath names="/1. Discrete Power Tree/" tstamps="/f6733de9-48e6-4976-bb7a-3548ff1cd722/"/>
+      <tstamps>db60c9bf-81c1-474b-bb8b-cc57372a6fd4</tstamps>
+    </comp>
+    <comp ref="C4">
+      <value>100nF</value>
+      <footprint>PA_HEX37:C_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:C_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="C_0603" description=""/>
+      <property name="Sheetname" value="2. Compute + BME680 LGA8"/>
+      <property name="Sheetfile" value="b2_compute_fpga.kicad_sch"/>
+      <sheetpath names="/2. Compute + BME680 LGA8/" tstamps="/e89117f9-f50f-44f3-b2f3-6739a51ceefd/"/>
+      <tstamps>84dbd2a3-dbde-49bd-a08d-7fc1fd24cc8b</tstamps>
+    </comp>
+    <comp ref="C16">
+      <value>100nF</value>
+      <footprint>PA_HEX37:C_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:C_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="C_0603" description=""/>
+      <property name="Sheetname" value="2. Compute + BME680 LGA8"/>
+      <property name="Sheetfile" value="b2_compute_fpga.kicad_sch"/>
+      <sheetpath names="/2. Compute + BME680 LGA8/" tstamps="/e89117f9-f50f-44f3-b2f3-6739a51ceefd/"/>
+      <tstamps>eddec1e3-39c0-4e42-bac4-ca8dfe857caa</tstamps>
+    </comp>
+    <comp ref="C17">
+      <value>100nF</value>
+      <footprint>PA_HEX37:C_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:C_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="C_0603" description=""/>
+      <property name="Sheetname" value="2. Compute + BME680 LGA8"/>
+      <property name="Sheetfile" value="b2_compute_fpga.kicad_sch"/>
+      <sheetpath names="/2. Compute + BME680 LGA8/" tstamps="/e89117f9-f50f-44f3-b2f3-6739a51ceefd/"/>
+      <tstamps>0466d87e-9285-465e-9cd4-0564ecafdb6a</tstamps>
+    </comp>
+    <comp ref="R2">
+      <value>22R</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="2. Compute + BME680 LGA8"/>
+      <property name="Sheetfile" value="b2_compute_fpga.kicad_sch"/>
+      <sheetpath names="/2. Compute + BME680 LGA8/" tstamps="/e89117f9-f50f-44f3-b2f3-6739a51ceefd/"/>
+      <tstamps>550b420d-0e30-48d0-a119-ee0702f660ac</tstamps>
+    </comp>
+    <comp ref="R3">
+      <value>22R</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="2. Compute + BME680 LGA8"/>
+      <property name="Sheetfile" value="b2_compute_fpga.kicad_sch"/>
+      <sheetpath names="/2. Compute + BME680 LGA8/" tstamps="/e89117f9-f50f-44f3-b2f3-6739a51ceefd/"/>
+      <tstamps>5e1dc760-4279-4213-ab0d-3a2767b73520</tstamps>
+    </comp>
+    <comp ref="R4">
+      <value>22R</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="2. Compute + BME680 LGA8"/>
+      <property name="Sheetfile" value="b2_compute_fpga.kicad_sch"/>
+      <sheetpath names="/2. Compute + BME680 LGA8/" tstamps="/e89117f9-f50f-44f3-b2f3-6739a51ceefd/"/>
+      <tstamps>d6aa8cf4-006f-4d79-879e-c8afb2b2bce3</tstamps>
+    </comp>
+    <comp ref="R5">
+      <value>22R</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="2. Compute + BME680 LGA8"/>
+      <property name="Sheetfile" value="b2_compute_fpga.kicad_sch"/>
+      <sheetpath names="/2. Compute + BME680 LGA8/" tstamps="/e89117f9-f50f-44f3-b2f3-6739a51ceefd/"/>
+      <tstamps>579a7a1f-d3d2-4845-989d-244b8ecab9bb</tstamps>
+    </comp>
+    <comp ref="R6">
+      <value>10k</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="2. Compute + BME680 LGA8"/>
+      <property name="Sheetfile" value="b2_compute_fpga.kicad_sch"/>
+      <sheetpath names="/2. Compute + BME680 LGA8/" tstamps="/e89117f9-f50f-44f3-b2f3-6739a51ceefd/"/>
+      <tstamps>80d571ef-65e2-464c-a5cd-e3ee3b26d1bc</tstamps>
+    </comp>
+    <comp ref="R7">
+      <value>1k_LED</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="2. Compute + BME680 LGA8"/>
+      <property name="Sheetfile" value="b2_compute_fpga.kicad_sch"/>
+      <sheetpath names="/2. Compute + BME680 LGA8/" tstamps="/e89117f9-f50f-44f3-b2f3-6739a51ceefd/"/>
+      <tstamps>67f9889a-94ca-46a6-87ec-5bf7369246e0</tstamps>
+    </comp>
+    <comp ref="R8">
+      <value>4.7k</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="2. Compute + BME680 LGA8"/>
+      <property name="Sheetfile" value="b2_compute_fpga.kicad_sch"/>
+      <sheetpath names="/2. Compute + BME680 LGA8/" tstamps="/e89117f9-f50f-44f3-b2f3-6739a51ceefd/"/>
+      <tstamps>aa2c6550-16cb-48ff-bad9-09db004635f8</tstamps>
+    </comp>
+    <comp ref="R9">
+      <value>4.7k</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="2. Compute + BME680 LGA8"/>
+      <property name="Sheetfile" value="b2_compute_fpga.kicad_sch"/>
+      <sheetpath names="/2. Compute + BME680 LGA8/" tstamps="/e89117f9-f50f-44f3-b2f3-6739a51ceefd/"/>
+      <tstamps>2c2db900-dc5d-4246-ade7-7fa7616c42a5</tstamps>
+    </comp>
+    <comp ref="U2">
+      <value>Colorlight_i9_v7.2</value>
+      <footprint>PA_HEX37:SODIMM_200_Colorlight_i9</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:SODIMM_200_Colorlight_i9</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="Colorlight_i9_v72" description=""/>
+      <property name="Sheetname" value="2. Compute + BME680 LGA8"/>
+      <property name="Sheetfile" value="b2_compute_fpga.kicad_sch"/>
+      <sheetpath names="/2. Compute + BME680 LGA8/" tstamps="/e89117f9-f50f-44f3-b2f3-6739a51ceefd/"/>
+      <tstamps>c72760ac-d292-4a48-8fdf-887f56e94d69</tstamps>
+    </comp>
+    <comp ref="U3">
+      <value>ESP32-S3-WROOM-1</value>
+      <footprint>PA_HEX37:ESP32_S3_WROOM_1</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:ESP32_S3_WROOM_1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="ESP32_S3_WROOM_1" description=""/>
+      <property name="Sheetname" value="2. Compute + BME680 LGA8"/>
+      <property name="Sheetfile" value="b2_compute_fpga.kicad_sch"/>
+      <sheetpath names="/2. Compute + BME680 LGA8/" tstamps="/e89117f9-f50f-44f3-b2f3-6739a51ceefd/"/>
+      <tstamps>77514161-0339-4b3e-ab2f-e6356d8f4ccb</tstamps>
+    </comp>
+    <comp ref="U4">
+      <value>BME680</value>
+      <footprint>PA_HEX37:Bosch_LGA8_BME680</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:Bosch_LGA8_BME680</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="BME680_LGA8" description=""/>
+      <property name="Sheetname" value="2. Compute + BME680 LGA8"/>
+      <property name="Sheetfile" value="b2_compute_fpga.kicad_sch"/>
+      <sheetpath names="/2. Compute + BME680 LGA8/" tstamps="/e89117f9-f50f-44f3-b2f3-6739a51ceefd/"/>
+      <tstamps>1637df8f-9540-4c29-b9bd-6ded8e6e9f90</tstamps>
+    </comp>
+    <comp ref="C5">
+      <value>100pF</value>
+      <footprint>PA_HEX37:C_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:C_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="C_0603" description=""/>
+      <property name="Sheetname" value="3. Discrete Safety Interlock"/>
+      <property name="Sheetfile" value="b3_safety_interlock.kicad_sch"/>
+      <sheetpath names="/3. Discrete Safety Interlock/" tstamps="/864e6f1b-3d64-4a66-b1bd-f66e284b6dbf/"/>
+      <tstamps>80f5ccf7-d8b3-4ae3-83b5-85c1e4c500c4</tstamps>
+    </comp>
+    <comp ref="C18">
+      <value>100nF</value>
+      <footprint>PA_HEX37:C_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:C_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="C_0603" description=""/>
+      <property name="Sheetname" value="3. Discrete Safety Interlock"/>
+      <property name="Sheetfile" value="b3_safety_interlock.kicad_sch"/>
+      <sheetpath names="/3. Discrete Safety Interlock/" tstamps="/864e6f1b-3d64-4a66-b1bd-f66e284b6dbf/"/>
+      <tstamps>3fa5b274-9263-4718-ba0b-781bbe03c898</tstamps>
+    </comp>
+    <comp ref="J5">
+      <value>ESTOP_Switch</value>
+      <footprint>PA_HEX37:Conn_1x02_Power</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:Conn_1x02_Power</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="3. Discrete Safety Interlock"/>
+      <property name="Sheetfile" value="b3_safety_interlock.kicad_sch"/>
+      <sheetpath names="/3. Discrete Safety Interlock/" tstamps="/864e6f1b-3d64-4a66-b1bd-f66e284b6dbf/"/>
+      <tstamps>b7b775d8-8201-488f-b5b2-8c00f47a7102</tstamps>
+    </comp>
+    <comp ref="R10">
+      <value>10k</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="3. Discrete Safety Interlock"/>
+      <property name="Sheetfile" value="b3_safety_interlock.kicad_sch"/>
+      <sheetpath names="/3. Discrete Safety Interlock/" tstamps="/864e6f1b-3d64-4a66-b1bd-f66e284b6dbf/"/>
+      <tstamps>cf85e83e-e838-4558-9071-4bf99ae7b3c5</tstamps>
+    </comp>
+    <comp ref="R11">
+      <value>1k_50ns</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="3. Discrete Safety Interlock"/>
+      <property name="Sheetfile" value="b3_safety_interlock.kicad_sch"/>
+      <sheetpath names="/3. Discrete Safety Interlock/" tstamps="/864e6f1b-3d64-4a66-b1bd-f66e284b6dbf/"/>
+      <tstamps>18e5b9ec-99ce-43aa-884f-4d9fd4e0c09d</tstamps>
+    </comp>
+    <comp ref="R12">
+      <value>10k</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="3. Discrete Safety Interlock"/>
+      <property name="Sheetfile" value="b3_safety_interlock.kicad_sch"/>
+      <sheetpath names="/3. Discrete Safety Interlock/" tstamps="/864e6f1b-3d64-4a66-b1bd-f66e284b6dbf/"/>
+      <tstamps>4eed7451-5c7c-4bd2-b21e-0e991b19c3b4</tstamps>
+    </comp>
+    <comp ref="R26">
+      <value>110k_1%</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="3. Discrete Safety Interlock"/>
+      <property name="Sheetfile" value="b3_safety_interlock.kicad_sch"/>
+      <sheetpath names="/3. Discrete Safety Interlock/" tstamps="/864e6f1b-3d64-4a66-b1bd-f66e284b6dbf/"/>
+      <tstamps>1146a163-3c73-4ad1-bb73-9a210093deaa</tstamps>
+    </comp>
+    <comp ref="R27">
+      <value>4.7k_1%</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="3. Discrete Safety Interlock"/>
+      <property name="Sheetfile" value="b3_safety_interlock.kicad_sch"/>
+      <sheetpath names="/3. Discrete Safety Interlock/" tstamps="/864e6f1b-3d64-4a66-b1bd-f66e284b6dbf/"/>
+      <tstamps>5093f249-dde0-41cb-b3c9-b0128e0becff</tstamps>
+    </comp>
+    <comp ref="R28">
+      <value>10k</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="3. Discrete Safety Interlock"/>
+      <property name="Sheetfile" value="b3_safety_interlock.kicad_sch"/>
+      <sheetpath names="/3. Discrete Safety Interlock/" tstamps="/864e6f1b-3d64-4a66-b1bd-f66e284b6dbf/"/>
+      <tstamps>00f4d7eb-3ac8-43aa-ba05-55cc098762e2</tstamps>
+    </comp>
+    <comp ref="U5">
+      <value>TPS3808G01</value>
+      <footprint>PA_HEX37:SOT_23_6</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:SOT_23_6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="TPS3808G01_UVLO" description=""/>
+      <property name="Sheetname" value="3. Discrete Safety Interlock"/>
+      <property name="Sheetfile" value="b3_safety_interlock.kicad_sch"/>
+      <sheetpath names="/3. Discrete Safety Interlock/" tstamps="/864e6f1b-3d64-4a66-b1bd-f66e284b6dbf/"/>
+      <tstamps>ca2f97db-49b1-4d23-ad08-6c77401b52f5</tstamps>
+    </comp>
+    <comp ref="U12">
+      <value>SN74LVC1G08</value>
+      <footprint>PA_HEX37:SOT_23_5</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:SOT_23_5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="SN74LVC1G08_AND" description=""/>
+      <property name="Sheetname" value="3. Discrete Safety Interlock"/>
+      <property name="Sheetfile" value="b3_safety_interlock.kicad_sch"/>
+      <sheetpath names="/3. Discrete Safety Interlock/" tstamps="/864e6f1b-3d64-4a66-b1bd-f66e284b6dbf/"/>
+      <tstamps>33a63f9b-ac8a-4973-8d00-447ef2950ba9</tstamps>
+    </comp>
+    <comp ref="U13">
+      <value>SN74LVC1G04</value>
+      <footprint>PA_HEX37:SOT_23_5</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:SOT_23_5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="SN74LVC1G04_INV" description=""/>
+      <property name="Sheetname" value="3. Discrete Safety Interlock"/>
+      <property name="Sheetfile" value="b3_safety_interlock.kicad_sch"/>
+      <sheetpath names="/3. Discrete Safety Interlock/" tstamps="/864e6f1b-3d64-4a66-b1bd-f66e284b6dbf/"/>
+      <tstamps>bea5d874-6748-4dd1-bacd-85d2f15b8eee</tstamps>
+    </comp>
+    <comp ref="C6">
+      <value>15nF_C0G</value>
+      <footprint>PA_HEX37:C_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:C_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="C_0603" description=""/>
+      <property name="Sheetname" value="4. Tier-3 Diff Piezo AFE"/>
+      <property name="Sheetfile" value="b4_diff_piezo_afe.kicad_sch"/>
+      <sheetpath names="/4. Tier-3 Diff Piezo AFE/" tstamps="/cc510185-3aa6-4bb6-86eb-30ab9fb9df30/"/>
+      <tstamps>c53439da-3329-4505-b3b1-5ffe84907f11</tstamps>
+    </comp>
+    <comp ref="C7">
+      <value>6.8nF_C0G</value>
+      <footprint>PA_HEX37:C_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:C_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="C_0603" description=""/>
+      <property name="Sheetname" value="4. Tier-3 Diff Piezo AFE"/>
+      <property name="Sheetfile" value="b4_diff_piezo_afe.kicad_sch"/>
+      <sheetpath names="/4. Tier-3 Diff Piezo AFE/" tstamps="/cc510185-3aa6-4bb6-86eb-30ab9fb9df30/"/>
+      <tstamps>27cdfb5b-8fbb-4fbf-9281-a0eac2db2b35</tstamps>
+    </comp>
+    <comp ref="C8">
+      <value>1uF_C0G</value>
+      <footprint>PA_HEX37:C_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:C_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="C_0603" description=""/>
+      <property name="Sheetname" value="4. Tier-3 Diff Piezo AFE"/>
+      <property name="Sheetfile" value="b4_diff_piezo_afe.kicad_sch"/>
+      <sheetpath names="/4. Tier-3 Diff Piezo AFE/" tstamps="/cc510185-3aa6-4bb6-86eb-30ab9fb9df30/"/>
+      <tstamps>5b74317a-b0ec-4b5b-9784-5404c694b672</tstamps>
+    </comp>
+    <comp ref="C9">
+      <value>10uF_10V</value>
+      <footprint>PA_HEX37:C_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:C_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="C_0603" description=""/>
+      <property name="Sheetname" value="4. Tier-3 Diff Piezo AFE"/>
+      <property name="Sheetfile" value="b4_diff_piezo_afe.kicad_sch"/>
+      <sheetpath names="/4. Tier-3 Diff Piezo AFE/" tstamps="/cc510185-3aa6-4bb6-86eb-30ab9fb9df30/"/>
+      <tstamps>ccc37dfa-d38a-42e4-ba62-2e659a84148f</tstamps>
+    </comp>
+    <comp ref="C19">
+      <value>100nF</value>
+      <footprint>PA_HEX37:C_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:C_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="C_0603" description=""/>
+      <property name="Sheetname" value="4. Tier-3 Diff Piezo AFE"/>
+      <property name="Sheetfile" value="b4_diff_piezo_afe.kicad_sch"/>
+      <sheetpath names="/4. Tier-3 Diff Piezo AFE/" tstamps="/cc510185-3aa6-4bb6-86eb-30ab9fb9df30/"/>
+      <tstamps>1b99b78f-6f27-4a7f-a192-19926d3bf80b</tstamps>
+    </comp>
+    <comp ref="C20">
+      <value>100nF</value>
+      <footprint>PA_HEX37:C_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:C_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="C_0603" description=""/>
+      <property name="Sheetname" value="4. Tier-3 Diff Piezo AFE"/>
+      <property name="Sheetfile" value="b4_diff_piezo_afe.kicad_sch"/>
+      <sheetpath names="/4. Tier-3 Diff Piezo AFE/" tstamps="/cc510185-3aa6-4bb6-86eb-30ab9fb9df30/"/>
+      <tstamps>7c870a97-79d0-44d2-8a5f-4e2a85b9112b</tstamps>
+    </comp>
+    <comp ref="C21">
+      <value>100nF</value>
+      <footprint>PA_HEX37:C_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:C_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="C_0603" description=""/>
+      <property name="Sheetname" value="4. Tier-3 Diff Piezo AFE"/>
+      <property name="Sheetfile" value="b4_diff_piezo_afe.kicad_sch"/>
+      <sheetpath names="/4. Tier-3 Diff Piezo AFE/" tstamps="/cc510185-3aa6-4bb6-86eb-30ab9fb9df30/"/>
+      <tstamps>4fd52520-baf2-427d-a2f0-13ba546b7b9f</tstamps>
+    </comp>
+    <comp ref="J6">
+      <value>Thyroid_Sternum</value>
+      <footprint>PA_HEX37:JST_GH_4P</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:JST_GH_4P</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="JST_GH_4P" description=""/>
+      <property name="Sheetname" value="4. Tier-3 Diff Piezo AFE"/>
+      <property name="Sheetfile" value="b4_diff_piezo_afe.kicad_sch"/>
+      <sheetpath names="/4. Tier-3 Diff Piezo AFE/" tstamps="/cc510185-3aa6-4bb6-86eb-30ab9fb9df30/"/>
+      <tstamps>3993bb4d-533c-4acc-9860-b424906000b4</tstamps>
+    </comp>
+    <comp ref="R13">
+      <value>1M</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="4. Tier-3 Diff Piezo AFE"/>
+      <property name="Sheetfile" value="b4_diff_piezo_afe.kicad_sch"/>
+      <sheetpath names="/4. Tier-3 Diff Piezo AFE/" tstamps="/cc510185-3aa6-4bb6-86eb-30ab9fb9df30/"/>
+      <tstamps>385ba9ed-3a08-4719-be66-ed3f20b0e962</tstamps>
+    </comp>
+    <comp ref="R14">
+      <value>1M</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="4. Tier-3 Diff Piezo AFE"/>
+      <property name="Sheetfile" value="b4_diff_piezo_afe.kicad_sch"/>
+      <sheetpath names="/4. Tier-3 Diff Piezo AFE/" tstamps="/cc510185-3aa6-4bb6-86eb-30ab9fb9df30/"/>
+      <tstamps>88b5ed3b-6c3a-4c2d-8df9-8615b3ec9e47</tstamps>
+    </comp>
+    <comp ref="R15">
+      <value>10k_0.1%</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="4. Tier-3 Diff Piezo AFE"/>
+      <property name="Sheetfile" value="b4_diff_piezo_afe.kicad_sch"/>
+      <sheetpath names="/4. Tier-3 Diff Piezo AFE/" tstamps="/cc510185-3aa6-4bb6-86eb-30ab9fb9df30/"/>
+      <tstamps>2d78b707-7772-46d4-b9db-17a00f105b7e</tstamps>
+    </comp>
+    <comp ref="R16">
+      <value>100k_0.1%</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="4. Tier-3 Diff Piezo AFE"/>
+      <property name="Sheetfile" value="b4_diff_piezo_afe.kicad_sch"/>
+      <sheetpath names="/4. Tier-3 Diff Piezo AFE/" tstamps="/cc510185-3aa6-4bb6-86eb-30ab9fb9df30/"/>
+      <tstamps>8cb688ec-2169-4ebc-9b74-f8732b5024de</tstamps>
+    </comp>
+    <comp ref="R17">
+      <value>10k_0.1%</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="4. Tier-3 Diff Piezo AFE"/>
+      <property name="Sheetfile" value="b4_diff_piezo_afe.kicad_sch"/>
+      <sheetpath names="/4. Tier-3 Diff Piezo AFE/" tstamps="/cc510185-3aa6-4bb6-86eb-30ab9fb9df30/"/>
+      <tstamps>eb46b939-4b9b-430d-b177-6f7e1ad6588c</tstamps>
+    </comp>
+    <comp ref="R18">
+      <value>100k_0.1%</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="4. Tier-3 Diff Piezo AFE"/>
+      <property name="Sheetfile" value="b4_diff_piezo_afe.kicad_sch"/>
+      <sheetpath names="/4. Tier-3 Diff Piezo AFE/" tstamps="/cc510185-3aa6-4bb6-86eb-30ab9fb9df30/"/>
+      <tstamps>b6c90751-a9ec-4f32-a88b-3a1dedf87631</tstamps>
+    </comp>
+    <comp ref="R19">
+      <value>4.22k_1%</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="4. Tier-3 Diff Piezo AFE"/>
+      <property name="Sheetfile" value="b4_diff_piezo_afe.kicad_sch"/>
+      <sheetpath names="/4. Tier-3 Diff Piezo AFE/" tstamps="/cc510185-3aa6-4bb6-86eb-30ab9fb9df30/"/>
+      <tstamps>d137e653-5ee5-46a6-9bd5-d9260303d44a</tstamps>
+    </comp>
+    <comp ref="R20">
+      <value>4.22k_1%</value>
+      <footprint>PA_HEX37:R_0603</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="R_0603" description=""/>
+      <property name="Sheetname" value="4. Tier-3 Diff Piezo AFE"/>
+      <property name="Sheetfile" value="b4_diff_piezo_afe.kicad_sch"/>
+      <sheetpath names="/4. Tier-3 Diff Piezo AFE/" tstamps="/cc510185-3aa6-4bb6-86eb-30ab9fb9df30/"/>
+      <tstamps>8ee77a98-68a2-434b-a62b-21aa106f1c34</tstamps>
+    </comp>
+    <comp ref="U6">
+      <value>OPA2172_Buf</value>
+      <footprint>PA_HEX37:SOIC_8</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:SOIC_8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="OPA2172_Dual" description=""/>
+      <property name="Sheetname" value="4. Tier-3 Diff Piezo AFE"/>
+      <property name="Sheetfile" value="b4_diff_piezo_afe.kicad_sch"/>
+      <sheetpath names="/4. Tier-3 Diff Piezo AFE/" tstamps="/cc510185-3aa6-4bb6-86eb-30ab9fb9df30/"/>
+      <tstamps>5d46945c-6452-4bbd-b40f-eb756a74e7ea</tstamps>
+    </comp>
+    <comp ref="U7">
+      <value>OPA2172_DiffLPF</value>
+      <footprint>PA_HEX37:SOIC_8</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:SOIC_8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="OPA2172_Dual" description=""/>
+      <property name="Sheetname" value="4. Tier-3 Diff Piezo AFE"/>
+      <property name="Sheetfile" value="b4_diff_piezo_afe.kicad_sch"/>
+      <sheetpath names="/4. Tier-3 Diff Piezo AFE/" tstamps="/cc510185-3aa6-4bb6-86eb-30ab9fb9df30/"/>
+      <tstamps>47444a1b-773e-4f38-adfe-0f5ea0b04b25</tstamps>
+    </comp>
+    <comp ref="U8">
+      <value>PCM1808PWR</value>
+      <footprint>PA_HEX37:TSSOP_14</footprint>
+      <fields>
+        <field name="Footprint">PA_HEX37:TSSOP_14</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PA_HEX37" part="PCM1808_ADC" description=""/>
+      <property name="Sheetname" value="4. Tier-3 Diff Piezo AFE"/>
+      <property name="Sheetfile" value="b4_diff_piezo_afe.kicad_sch"/>
+      <sheetpath names="/4. Tier-3 Diff Piezo AFE/" tstamps="/cc510185-3aa6-4bb6-86eb-30ab9fb9df30/"/>
+      <tstamps>eb802032-7598-4f00-8d3f-2f5ba62a8b7c</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="PA_HEX37" part="AMS1117_3V3">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">AMS1117-3.3</field>
+        <field name="Footprint">PA_HEX37:SOT_223_3_TabPin2</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="VOUT" type="power_out"/>
+        <pin num="3" name="VIN" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="PA_HEX37" part="AP2112K_3V3">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">AP2112K-3.3</field>
+        <field name="Footprint">PA_HEX37:SOT_23_5</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VIN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="NC" type="no_connect"/>
+        <pin num="5" name="VOUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="PA_HEX37" part="BME680_LGA8">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">BME680</field>
+        <field name="Footprint">PA_HEX37:Bosch_LGA8_BME680</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="CSB" type="input"/>
+        <pin num="3" name="SDI" type="bidirectional"/>
+        <pin num="4" name="SCK" type="input"/>
+        <pin num="5" name="SDO" type="input"/>
+        <pin num="6" name="VDDIO" type="power_in"/>
+        <pin num="7" name="GND2" type="power_in"/>
+        <pin num="8" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="PA_HEX37" part="CH221K_PD">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">CH221K</field>
+        <field name="Footprint">PA_HEX37:SOT_23_6</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VDD" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="PG" type="open_collector"/>
+        <pin num="4" name="CC1" type="bidirectional"/>
+        <pin num="5" name="CC2" type="bidirectional"/>
+        <pin num="6" name="CFG" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="PA_HEX37" part="C_0603">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_0603</field>
+        <field name="Footprint">PA_HEX37:C_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PA_HEX37" part="Colorlight_i9_v72">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">Colorlight_i9_v72</field>
+        <field name="Footprint">PA_HEX37:SODIMM_200_Colorlight_i9</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="5V" type="power_in"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="5V" type="power_in"/>
+        <pin num="5" name="GND" type="power_in"/>
+        <pin num="6" name="5V" type="power_in"/>
+        <pin num="7" name="GND" type="power_in"/>
+        <pin num="8" name="5V" type="power_in"/>
+        <pin num="9" name="GND" type="power_in"/>
+        <pin num="10" name="5V" type="power_in"/>
+        <pin num="11" name="GND" type="power_in"/>
+        <pin num="12" name="5V" type="power_in"/>
+        <pin num="39" name="GND" type="power_in"/>
+        <pin num="40" name="GND" type="power_in"/>
+        <pin num="41" name="dbg_hb_led_L2" type="output"/>
+        <pin num="42" name="spi_sclk_R1" type="input"/>
+        <pin num="44" name="spi_mosi_T1" type="input"/>
+        <pin num="46" name="spi_miso_U1" type="output"/>
+        <pin num="48" name="rst_n_Y2" type="input"/>
+        <pin num="49" name="en_gate_in_K18" type="input"/>
+        <pin num="50" name="fault_in_W1" type="input"/>
+        <pin num="51" name="armed_out_C18" type="output"/>
+        <pin num="54" name="commit_busy_out_M1" type="output"/>
+        <pin num="55" name="GND" type="power_in"/>
+        <pin num="56" name="GND" type="power_in"/>
+        <pin num="57" name="hw_safe_n_out_T18" type="output"/>
+        <pin num="58" name="spi_cs_n_N2" type="input"/>
+        <pin num="59" name="pwm_p[0]_R18" type="output"/>
+        <pin num="60" name="pwm_n[0]_N3" type="output"/>
+        <pin num="61" name="pwm_p[1]_R17" type="output"/>
+        <pin num="62" name="pwm_n[1]_T2" type="output"/>
+        <pin num="63" name="pwm_p[2]_P17" type="output"/>
+        <pin num="64" name="pwm_n[2]_M3" type="output"/>
+        <pin num="65" name="pwm_p[3]_M17" type="output"/>
+        <pin num="66" name="pwm_n[3]_T3" type="output"/>
+        <pin num="67" name="pwm_p[4]_T17" type="output"/>
+        <pin num="68" name="pwm_n[4]_R3" type="output"/>
+        <pin num="69" name="pwm_p[5]_U18" type="output"/>
+        <pin num="70" name="pwm_n[5]_N4" type="output"/>
+        <pin num="71" name="pwm_p[6]_U17" type="output"/>
+        <pin num="72" name="pwm_n[6]_M4" type="output"/>
+        <pin num="73" name="pwm_p[7]_P18" type="output"/>
+        <pin num="74" name="pwm_n[7]_L4" type="output"/>
+        <pin num="75" name="pwm_p[8]_N17" type="output"/>
+        <pin num="76" name="pwm_n[8]_L5" type="output"/>
+        <pin num="77" name="pwm_p[9]_N18" type="output"/>
+        <pin num="78" name="pwm_n[9]_P16" type="output"/>
+        <pin num="79" name="pwm_p[10]_M18" type="output"/>
+        <pin num="80" name="pwm_n[10]_J16" type="output"/>
+        <pin num="81" name="pwm_p[11]_L20" type="output"/>
+        <pin num="82" name="pwm_n[11]_J18" type="output"/>
+        <pin num="83" name="pwm_p[12]_L18" type="output"/>
+        <pin num="84" name="pwm_n[12]_J17" type="output"/>
+        <pin num="85" name="pwm_p[13]_K20" type="output"/>
+        <pin num="86" name="pwm_n[13]_H18" type="output"/>
+        <pin num="87" name="pwm_p[14]_K19" type="output"/>
+        <pin num="88" name="pwm_n[14]_H17" type="output"/>
+        <pin num="89" name="pwm_p[15]_J20" type="output"/>
+        <pin num="90" name="pwm_n[15]_G18" type="output"/>
+        <pin num="91" name="pwm_p[16]_J19" type="output"/>
+        <pin num="92" name="pwm_n[16]_H16" type="output"/>
+        <pin num="93" name="pwm_p[17]_H20" type="output"/>
+        <pin num="94" name="pwm_n[17]_F18" type="output"/>
+        <pin num="95" name="pwm_p[18]_G20" type="output"/>
+        <pin num="96" name="pwm_n[18]_G16" type="output"/>
+        <pin num="97" name="pwm_p[19]_G19" type="output"/>
+        <pin num="98" name="pwm_n[19]_E18" type="output"/>
+        <pin num="99" name="pwm_p[20]_F20" type="output"/>
+        <pin num="100" name="pwm_n[20]_F17" type="output"/>
+        <pin num="101" name="pwm_p[21]_F19" type="output"/>
+        <pin num="102" name="pwm_n[21]_F16" type="output"/>
+        <pin num="103" name="pwm_p[22]_E20" type="output"/>
+        <pin num="104" name="pwm_n[22]_E16" type="output"/>
+        <pin num="105" name="GND" type="power_in"/>
+        <pin num="106" name="GND" type="power_in"/>
+        <pin num="107" name="GND" type="power_in"/>
+        <pin num="108" name="GND" type="power_in"/>
+        <pin num="109" name="pwm_p[23]_E19" type="output"/>
+        <pin num="110" name="pwm_n[23]_E17" type="output"/>
+        <pin num="111" name="pwm_p[24]_D20" type="output"/>
+        <pin num="112" name="pwm_n[24]_D18" type="output"/>
+        <pin num="113" name="pwm_p[25]_D19" type="output"/>
+        <pin num="114" name="pwm_n[25]_D17" type="output"/>
+        <pin num="115" name="pwm_p[26]_C20" type="output"/>
+        <pin num="116" name="pwm_n[26]_G5" type="output"/>
+        <pin num="117" name="pwm_p[27]_B20" type="output"/>
+        <pin num="118" name="pwm_n[27]_D16" type="output"/>
+        <pin num="119" name="pwm_p[28]_B19" type="output"/>
+        <pin num="120" name="pwm_n[28]_F5" type="output"/>
+        <pin num="121" name="pwm_p[29]_B18" type="output"/>
+        <pin num="122" name="pwm_n[29]_E6" type="output"/>
+        <pin num="123" name="pwm_p[30]_A19" type="output"/>
+        <pin num="124" name="pwm_n[30]_E5" type="output"/>
+        <pin num="125" name="pwm_p[31]_C17" type="output"/>
+        <pin num="126" name="pwm_n[31]_F4" type="output"/>
+        <pin num="127" name="pwm_p[32]_A18" type="output"/>
+        <pin num="128" name="pwm_n[32]_E4" type="output"/>
+        <pin num="129" name="pwm_p[33]_D3" type="output"/>
+        <pin num="130" name="pwm_n[33]_F1" type="output"/>
+        <pin num="131" name="pwm_p[34]_C4" type="output"/>
+        <pin num="132" name="pwm_n[34]_F3" type="output"/>
+        <pin num="133" name="pwm_p[35]_B4" type="output"/>
+        <pin num="134" name="pwm_n[35]_G3" type="output"/>
+        <pin num="135" name="pwm_p[36]_C3" type="output"/>
+        <pin num="136" name="pwm_n[36]_H3" type="output"/>
+        <pin num="157" name="GND" type="power_in"/>
+        <pin num="158" name="GND" type="power_in"/>
+        <pin num="199" name="GND" type="power_in"/>
+        <pin num="200" name="GND" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="PA_HEX37" part="D_SCHOTTKY">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">SS34</field>
+        <field name="Footprint">PA_HEX37:D_SMA</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PA_HEX37" part="D_TVS">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">SMBJ15A</field>
+        <field name="Footprint">PA_HEX37:D_SMB</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PA_HEX37" part="ESP32_S3_WROOM_1">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ESP32_S3_WROOM_1</field>
+        <field name="Footprint">PA_HEX37:ESP32_S3_WROOM_1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="3V3" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="IO4_RSTN" type="bidirectional"/>
+        <pin num="5" name="IO5_ARMED" type="input"/>
+        <pin num="6" name="IO6_BUSY" type="input"/>
+        <pin num="7" name="IO7_SAFE" type="input"/>
+        <pin num="8" name="IO15_I2S_BCK" type="output"/>
+        <pin num="9" name="IO16_I2S_LRCK" type="output"/>
+        <pin num="10" name="IO17_I2S_DIN" type="input"/>
+        <pin num="11" name="IO8_SDA" type="bidirectional"/>
+        <pin num="12" name="IO9_SCL" type="output"/>
+        <pin num="13" name="USB_DN" type="bidirectional"/>
+        <pin num="14" name="USB_DP" type="bidirectional"/>
+        <pin num="18" name="IO10_CSN" type="output"/>
+        <pin num="19" name="IO11_MOSI" type="output"/>
+        <pin num="20" name="IO12_SCLK" type="output"/>
+        <pin num="21" name="IO13_MISO" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="PA_HEX37" part="FB_0603">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">FB</field>
+        <field name="Value">BLM18PG121</field>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PA_HEX37" part="JST_GH_4P">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">JST_GH_4P</field>
+        <field name="Footprint">PA_HEX37:JST_GH_4P</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="THY+" type="passive"/>
+        <pin num="2" name="GND_SH" type="passive"/>
+        <pin num="3" name="STR+" type="passive"/>
+        <pin num="4" name="GND_SH2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PA_HEX37" part="L_PWR">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">15uH</field>
+        <field name="Footprint">PA_HEX37:L_6x6_PWR</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PA_HEX37" part="Mezz_2x25">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Mezz_2x25</field>
+        <field name="Footprint">PA_HEX37:Mezz_2x25_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+        <pin num="3" name="P3" type="passive"/>
+        <pin num="4" name="P4" type="passive"/>
+        <pin num="5" name="P5" type="passive"/>
+        <pin num="6" name="P6" type="passive"/>
+        <pin num="7" name="P7" type="passive"/>
+        <pin num="8" name="P8" type="passive"/>
+        <pin num="9" name="P9" type="passive"/>
+        <pin num="10" name="P10" type="passive"/>
+        <pin num="11" name="P11" type="passive"/>
+        <pin num="12" name="P12" type="passive"/>
+        <pin num="13" name="P13" type="passive"/>
+        <pin num="14" name="P14" type="passive"/>
+        <pin num="15" name="P15" type="passive"/>
+        <pin num="16" name="P16" type="passive"/>
+        <pin num="17" name="P17" type="passive"/>
+        <pin num="18" name="P18" type="passive"/>
+        <pin num="19" name="P19" type="passive"/>
+        <pin num="20" name="P20" type="passive"/>
+        <pin num="21" name="P21" type="passive"/>
+        <pin num="22" name="P22" type="passive"/>
+        <pin num="23" name="P23" type="passive"/>
+        <pin num="24" name="P24" type="passive"/>
+        <pin num="25" name="P25" type="passive"/>
+        <pin num="26" name="P26" type="passive"/>
+        <pin num="27" name="P27" type="passive"/>
+        <pin num="28" name="P28" type="passive"/>
+        <pin num="29" name="P29" type="passive"/>
+        <pin num="30" name="P30" type="passive"/>
+        <pin num="31" name="P31" type="passive"/>
+        <pin num="32" name="P32" type="passive"/>
+        <pin num="33" name="P33" type="passive"/>
+        <pin num="34" name="P34" type="passive"/>
+        <pin num="35" name="P35" type="passive"/>
+        <pin num="36" name="P36" type="passive"/>
+        <pin num="37" name="P37" type="passive"/>
+        <pin num="38" name="P38" type="passive"/>
+        <pin num="39" name="P39" type="passive"/>
+        <pin num="40" name="P40" type="passive"/>
+        <pin num="41" name="P41" type="passive"/>
+        <pin num="42" name="P42" type="passive"/>
+        <pin num="43" name="P43" type="passive"/>
+        <pin num="44" name="P44" type="passive"/>
+        <pin num="45" name="P45" type="passive"/>
+        <pin num="46" name="P46" type="passive"/>
+        <pin num="47" name="P47" type="passive"/>
+        <pin num="48" name="P48" type="passive"/>
+        <pin num="49" name="P49" type="passive"/>
+        <pin num="50" name="P50" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PA_HEX37" part="OPA2172_Dual">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">OPA2172_Dual</field>
+        <field name="Footprint">PA_HEX37:SOIC_8</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OUT1" type="output"/>
+        <pin num="2" name="IN1-" type="input"/>
+        <pin num="3" name="IN1+" type="input"/>
+        <pin num="4" name="V-" type="power_in"/>
+        <pin num="5" name="IN2+" type="input"/>
+        <pin num="6" name="IN2-" type="input"/>
+        <pin num="7" name="OUT2" type="output"/>
+        <pin num="8" name="V+" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="PA_HEX37" part="PCM1808_ADC">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">PCM1808_ADC</field>
+        <field name="Footprint">PA_HEX37:TSSOP_14</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VREF" type="passive"/>
+        <pin num="2" name="AGND" type="power_in"/>
+        <pin num="3" name="VCC_5V" type="power_in"/>
+        <pin num="4" name="VDD_3V3" type="power_in"/>
+        <pin num="5" name="DGND" type="power_in"/>
+        <pin num="6" name="SCKI" type="input"/>
+        <pin num="7" name="LRCK" type="input"/>
+        <pin num="8" name="BCK" type="input"/>
+        <pin num="9" name="DOUT" type="output"/>
+        <pin num="10" name="MD0" type="input"/>
+        <pin num="11" name="MD1" type="input"/>
+        <pin num="12" name="FMT" type="input"/>
+        <pin num="13" name="VINL" type="input"/>
+        <pin num="14" name="VINR" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="PA_HEX37" part="R_0603">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R_0603</field>
+        <field name="Footprint">PA_HEX37:R_0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PA_HEX37" part="SN74LVC1G04_INV">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74LVC1G04</field>
+        <field name="Footprint">PA_HEX37:SOT_23_5</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NC" type="no_connect"/>
+        <pin num="2" name="A" type="input"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="Y" type="output"/>
+        <pin num="5" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="PA_HEX37" part="SN74LVC1G08_AND">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74LVC1G08</field>
+        <field name="Footprint">PA_HEX37:SOT_23_5</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="input"/>
+        <pin num="2" name="B" type="input"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="Y" type="output"/>
+        <pin num="5" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="PA_HEX37" part="TPS3808G01_UVLO">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS3808G01</field>
+        <field name="Footprint">PA_HEX37:SOT_23_6</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="RESET" type="open_collector"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="MR" type="input"/>
+        <pin num="4" name="CT" type="passive"/>
+        <pin num="5" name="SENSE" type="input"/>
+        <pin num="6" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="PA_HEX37" part="TPS54302_BUCK">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS54302DDCR</field>
+        <field name="Footprint">PA_HEX37:SOT_23_6</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="SW" type="power_out"/>
+        <pin num="3" name="VIN" type="power_in"/>
+        <pin num="4" name="FB" type="input"/>
+        <pin num="5" name="EN" type="input"/>
+        <pin num="6" name="BOOT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PA_HEX37" part="USB_C_HRO_16P">
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">TYPE-C-31-M-12</field>
+        <field name="Footprint">PA_HEX37:USB_C_HRO_16P</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A1" name="GND" type="passive"/>
+        <pin num="A4" name="VBUS" type="passive"/>
+        <pin num="A5" name="CC1" type="passive"/>
+        <pin num="A6" name="DP1" type="passive"/>
+        <pin num="A7" name="DN1" type="passive"/>
+        <pin num="A8" name="SBU1" type="passive"/>
+        <pin num="A9" name="VBUS" type="passive"/>
+        <pin num="A12" name="GND" type="passive"/>
+        <pin num="B1" name="GND" type="passive"/>
+        <pin num="B4" name="VBUS" type="passive"/>
+        <pin num="B5" name="CC2" type="passive"/>
+        <pin num="B6" name="DP2" type="passive"/>
+        <pin num="B7" name="DN2" type="passive"/>
+        <pin num="B8" name="SBU2" type="passive"/>
+        <pin num="B9" name="VBUS" type="passive"/>
+        <pin num="B12" name="GND" type="passive"/>
+        <pin num="S1" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="PA_HEX37">
+      <uri>D:\CORTICAL EXOSLEEVE\CORTICAL EXOSLEEVE\phonic_aegis_pyramid_v5_2\06_kicad_hex37_hardware\03_schematics/../02_kicad_libs/phonic_aegis_hex37.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+3V3_ANA" class="Default">
+      <node ref="C19" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C20" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C3" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U11" pin="5" pinfunction="VOUT" pintype="power_out"/>
+      <node ref="U6" pin="8" pinfunction="V+" pintype="power_in"/>
+      <node ref="U7" pin="8" pinfunction="V+" pintype="power_in"/>
+    </net>
+    <net code="2" name="+3V3_DIG" class="Default">
+      <node ref="C16" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C17" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C18" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C2" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="R10" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="R28" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="R6" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="R8" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="R9" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U10" pin="2" pinfunction="VOUT" pintype="power_out"/>
+      <node ref="U12" pin="5" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U13" pin="5" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U3" pin="2" pinfunction="3V3" pintype="power_in"/>
+      <node ref="U4" pin="2" pinfunction="CSB" pintype="input"/>
+      <node ref="U4" pin="6" pinfunction="VDDIO" pintype="power_in"/>
+      <node ref="U4" pin="8" pinfunction="VDD" pintype="power_in"/>
+      <node ref="U5" pin="6" pinfunction="VDD" pintype="power_in"/>
+      <node ref="U8" pin="4" pinfunction="VDD_3V3" pintype="power_in"/>
+    </net>
+    <net code="3" name="+5V_ANA_FILT" class="Default">
+      <node ref="C15" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="FB1" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="U11" pin="1" pinfunction="VIN" pintype="power_in"/>
+      <node ref="U11" pin="3" pinfunction="EN" pintype="input"/>
+    </net>
+    <net code="4" name="+5V_DIG" class="Default">
+      <node ref="C1" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C14" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C21" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="FB1" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="L1" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R24" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U10" pin="3" pinfunction="VIN" pintype="power_in"/>
+      <node ref="U2" pin="10" pinfunction="5V" pintype="power_in"/>
+      <node ref="U2" pin="12" pinfunction="5V" pintype="power_in"/>
+      <node ref="U2" pin="2" pinfunction="5V" pintype="power_in"/>
+      <node ref="U2" pin="4" pinfunction="5V" pintype="power_in"/>
+      <node ref="U2" pin="6" pinfunction="5V" pintype="power_in"/>
+      <node ref="U2" pin="8" pinfunction="5V" pintype="power_in"/>
+      <node ref="U8" pin="3" pinfunction="VCC_5V" pintype="power_in"/>
+    </net>
+    <net code="5" name="+12V_ARRAY" class="Default">
+      <node ref="C11" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="C12" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="D2" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="P1" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="P2" pintype="passive"/>
+      <node ref="J1" pin="3" pinfunction="P3" pintype="passive"/>
+      <node ref="J1" pin="4" pinfunction="P4" pintype="passive"/>
+      <node ref="J1" pin="5" pinfunction="P5" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="P1" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="P2" pintype="passive"/>
+      <node ref="J2" pin="3" pinfunction="P3" pintype="passive"/>
+      <node ref="J2" pin="4" pinfunction="P4" pintype="passive"/>
+      <node ref="J2" pin="5" pinfunction="P5" pintype="passive"/>
+      <node ref="R23" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="R26" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U9" pin="3" pinfunction="VIN" pintype="power_in"/>
+    </net>
+    <net code="6" name="ADC_VINL" class="Default">
+      <node ref="C8" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="U8" pin="13" pinfunction="VINL" pintype="input"/>
+    </net>
+    <net code="7" name="ADC_VREF" class="Default">
+      <node ref="C9" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U8" pin="1" pinfunction="VREF" pintype="passive"/>
+    </net>
+    <net code="8" name="AFE_OUT" class="Default">
+      <node ref="C6" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C8" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U7" pin="6" pinfunction="IN2-" pintype="input"/>
+      <node ref="U7" pin="7" pinfunction="OUT2" pintype="output"/>
+    </net>
+    <net code="9" name="AGND" class="Default">
+      <node ref="C15" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C19" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C20" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C3" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C7" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C9" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="J6" pin="2" pinfunction="GND_SH" pintype="passive"/>
+      <node ref="J6" pin="4" pinfunction="GND_SH2" pintype="passive"/>
+      <node ref="R1" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R13" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R14" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R18" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="U11" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="U6" pin="4" pinfunction="V-" pintype="power_in"/>
+      <node ref="U7" pin="4" pinfunction="V-" pintype="power_in"/>
+      <node ref="U8" pin="14" pinfunction="VINR" pintype="input"/>
+      <node ref="U8" pin="2" pinfunction="AGND" pintype="power_in"/>
+    </net>
+    <net code="10" name="ARMED_OUT" class="Default">
+      <node ref="U2" pin="51" pinfunction="armed_out_C18" pintype="output"/>
+      <node ref="U3" pin="5" pinfunction="IO5_ARMED" pintype="input"/>
+    </net>
+    <net code="11" name="BUCK_BOOT" class="Default">
+      <node ref="C13" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U9" pin="6" pinfunction="BOOT" pintype="passive"/>
+    </net>
+    <net code="12" name="BUCK_EN" class="Default">
+      <node ref="R23" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="U9" pin="5" pinfunction="EN" pintype="input"/>
+    </net>
+    <net code="13" name="BUCK_FB" class="Default">
+      <node ref="R24" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R25" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U9" pin="4" pinfunction="FB" pintype="input"/>
+    </net>
+    <net code="14" name="BUCK_SW" class="Default">
+      <node ref="C13" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="L1" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U9" pin="2" pinfunction="SW" pintype="power_out"/>
+    </net>
+    <net code="15" name="BUF_ST" class="Default">
+      <node ref="R15" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U6" pin="6" pinfunction="IN2-" pintype="input"/>
+      <node ref="U6" pin="7" pinfunction="OUT2" pintype="output"/>
+    </net>
+    <net code="16" name="BUF_TH" class="Default">
+      <node ref="R17" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U6" pin="1" pinfunction="OUT1" pintype="output"/>
+      <node ref="U6" pin="2" pinfunction="IN1-" pintype="input"/>
+    </net>
+    <net code="17" name="COMMIT_BUSY_OUT" class="Default">
+      <node ref="U2" pin="54" pinfunction="commit_busy_out_M1" pintype="output"/>
+      <node ref="U3" pin="6" pinfunction="IO6_BUSY" pintype="input"/>
+    </net>
+    <net code="18" name="DBG_HB_LED" class="Default">
+      <node ref="R7" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U2" pin="41" pinfunction="dbg_hb_led_L2" pintype="output"/>
+    </net>
+    <net code="19" name="DIFF_INV" class="Default">
+      <node ref="R15" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R16" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U7" pin="2" pinfunction="IN1-" pintype="input"/>
+    </net>
+    <net code="20" name="DIFF_NON" class="Default">
+      <node ref="R17" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R18" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U7" pin="3" pinfunction="IN1+" pintype="input"/>
+    </net>
+    <net code="21" name="DIFF_OUT" class="Default">
+      <node ref="R16" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R19" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U7" pin="1" pinfunction="OUT1" pintype="output"/>
+    </net>
+    <net code="22" name="EN_GATE_IN" class="Default">
+      <node ref="R12" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U12" pin="4" pinfunction="Y" pintype="output"/>
+      <node ref="U2" pin="49" pinfunction="en_gate_in_K18" pintype="input"/>
+    </net>
+    <net code="23" name="ESP_EN" class="Default">
+      <node ref="C4" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="R6" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="U3" pin="3" pinfunction="EN" pintype="input"/>
+    </net>
+    <net code="24" name="ESTOP_N" class="Default">
+      <node ref="J5" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="R10" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="U12" pin="1" pinfunction="A" pintype="input"/>
+    </net>
+    <net code="25" name="FAULT_IN" class="Default">
+      <node ref="C5" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="R11" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="U2" pin="50" pinfunction="fault_in_W1" pintype="input"/>
+    </net>
+    <net code="26" name="FAULT_RAW" class="Default">
+      <node ref="R11" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U13" pin="4" pinfunction="Y" pintype="output"/>
+    </net>
+    <net code="27" name="GND" class="Default">
+      <node ref="C1" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C10" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C11" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C12" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C14" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C16" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C17" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C18" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C2" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C21" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C4" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="C5" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="D3" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="J1" pin="12" pinfunction="P12" pintype="passive"/>
+      <node ref="J1" pin="18" pinfunction="P18" pintype="passive"/>
+      <node ref="J1" pin="24" pinfunction="P24" pintype="passive"/>
+      <node ref="J1" pin="30" pinfunction="P30" pintype="passive"/>
+      <node ref="J1" pin="36" pinfunction="P36" pintype="passive"/>
+      <node ref="J1" pin="42" pinfunction="P42" pintype="passive"/>
+      <node ref="J1" pin="50" pinfunction="P50" pintype="passive"/>
+      <node ref="J1" pin="6" pinfunction="P6" pintype="passive"/>
+      <node ref="J2" pin="12" pinfunction="P12" pintype="passive"/>
+      <node ref="J2" pin="18" pinfunction="P18" pintype="passive"/>
+      <node ref="J2" pin="24" pinfunction="P24" pintype="passive"/>
+      <node ref="J2" pin="30" pinfunction="P30" pintype="passive"/>
+      <node ref="J2" pin="36" pinfunction="P36" pintype="passive"/>
+      <node ref="J2" pin="42" pinfunction="P42" pintype="passive"/>
+      <node ref="J2" pin="50" pinfunction="P50" pintype="passive"/>
+      <node ref="J2" pin="6" pinfunction="P6" pintype="passive"/>
+      <node ref="J3" pin="A1" pinfunction="GND" pintype="passive"/>
+      <node ref="J3" pin="A12" pinfunction="GND" pintype="passive"/>
+      <node ref="J3" pin="B1" pinfunction="GND" pintype="passive"/>
+      <node ref="J3" pin="B12" pinfunction="GND" pintype="passive"/>
+      <node ref="J3" pin="S1" pinfunction="SHIELD" pintype="passive"/>
+      <node ref="J4" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="J5" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R1" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="R12" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R22" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R25" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R27" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R7" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="U10" pin="1" pinfunction="GND" pintype="power_in"/>
+      <node ref="U12" pin="3" pinfunction="GND" pintype="power_in"/>
+      <node ref="U13" pin="3" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="1" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="105" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="106" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="107" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="108" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="11" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="157" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="158" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="199" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="200" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="3" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="39" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="40" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="5" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="55" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="56" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="7" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="9" pinfunction="GND" pintype="power_in"/>
+      <node ref="U3" pin="1" pinfunction="GND" pintype="power_in"/>
+      <node ref="U4" pin="1" pinfunction="GND" pintype="power_in"/>
+      <node ref="U4" pin="5" pinfunction="SDO" pintype="input"/>
+      <node ref="U4" pin="7" pinfunction="GND2" pintype="power_in"/>
+      <node ref="U5" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="U8" pin="10" pinfunction="MD0" pintype="input"/>
+      <node ref="U8" pin="11" pinfunction="MD1" pintype="input"/>
+      <node ref="U8" pin="12" pinfunction="FMT" pintype="input"/>
+      <node ref="U8" pin="5" pinfunction="DGND" pintype="power_in"/>
+      <node ref="U9" pin="1" pinfunction="GND" pintype="power_in"/>
+    </net>
+    <net code="28" name="HW_SAFE_N_OUT" class="Default">
+      <node ref="U2" pin="57" pinfunction="hw_safe_n_out_T18" pintype="output"/>
+      <node ref="U3" pin="7" pinfunction="IO7_SAFE" pintype="input"/>
+    </net>
+    <net code="29" name="I2C_SCL" class="Default">
+      <node ref="R9" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="U3" pin="12" pinfunction="IO9_SCL" pintype="output"/>
+      <node ref="U4" pin="4" pinfunction="SCK" pintype="input"/>
+    </net>
+    <net code="30" name="I2C_SDA" class="Default">
+      <node ref="R8" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="U3" pin="11" pinfunction="IO8_SDA" pintype="bidirectional"/>
+      <node ref="U4" pin="3" pinfunction="SDI" pintype="bidirectional"/>
+    </net>
+    <net code="31" name="I2S_BCK" class="Default">
+      <node ref="U3" pin="8" pinfunction="IO15_I2S_BCK" pintype="output"/>
+      <node ref="U8" pin="6" pinfunction="SCKI" pintype="input"/>
+      <node ref="U8" pin="8" pinfunction="BCK" pintype="input"/>
+    </net>
+    <net code="32" name="I2S_DIN" class="Default">
+      <node ref="U3" pin="10" pinfunction="IO17_I2S_DIN" pintype="input"/>
+      <node ref="U8" pin="9" pinfunction="DOUT" pintype="output"/>
+    </net>
+    <net code="33" name="I2S_LRCK" class="Default">
+      <node ref="U3" pin="9" pinfunction="IO16_I2S_LRCK" pintype="output"/>
+      <node ref="U8" pin="7" pinfunction="LRCK" pintype="input"/>
+    </net>
+    <net code="34" name="MCU_CS_N" class="Default">
+      <node ref="R2" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U3" pin="18" pinfunction="IO10_CSN" pintype="output"/>
+    </net>
+    <net code="35" name="MCU_MISO" class="Default">
+      <node ref="R5" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U3" pin="21" pinfunction="IO13_MISO" pintype="input"/>
+    </net>
+    <net code="36" name="MCU_MOSI" class="Default">
+      <node ref="R3" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U3" pin="19" pinfunction="IO11_MOSI" pintype="output"/>
+    </net>
+    <net code="37" name="MCU_SCLK" class="Default">
+      <node ref="R4" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U3" pin="20" pinfunction="IO12_SCLK" pintype="output"/>
+    </net>
+    <net code="38" name="PD_CFG" class="Default">
+      <node ref="R22" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="CFG" pintype="input"/>
+    </net>
+    <net code="39" name="PD_VDD" class="Default">
+      <node ref="C10" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="R21" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="VDD" pintype="power_in"/>
+    </net>
+    <net code="40" name="PG_12V" class="Default">
+      <node ref="R28" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="U12" pin="2" pinfunction="B" pintype="input"/>
+      <node ref="U13" pin="2" pinfunction="A" pintype="input"/>
+      <node ref="U5" pin="1" pinfunction="RESET" pintype="open_collector"/>
+    </net>
+    <net code="41" name="PWM_N_0" class="Default">
+      <node ref="J1" pin="8" pinfunction="P8" pintype="passive"/>
+      <node ref="U2" pin="60" pinfunction="pwm_n[0]_N3" pintype="output"/>
+    </net>
+    <net code="42" name="PWM_N_1" class="Default">
+      <node ref="J1" pin="10" pinfunction="P10" pintype="passive"/>
+      <node ref="U2" pin="62" pinfunction="pwm_n[1]_T2" pintype="output"/>
+    </net>
+    <net code="43" name="PWM_N_2" class="Default">
+      <node ref="J1" pin="13" pinfunction="P13" pintype="passive"/>
+      <node ref="U2" pin="64" pinfunction="pwm_n[2]_M3" pintype="output"/>
+    </net>
+    <net code="44" name="PWM_N_3" class="Default">
+      <node ref="J1" pin="15" pinfunction="P15" pintype="passive"/>
+      <node ref="U2" pin="66" pinfunction="pwm_n[3]_T3" pintype="output"/>
+    </net>
+    <net code="45" name="PWM_N_4" class="Default">
+      <node ref="J1" pin="17" pinfunction="P17" pintype="passive"/>
+      <node ref="U2" pin="68" pinfunction="pwm_n[4]_R3" pintype="output"/>
+    </net>
+    <net code="46" name="PWM_N_5" class="Default">
+      <node ref="J1" pin="20" pinfunction="P20" pintype="passive"/>
+      <node ref="U2" pin="70" pinfunction="pwm_n[5]_N4" pintype="output"/>
+    </net>
+    <net code="47" name="PWM_N_6" class="Default">
+      <node ref="J1" pin="22" pinfunction="P22" pintype="passive"/>
+      <node ref="U2" pin="72" pinfunction="pwm_n[6]_M4" pintype="output"/>
+    </net>
+    <net code="48" name="PWM_N_7" class="Default">
+      <node ref="J1" pin="25" pinfunction="P25" pintype="passive"/>
+      <node ref="U2" pin="74" pinfunction="pwm_n[7]_L4" pintype="output"/>
+    </net>
+    <net code="49" name="PWM_N_8" class="Default">
+      <node ref="J1" pin="27" pinfunction="P27" pintype="passive"/>
+      <node ref="U2" pin="76" pinfunction="pwm_n[8]_L5" pintype="output"/>
+    </net>
+    <net code="50" name="PWM_N_9" class="Default">
+      <node ref="J1" pin="29" pinfunction="P29" pintype="passive"/>
+      <node ref="U2" pin="78" pinfunction="pwm_n[9]_P16" pintype="output"/>
+    </net>
+    <net code="51" name="PWM_N_10" class="Default">
+      <node ref="J1" pin="32" pinfunction="P32" pintype="passive"/>
+      <node ref="U2" pin="80" pinfunction="pwm_n[10]_J16" pintype="output"/>
+    </net>
+    <net code="52" name="PWM_N_11" class="Default">
+      <node ref="J1" pin="34" pinfunction="P34" pintype="passive"/>
+      <node ref="U2" pin="82" pinfunction="pwm_n[11]_J18" pintype="output"/>
+    </net>
+    <net code="53" name="PWM_N_12" class="Default">
+      <node ref="J1" pin="37" pinfunction="P37" pintype="passive"/>
+      <node ref="U2" pin="84" pinfunction="pwm_n[12]_J17" pintype="output"/>
+    </net>
+    <net code="54" name="PWM_N_13" class="Default">
+      <node ref="J1" pin="39" pinfunction="P39" pintype="passive"/>
+      <node ref="U2" pin="86" pinfunction="pwm_n[13]_H18" pintype="output"/>
+    </net>
+    <net code="55" name="PWM_N_14" class="Default">
+      <node ref="J1" pin="41" pinfunction="P41" pintype="passive"/>
+      <node ref="U2" pin="88" pinfunction="pwm_n[14]_H17" pintype="output"/>
+    </net>
+    <net code="56" name="PWM_N_15" class="Default">
+      <node ref="J1" pin="44" pinfunction="P44" pintype="passive"/>
+      <node ref="U2" pin="90" pinfunction="pwm_n[15]_G18" pintype="output"/>
+    </net>
+    <net code="57" name="PWM_N_16" class="Default">
+      <node ref="J1" pin="46" pinfunction="P46" pintype="passive"/>
+      <node ref="U2" pin="92" pinfunction="pwm_n[16]_H16" pintype="output"/>
+    </net>
+    <net code="58" name="PWM_N_17" class="Default">
+      <node ref="J1" pin="48" pinfunction="P48" pintype="passive"/>
+      <node ref="U2" pin="94" pinfunction="pwm_n[17]_F18" pintype="output"/>
+    </net>
+    <net code="59" name="PWM_N_18" class="Default">
+      <node ref="J2" pin="7" pinfunction="P7" pintype="passive"/>
+      <node ref="U2" pin="96" pinfunction="pwm_n[18]_G16" pintype="output"/>
+    </net>
+    <net code="60" name="PWM_N_19" class="Default">
+      <node ref="J2" pin="9" pinfunction="P9" pintype="passive"/>
+      <node ref="U2" pin="98" pinfunction="pwm_n[19]_E18" pintype="output"/>
+    </net>
+    <net code="61" name="PWM_N_20" class="Default">
+      <node ref="J2" pin="11" pinfunction="P11" pintype="passive"/>
+      <node ref="U2" pin="100" pinfunction="pwm_n[20]_F17" pintype="output"/>
+    </net>
+    <net code="62" name="PWM_N_21" class="Default">
+      <node ref="J2" pin="14" pinfunction="P14" pintype="passive"/>
+      <node ref="U2" pin="102" pinfunction="pwm_n[21]_F16" pintype="output"/>
+    </net>
+    <net code="63" name="PWM_N_22" class="Default">
+      <node ref="J2" pin="16" pinfunction="P16" pintype="passive"/>
+      <node ref="U2" pin="104" pinfunction="pwm_n[22]_E16" pintype="output"/>
+    </net>
+    <net code="64" name="PWM_N_23" class="Default">
+      <node ref="J2" pin="19" pinfunction="P19" pintype="passive"/>
+      <node ref="U2" pin="110" pinfunction="pwm_n[23]_E17" pintype="output"/>
+    </net>
+    <net code="65" name="PWM_N_24" class="Default">
+      <node ref="J2" pin="21" pinfunction="P21" pintype="passive"/>
+      <node ref="U2" pin="112" pinfunction="pwm_n[24]_D18" pintype="output"/>
+    </net>
+    <net code="66" name="PWM_N_25" class="Default">
+      <node ref="J2" pin="23" pinfunction="P23" pintype="passive"/>
+      <node ref="U2" pin="114" pinfunction="pwm_n[25]_D17" pintype="output"/>
+    </net>
+    <net code="67" name="PWM_N_26" class="Default">
+      <node ref="J2" pin="26" pinfunction="P26" pintype="passive"/>
+      <node ref="U2" pin="116" pinfunction="pwm_n[26]_G5" pintype="output"/>
+    </net>
+    <net code="68" name="PWM_N_27" class="Default">
+      <node ref="J2" pin="28" pinfunction="P28" pintype="passive"/>
+      <node ref="U2" pin="118" pinfunction="pwm_n[27]_D16" pintype="output"/>
+    </net>
+    <net code="69" name="PWM_N_28" class="Default">
+      <node ref="J2" pin="31" pinfunction="P31" pintype="passive"/>
+      <node ref="U2" pin="120" pinfunction="pwm_n[28]_F5" pintype="output"/>
+    </net>
+    <net code="70" name="PWM_N_29" class="Default">
+      <node ref="J2" pin="33" pinfunction="P33" pintype="passive"/>
+      <node ref="U2" pin="122" pinfunction="pwm_n[29]_E6" pintype="output"/>
+    </net>
+    <net code="71" name="PWM_N_30" class="Default">
+      <node ref="J2" pin="35" pinfunction="P35" pintype="passive"/>
+      <node ref="U2" pin="124" pinfunction="pwm_n[30]_E5" pintype="output"/>
+    </net>
+    <net code="72" name="PWM_N_31" class="Default">
+      <node ref="J2" pin="38" pinfunction="P38" pintype="passive"/>
+      <node ref="U2" pin="126" pinfunction="pwm_n[31]_F4" pintype="output"/>
+    </net>
+    <net code="73" name="PWM_N_32" class="Default">
+      <node ref="J2" pin="40" pinfunction="P40" pintype="passive"/>
+      <node ref="U2" pin="128" pinfunction="pwm_n[32]_E4" pintype="output"/>
+    </net>
+    <net code="74" name="PWM_N_33" class="Default">
+      <node ref="J2" pin="43" pinfunction="P43" pintype="passive"/>
+      <node ref="U2" pin="130" pinfunction="pwm_n[33]_F1" pintype="output"/>
+    </net>
+    <net code="75" name="PWM_N_34" class="Default">
+      <node ref="J2" pin="45" pinfunction="P45" pintype="passive"/>
+      <node ref="U2" pin="132" pinfunction="pwm_n[34]_F3" pintype="output"/>
+    </net>
+    <net code="76" name="PWM_N_35" class="Default">
+      <node ref="J2" pin="47" pinfunction="P47" pintype="passive"/>
+      <node ref="U2" pin="134" pinfunction="pwm_n[35]_G3" pintype="output"/>
+    </net>
+    <net code="77" name="PWM_N_36" class="Default">
+      <node ref="J2" pin="49" pinfunction="P49" pintype="passive"/>
+      <node ref="U2" pin="136" pinfunction="pwm_n[36]_H3" pintype="output"/>
+    </net>
+    <net code="78" name="PWM_P_0" class="Default">
+      <node ref="J1" pin="7" pinfunction="P7" pintype="passive"/>
+      <node ref="U2" pin="59" pinfunction="pwm_p[0]_R18" pintype="output"/>
+    </net>
+    <net code="79" name="PWM_P_1" class="Default">
+      <node ref="J1" pin="9" pinfunction="P9" pintype="passive"/>
+      <node ref="U2" pin="61" pinfunction="pwm_p[1]_R17" pintype="output"/>
+    </net>
+    <net code="80" name="PWM_P_2" class="Default">
+      <node ref="J1" pin="11" pinfunction="P11" pintype="passive"/>
+      <node ref="U2" pin="63" pinfunction="pwm_p[2]_P17" pintype="output"/>
+    </net>
+    <net code="81" name="PWM_P_3" class="Default">
+      <node ref="J1" pin="14" pinfunction="P14" pintype="passive"/>
+      <node ref="U2" pin="65" pinfunction="pwm_p[3]_M17" pintype="output"/>
+    </net>
+    <net code="82" name="PWM_P_4" class="Default">
+      <node ref="J1" pin="16" pinfunction="P16" pintype="passive"/>
+      <node ref="U2" pin="67" pinfunction="pwm_p[4]_T17" pintype="output"/>
+    </net>
+    <net code="83" name="PWM_P_5" class="Default">
+      <node ref="J1" pin="19" pinfunction="P19" pintype="passive"/>
+      <node ref="U2" pin="69" pinfunction="pwm_p[5]_U18" pintype="output"/>
+    </net>
+    <net code="84" name="PWM_P_6" class="Default">
+      <node ref="J1" pin="21" pinfunction="P21" pintype="passive"/>
+      <node ref="U2" pin="71" pinfunction="pwm_p[6]_U17" pintype="output"/>
+    </net>
+    <net code="85" name="PWM_P_7" class="Default">
+      <node ref="J1" pin="23" pinfunction="P23" pintype="passive"/>
+      <node ref="U2" pin="73" pinfunction="pwm_p[7]_P18" pintype="output"/>
+    </net>
+    <net code="86" name="PWM_P_8" class="Default">
+      <node ref="J1" pin="26" pinfunction="P26" pintype="passive"/>
+      <node ref="U2" pin="75" pinfunction="pwm_p[8]_N17" pintype="output"/>
+    </net>
+    <net code="87" name="PWM_P_9" class="Default">
+      <node ref="J1" pin="28" pinfunction="P28" pintype="passive"/>
+      <node ref="U2" pin="77" pinfunction="pwm_p[9]_N18" pintype="output"/>
+    </net>
+    <net code="88" name="PWM_P_10" class="Default">
+      <node ref="J1" pin="31" pinfunction="P31" pintype="passive"/>
+      <node ref="U2" pin="79" pinfunction="pwm_p[10]_M18" pintype="output"/>
+    </net>
+    <net code="89" name="PWM_P_11" class="Default">
+      <node ref="J1" pin="33" pinfunction="P33" pintype="passive"/>
+      <node ref="U2" pin="81" pinfunction="pwm_p[11]_L20" pintype="output"/>
+    </net>
+    <net code="90" name="PWM_P_12" class="Default">
+      <node ref="J1" pin="35" pinfunction="P35" pintype="passive"/>
+      <node ref="U2" pin="83" pinfunction="pwm_p[12]_L18" pintype="output"/>
+    </net>
+    <net code="91" name="PWM_P_13" class="Default">
+      <node ref="J1" pin="38" pinfunction="P38" pintype="passive"/>
+      <node ref="U2" pin="85" pinfunction="pwm_p[13]_K20" pintype="output"/>
+    </net>
+    <net code="92" name="PWM_P_14" class="Default">
+      <node ref="J1" pin="40" pinfunction="P40" pintype="passive"/>
+      <node ref="U2" pin="87" pinfunction="pwm_p[14]_K19" pintype="output"/>
+    </net>
+    <net code="93" name="PWM_P_15" class="Default">
+      <node ref="J1" pin="43" pinfunction="P43" pintype="passive"/>
+      <node ref="U2" pin="89" pinfunction="pwm_p[15]_J20" pintype="output"/>
+    </net>
+    <net code="94" name="PWM_P_16" class="Default">
+      <node ref="J1" pin="45" pinfunction="P45" pintype="passive"/>
+      <node ref="U2" pin="91" pinfunction="pwm_p[16]_J19" pintype="output"/>
+    </net>
+    <net code="95" name="PWM_P_17" class="Default">
+      <node ref="J1" pin="47" pinfunction="P47" pintype="passive"/>
+      <node ref="U2" pin="93" pinfunction="pwm_p[17]_H20" pintype="output"/>
+    </net>
+    <net code="96" name="PWM_P_18" class="Default">
+      <node ref="J1" pin="49" pinfunction="P49" pintype="passive"/>
+      <node ref="U2" pin="95" pinfunction="pwm_p[18]_G20" pintype="output"/>
+    </net>
+    <net code="97" name="PWM_P_19" class="Default">
+      <node ref="J2" pin="8" pinfunction="P8" pintype="passive"/>
+      <node ref="U2" pin="97" pinfunction="pwm_p[19]_G19" pintype="output"/>
+    </net>
+    <net code="98" name="PWM_P_20" class="Default">
+      <node ref="J2" pin="10" pinfunction="P10" pintype="passive"/>
+      <node ref="U2" pin="99" pinfunction="pwm_p[20]_F20" pintype="output"/>
+    </net>
+    <net code="99" name="PWM_P_21" class="Default">
+      <node ref="J2" pin="13" pinfunction="P13" pintype="passive"/>
+      <node ref="U2" pin="101" pinfunction="pwm_p[21]_F19" pintype="output"/>
+    </net>
+    <net code="100" name="PWM_P_22" class="Default">
+      <node ref="J2" pin="15" pinfunction="P15" pintype="passive"/>
+      <node ref="U2" pin="103" pinfunction="pwm_p[22]_E20" pintype="output"/>
+    </net>
+    <net code="101" name="PWM_P_23" class="Default">
+      <node ref="J2" pin="17" pinfunction="P17" pintype="passive"/>
+      <node ref="U2" pin="109" pinfunction="pwm_p[23]_E19" pintype="output"/>
+    </net>
+    <net code="102" name="PWM_P_24" class="Default">
+      <node ref="J2" pin="20" pinfunction="P20" pintype="passive"/>
+      <node ref="U2" pin="111" pinfunction="pwm_p[24]_D20" pintype="output"/>
+    </net>
+    <net code="103" name="PWM_P_25" class="Default">
+      <node ref="J2" pin="22" pinfunction="P22" pintype="passive"/>
+      <node ref="U2" pin="113" pinfunction="pwm_p[25]_D19" pintype="output"/>
+    </net>
+    <net code="104" name="PWM_P_26" class="Default">
+      <node ref="J2" pin="25" pinfunction="P25" pintype="passive"/>
+      <node ref="U2" pin="115" pinfunction="pwm_p[26]_C20" pintype="output"/>
+    </net>
+    <net code="105" name="PWM_P_27" class="Default">
+      <node ref="J2" pin="27" pinfunction="P27" pintype="passive"/>
+      <node ref="U2" pin="117" pinfunction="pwm_p[27]_B20" pintype="output"/>
+    </net>
+    <net code="106" name="PWM_P_28" class="Default">
+      <node ref="J2" pin="29" pinfunction="P29" pintype="passive"/>
+      <node ref="U2" pin="119" pinfunction="pwm_p[28]_B19" pintype="output"/>
+    </net>
+    <net code="107" name="PWM_P_29" class="Default">
+      <node ref="J2" pin="32" pinfunction="P32" pintype="passive"/>
+      <node ref="U2" pin="121" pinfunction="pwm_p[29]_B18" pintype="output"/>
+    </net>
+    <net code="108" name="PWM_P_30" class="Default">
+      <node ref="J2" pin="34" pinfunction="P34" pintype="passive"/>
+      <node ref="U2" pin="123" pinfunction="pwm_p[30]_A19" pintype="output"/>
+    </net>
+    <net code="109" name="PWM_P_31" class="Default">
+      <node ref="J2" pin="37" pinfunction="P37" pintype="passive"/>
+      <node ref="U2" pin="125" pinfunction="pwm_p[31]_C17" pintype="output"/>
+    </net>
+    <net code="110" name="PWM_P_32" class="Default">
+      <node ref="J2" pin="39" pinfunction="P39" pintype="passive"/>
+      <node ref="U2" pin="127" pinfunction="pwm_p[32]_A18" pintype="output"/>
+    </net>
+    <net code="111" name="PWM_P_33" class="Default">
+      <node ref="J2" pin="41" pinfunction="P41" pintype="passive"/>
+      <node ref="U2" pin="129" pinfunction="pwm_p[33]_D3" pintype="output"/>
+    </net>
+    <net code="112" name="PWM_P_34" class="Default">
+      <node ref="J2" pin="44" pinfunction="P44" pintype="passive"/>
+      <node ref="U2" pin="131" pinfunction="pwm_p[34]_C4" pintype="output"/>
+    </net>
+    <net code="113" name="PWM_P_35" class="Default">
+      <node ref="J2" pin="46" pinfunction="P46" pintype="passive"/>
+      <node ref="U2" pin="133" pinfunction="pwm_p[35]_B4" pintype="output"/>
+    </net>
+    <net code="114" name="PWM_P_36" class="Default">
+      <node ref="J2" pin="48" pinfunction="P48" pintype="passive"/>
+      <node ref="U2" pin="135" pinfunction="pwm_p[36]_C3" pintype="output"/>
+    </net>
+    <net code="115" name="RST_N" class="Default">
+      <node ref="U2" pin="48" pinfunction="rst_n_Y2" pintype="input"/>
+      <node ref="U3" pin="4" pinfunction="IO4_RSTN" pintype="bidirectional"/>
+      <node ref="U5" pin="3" pinfunction="MR" pintype="input"/>
+    </net>
+    <net code="116" name="SK_N1" class="Default">
+      <node ref="C6" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="R19" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R20" pin="1" pinfunction="1" pintype="passive"/>
+    </net>
+    <net code="117" name="SK_N2" class="Default">
+      <node ref="C7" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="R20" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="U7" pin="5" pinfunction="IN2+" pintype="input"/>
+    </net>
+    <net code="118" name="SPI_CS_N" class="Default">
+      <node ref="R2" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="U2" pin="58" pinfunction="spi_cs_n_N2" pintype="input"/>
+    </net>
+    <net code="119" name="SPI_MISO" class="Default">
+      <node ref="R5" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="U2" pin="46" pinfunction="spi_miso_U1" pintype="output"/>
+    </net>
+    <net code="120" name="SPI_MOSI" class="Default">
+      <node ref="R3" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="U2" pin="44" pinfunction="spi_mosi_T1" pintype="input"/>
+    </net>
+    <net code="121" name="SPI_SCLK" class="Default">
+      <node ref="R4" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="U2" pin="42" pinfunction="spi_sclk_R1" pintype="input"/>
+    </net>
+    <net code="122" name="STR_IN" class="Default">
+      <node ref="J6" pin="3" pinfunction="STR+" pintype="passive"/>
+      <node ref="R14" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U6" pin="5" pinfunction="IN2+" pintype="input"/>
+    </net>
+    <net code="123" name="THY_IN" class="Default">
+      <node ref="J6" pin="1" pinfunction="THY+" pintype="passive"/>
+      <node ref="R13" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U6" pin="3" pinfunction="IN1+" pintype="input"/>
+    </net>
+    <net code="124" name="USB_CC1" class="Default">
+      <node ref="J3" pin="A5" pinfunction="CC1" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="CC1" pintype="bidirectional"/>
+    </net>
+    <net code="125" name="USB_CC2" class="Default">
+      <node ref="J3" pin="B5" pinfunction="CC2" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="CC2" pintype="bidirectional"/>
+    </net>
+    <net code="126" name="USB_DN" class="Default">
+      <node ref="J3" pin="A7" pinfunction="DN1" pintype="passive"/>
+      <node ref="J3" pin="B7" pinfunction="DN2" pintype="passive"/>
+      <node ref="U3" pin="13" pinfunction="USB_DN" pintype="bidirectional"/>
+    </net>
+    <net code="127" name="USB_DP" class="Default">
+      <node ref="J3" pin="A6" pinfunction="DP1" pintype="passive"/>
+      <node ref="J3" pin="B6" pinfunction="DP2" pintype="passive"/>
+      <node ref="U3" pin="14" pinfunction="USB_DP" pintype="bidirectional"/>
+    </net>
+    <net code="128" name="UVLO_SENSE" class="Default">
+      <node ref="R26" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="R27" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U5" pin="5" pinfunction="SENSE" pintype="input"/>
+    </net>
+    <net code="129" name="VBAT_3S" class="Default">
+      <node ref="D2" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="1" pintype="passive"/>
+    </net>
+    <net code="130" name="VBUS_12V" class="Default">
+      <node ref="D1" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="J3" pin="A4" pinfunction="VBUS" pintype="passive"/>
+      <node ref="J3" pin="A9" pinfunction="VBUS" pintype="passive"/>
+      <node ref="J3" pin="B4" pinfunction="VBUS" pintype="passive"/>
+      <node ref="J3" pin="B9" pinfunction="VBUS" pintype="passive"/>
+      <node ref="R21" pin="1" pinfunction="1" pintype="passive"/>
+    </net>
+    <net code="131" name="unconnected-(J3-SBU1-PadA8)" class="Default">
+      <node ref="J3" pin="A8" pinfunction="SBU1" pintype="passive+no_connect"/>
+    </net>
+    <net code="132" name="unconnected-(J3-SBU2-PadB8)" class="Default">
+      <node ref="J3" pin="B8" pinfunction="SBU2" pintype="passive+no_connect"/>
+    </net>
+    <net code="133" name="unconnected-(U1-PG-Pad3)" class="Default">
+      <node ref="U1" pin="3" pinfunction="PG" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="134" name="unconnected-(U5-CT-Pad4)" class="Default">
+      <node ref="U5" pin="4" pinfunction="CT" pintype="passive+no_connect"/>
+    </net>
+    <net code="135" name="unconnected-(U11-NC-Pad4)" class="Default">
+      <node ref="U11" pin="4" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="136" name="unconnected-(U13-NC-Pad1)" class="Default">
+      <node ref="U13" pin="1" pinfunction="NC" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

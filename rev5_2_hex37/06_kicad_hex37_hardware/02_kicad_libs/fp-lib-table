@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "PA_HEX37")(type "KiCad")(uri "${KIPRJMOD}/../02_kicad_libs/phonic_aegis_hex37.pretty")(options "")(descr "Phonic Aegis Hex-37 Footprints"))
+)

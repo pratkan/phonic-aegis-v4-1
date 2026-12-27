@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "filename": "hex37_carrier.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.127,
+        "track_width": 0.2,
+        "via_diameter": 0.5,
+        "via_drill": 0.25,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1
+      }
+    ],
+    "meta": {
+      "version": 3
+    }
+  },
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.127,
+        "min_track_width": 0.127,
+        "min_via_diameter": 0.45,
+        "min_via_annular_width": 0.125,
+        "min_through_hole_diameter": 0.25,
+        "min_copper_edge_clearance": 0.3,
+        "min_silk_clearance": 0.0
+      },
+      "rule_severities": {
+        "silk_over_copper": "ignore",
+        "silk_overlap": "ignore",
+        "silk_edge_clearance": "ignore",
+        "lib_footprint_mismatch": "ignore",
+        "lib_footprint_issues": "ignore"
+      }
+    }
+  }
+}

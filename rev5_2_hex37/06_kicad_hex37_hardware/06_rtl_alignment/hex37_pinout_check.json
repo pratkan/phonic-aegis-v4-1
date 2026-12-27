@@ -1,0 +1,14 @@
+{
+  "target_fpga": "LFE5U-45F-6BG381C (Colorlight i9 v7.2)",
+  "bitstream_file": "phonic_aegis_hex37_i9.bit",
+  "bitstream_bytes": 268067,
+  "fmax_100m_domain_mhz": 102.47,
+  "timing_pass": true,
+  "lut4_used": 5819,
+  "ff_used": 3819,
+  "dp16kd_used": 0,
+  "checked_ctrl_nets": 11,
+  "checked_pwm_chains": 74,
+  "mismatches": [],
+  "gate6_pass": true
+}

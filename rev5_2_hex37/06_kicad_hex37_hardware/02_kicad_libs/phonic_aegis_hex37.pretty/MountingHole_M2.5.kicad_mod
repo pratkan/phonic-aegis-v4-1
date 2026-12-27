@@ -1,0 +1,9 @@
+(footprint "MountingHole_M2.5"
+  (version 20241229)
+  (generator "pa_hex37")
+  (layer "F.Cu")
+  (descr "M2.5 Standoff")
+  (property "Reference" "REF**" (at 0 -3 0) (layer "F.SilkS") (effects (font (size 0.8 0.8) (thickness 0.12))))
+  (property "Value" "MountingHole_M2.5" (at 0 3 0) (layer "F.Fab") (effects (font (size 0.8 0.8) (thickness 0.12))))
+  (pad "1" thru_hole circle (at 0 0) (size 4.8 4.8) (drill 2.7) (layers "*.Cu" "*.Mask"))
+)

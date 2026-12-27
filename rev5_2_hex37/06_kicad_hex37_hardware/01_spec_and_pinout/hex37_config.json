@@ -1,0 +1,25 @@
+{
+  "project": "Phonic Aegis v5.2 \u2014 Hex-37 Wearable Hardware",
+  "board_diameter_mm": 90.0,
+  "active_aperture_mm": 71.4,
+  "n_channels": 37,
+  "pitch_mm": 10.2,
+  "fpga_som": {
+    "module": "Colorlight i9 v7.2 (LFE5U-45F-6BG381C)",
+    "clk_ball": "P3",
+    "clk_mhz": 25.0,
+    "pll_mhz": 100.0,
+    "pin_source": "wuxx_colorlight_i9_v72_sodimm200"
+  },
+  "host_mcu": {
+    "module": "ESP32-S3-WROOM-1-N16R8",
+    "adc_i2s": "PCM1808PWR",
+    "env_sensor": "BME680"
+  },
+  "power_budget": {
+    "v_in_v": 12.0,
+    "array_w": 4.32,
+    "logic_w": 1.4,
+    "total_w": 5.72
+  }
+}

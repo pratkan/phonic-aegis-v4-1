@@ -1,0 +1,44 @@
+{
+  "verilator": {
+    "status_hex": "0x3412035",
+    "armed": true,
+    "mode_act": 2,
+    "d45": 0,
+    "d0": 1161,
+    "ch_cycles": 43680000,
+    "shoot_errs": 0,
+    "min_dt_ns": 4170,
+    "max_simul": 6,
+    "kill_ms": 4.3,
+    "kill_nz": 0,
+    "hw_safe_after": 0,
+    "armed_after": 0
+  },
+  "spice_ss": {
+    "v45_rms": 9.642,
+    "i45_ma": 9.214,
+    "p45_ac_mw": 84.9,
+    "p45_tot_mw": 115.69,
+    "v0_rms": 4.826,
+    "i0_ma": 2.753,
+    "p0_tot_mw": 37.39,
+    "hann_ratio": 0.299,
+    "h3_v_dbc": -71.94,
+    "h3_i_dbc": -98.06
+  },
+  "pdn_91ch": {
+    "vbus_min": 11.984,
+    "vbus_max": 11.993,
+    "droop_mv": 16.5
+  },
+  "berktay_spice": {
+    "thd_2to4k_pct": 9.293,
+    "h2_dbc": -22.65,
+    "h3_dbc": -25.5
+  },
+  "async_kill": {
+    "drv_off_ns": 120.0,
+    "total_est_ns": 131.7,
+    "ringdown_20db_us": 201.3
+  }
+}

@@ -1,0 +1,32 @@
+* Tier 2 Step 0: Standalone TC4427 + MA40S4S 3-Level BTL Sanity Check
+.include tc4427_ma40s4s_bvd.inc
+
+* 12 V Rail with realistic PDN impedance (15 mOhm ESR + 8 nH trace + 100nF local MLCC)
+V_sup vdd_src 0 DC 12.0
+R_pdn vdd_src vdd_n1 0.015
+L_pdn vdd_n1 vdd_loc 8n
+C_dec vdd_loc 0 100n
+
+* Ideal 3-level BTL 40 kHz test pulses (T = 25 us, D = 833/1250 -> pulse = 8.33 us)
+V_p pwm_p 0 PULSE(0 3.3 0u 5n 5n 8.33u 25u)
+V_n pwm_n 0 PULSE(0 3.3 12.5u 5n 5n 8.33u 25u)
+
+X_drv pwm_p pwm_n out_p out_n vdd_loc 0 TC4427_BTL
+X_pzo out_p out_n MA40S4S_BVD
+
+.tran 20n 1.2m 0 20n
+.control
+  set noaskquit
+  run
+  meas tran v_piezo_rms RMS v(out_p,out_n) from=1.0m to=1.2m
+  meas tran i_mot_rms   RMS i(V.X_pzo.V_msense) from=1.0m to=1.2m
+  meas tran p_sup_avg   AVG par('-v(vdd_src)*i(V_sup)') from=1.0m to=1.2m
+  meas tran vdd_min     MIN v(vdd_loc) from=1.0m to=1.2m
+  meas tran vdd_max     MAX v(vdd_loc) from=1.0m to=1.2m
+  let p_acoustic = i_mot_rms * i_mot_rms * 1000
+  let p_sw_driver = p_sup_avg - p_acoustic
+  echo "=== NGSPICE_BVD_SANITY_OK ==="
+  print v_piezo_rms i_mot_rms p_acoustic p_sw_driver p_sup_avg vdd_min vdd_max
+  quit
+.endc
+.end

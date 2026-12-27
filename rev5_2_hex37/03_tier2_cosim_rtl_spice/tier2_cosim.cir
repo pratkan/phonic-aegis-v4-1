@@ -1,0 +1,54 @@
+Phonic Aegis v5.2 Tier 2 Full-Chain RTL-to-SPICE Co-Simulation
+.include tc4427_ma40s4s_bvd.inc
+.include pwl_ch45_p.inc
+.include pwl_ch45_n.inc
+.include pwl_ch0_p.inc
+.include pwl_ch0_n.inc
+.include pwl_pdn_89ch.inc
+
+V_reg vdd_src 0 DC 12.0
+R_reg vdd_src vdd_r1 0.020
+L_reg vdd_r1 vdd_bus 15n
+C_bulk vdd_bus gnd_b 470u
+R_esr_b gnd_b 0 0.030
+C_mlcc vdd_bus 0 100u
+
+L_loc45 vdd_bus vdd_loc45 4n
+C_loc45 vdd_loc45 0 100n
+V_meas45 vdd_loc45 vdd_45 0
+
+L_loc0 vdd_bus vdd_loc0 4n
+C_loc0 vdd_loc0 0 100n
+V_meas0 vdd_loc0 vdd_0 0
+
+X_drv45 pwm_p45 pwm_n45 out_p45 out_n45 vdd_45 0 TC4427_BTL
+X_pzo45 out_p45 out_n45 MA40S4S_BVD
+X_drv0 pwm_p0 pwm_n0 out_p0 out_n0 vdd_0 0 TC4427_BTL
+X_pzo0 out_p0 out_n0 MA40S4S_BVD
+
+.tran 40n 4.8m 0 40n
+.control
+  set noaskquit
+  set wr_singlescale
+  set wr_vecnames
+  run
+  let vdiff45 = v(out_p45) - v(out_n45)
+  let vdiff0  = v(out_p0)  - v(out_n0)
+  let imot45  = i(v.x_pzo45.v_msense)
+  let imot0   = i(v.x_pzo0.v_msense)
+  let p45_inst = v(vdd_45) * i(v_meas45)
+  let p0_inst  = v(vdd_0)  * i(v_meas0)
+  meas tran v45_rms  RMS vdiff45  from=0.8m to=1.2m
+  meas tran i45_rms  RMS imot45   from=0.8m to=1.2m
+  meas tran p45_avg  AVG p45_inst from=0.8m to=1.2m
+  meas tran v0_rms   RMS vdiff0   from=0.8m to=1.2m
+  meas tran i0_rms   RMS imot0    from=0.8m to=1.2m
+  meas tran p0_avg   AVG p0_inst  from=0.8m to=1.2m
+  meas tran vbus_min MIN v(vdd_bus) from=0.2m to=4.2m
+  meas tran vbus_max MAX v(vdd_bus) from=0.2m to=4.2m
+  wrdata tier2_spice.dat v(pwm_p45) v(pwm_n45) vdiff45 imot45 vdiff0 imot0 v(vdd_bus)
+  echo "NGSPICE_TIER2_OK"
+  print v45_rms i45_rms p45_avg v0_rms i0_rms p0_avg vbus_min vbus_max
+  quit
+.endc
+.end

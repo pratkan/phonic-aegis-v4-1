@@ -1,0 +1,437 @@
+Info: constraining clock net 'clk_25m_in' to 25.00 MHz
+
+Info: Logic utilisation before packing:
+Info:     Total LUT4s:      5541/43848    12%
+Info:         logic LUTs:   4129/43848     9%
+Info:         carry LUTs:    836/43848     1%
+Info:           RAM LUTs:    384/ 5481     7%
+Info:          RAMW LUTs:    192/10962     1%
+
+Info:      Total DFFs:      3819/43848     8%
+
+Info: Packing IOs..
+Info: pin 'spi_sclk$tr_io' constrained to Bel 'X4/Y71/PIOA'.
+Info: pin 'spi_mosi$tr_io' constrained to Bel 'X4/Y71/PIOB'.
+Info: pin 'spi_miso$tr_io' constrained to Bel 'X6/Y71/PIOA'.
+Info: pin 'spi_cs_n$tr_io' constrained to Bel 'X0/Y65/PIOA'.
+Info: pin 'rst_n$tr_io' constrained to Bel 'X9/Y71/PIOB'.
+Info: pin 'pwm_p[36]$tr_io' constrained to Bel 'X0/Y17/PIOC'.
+Info: pin 'pwm_p[35]$tr_io' constrained to Bel 'X0/Y14/PIOB'.
+Info: pin 'pwm_p[34]$tr_io' constrained to Bel 'X0/Y14/PIOA'.
+Info: pin 'pwm_p[33]$tr_io' constrained to Bel 'X0/Y17/PIOD'.
+Info: pin 'pwm_p[32]$tr_io' constrained to Bel 'X83/Y0/PIOA'.
+Info: pin 'pwm_p[31]$tr_io' constrained to Bel 'X78/Y0/PIOB'.
+Info: pin 'pwm_p[30]$tr_io' constrained to Bel 'X85/Y0/PIOA'.
+Info: pin 'pwm_p[29]$tr_io' constrained to Bel 'X80/Y0/PIOB'.
+Info: pin 'pwm_p[28]$tr_io' constrained to Bel 'X83/Y0/PIOB'.
+Info: pin 'pwm_p[27]$tr_io' constrained to Bel 'X85/Y0/PIOB'.
+Info: pin 'pwm_p[26]$tr_io' constrained to Bel 'X90/Y23/PIOA'.
+Info: pin 'pwm_p[25]$tr_io' constrained to Bel 'X90/Y23/PIOB'.
+Info: pin 'pwm_p[24]$tr_io' constrained to Bel 'X90/Y23/PIOC'.
+Info: pin 'pwm_p[23]$tr_io' constrained to Bel 'X90/Y23/PIOD'.
+Info: pin 'pwm_p[22]$tr_io' constrained to Bel 'X90/Y26/PIOA'.
+Info: pin 'pwm_p[21]$tr_io' constrained to Bel 'X90/Y26/PIOB'.
+Info: pin 'pwm_p[20]$tr_io' constrained to Bel 'X90/Y26/PIOC'.
+Info: pin 'pwm_p[19]$tr_io' constrained to Bel 'X90/Y29/PIOA'.
+Info: pin 'pwm_p[18]$tr_io' constrained to Bel 'X90/Y26/PIOD'.
+Info: pin 'pwm_p[17]$tr_io' constrained to Bel 'X90/Y29/PIOB'.
+Info: pin 'pwm_p[16]$tr_io' constrained to Bel 'X90/Y32/PIOA'.
+Info: pin 'pwm_p[15]$tr_io' constrained to Bel 'X90/Y32/PIOC'.
+Info: pin 'pwm_p[14]$tr_io' constrained to Bel 'X90/Y32/PIOB'.
+Info: pin 'pwm_p[13]$tr_io' constrained to Bel 'X90/Y32/PIOD'.
+Info: pin 'pwm_p[12]$tr_io' constrained to Bel 'X90/Y38/PIOC'.
+Info: pin 'pwm_p[11]$tr_io' constrained to Bel 'X90/Y35/PIOA'.
+Info: pin 'pwm_p[10]$tr_io' constrained to Bel 'X90/Y38/PIOD'.
+Info: pin 'pwm_p[9]$tr_io' constrained to Bel 'X90/Y41/PIOC'.
+Info: pin 'pwm_p[8]$tr_io' constrained to Bel 'X90/Y44/PIOA'.
+Info: pin 'pwm_p[7]$tr_io' constrained to Bel 'X90/Y59/PIOD'.
+Info: pin 'pwm_p[6]$tr_io' constrained to Bel 'X90/Y68/PIOB'.
+Info: pin 'pwm_p[5]$tr_io' constrained to Bel 'X90/Y68/PIOA'.
+Info: pin 'pwm_p[4]$tr_io' constrained to Bel 'X90/Y68/PIOD'.
+Info: pin 'pwm_p[3]$tr_io' constrained to Bel 'X90/Y41/PIOB'.
+Info: pin 'pwm_p[2]$tr_io' constrained to Bel 'X90/Y41/PIOD'.
+Info: pin 'pwm_p[1]$tr_io' constrained to Bel 'X90/Y44/PIOD'.
+Info: pin 'pwm_p[0]$tr_io' constrained to Bel 'X90/Y65/PIOB'.
+Info: pin 'pwm_n[36]$tr_io' constrained to Bel 'X0/Y29/PIOD'.
+Info: pin 'pwm_n[35]$tr_io' constrained to Bel 'X0/Y32/PIOA'.
+Info: pin 'pwm_n[34]$tr_io' constrained to Bel 'X0/Y32/PIOB'.
+Info: pin 'pwm_n[33]$tr_io' constrained to Bel 'X0/Y35/PIOB'.
+Info: pin 'pwm_n[32]$tr_io' constrained to Bel 'X0/Y17/PIOA'.
+Info: pin 'pwm_n[31]$tr_io' constrained to Bel 'X0/Y20/PIOA'.
+Info: pin 'pwm_n[30]$tr_io' constrained to Bel 'X0/Y20/PIOC'.
+Info: pin 'pwm_n[29]$tr_io' constrained to Bel 'X6/Y0/PIOA'.
+Info: pin 'pwm_n[28]$tr_io' constrained to Bel 'X0/Y20/PIOD'.
+Info: pin 'pwm_n[27]$tr_io' constrained to Bel 'X76/Y0/PIOB'.
+Info: pin 'pwm_n[26]$tr_io' constrained to Bel 'X0/Y29/PIOB'.
+Info: pin 'pwm_n[25]$tr_io' constrained to Bel 'X90/Y11/PIOB'.
+Info: pin 'pwm_n[24]$tr_io' constrained to Bel 'X90/Y14/PIOA'.
+Info: pin 'pwm_n[23]$tr_io' constrained to Bel 'X90/Y14/PIOB'.
+Info: pin 'pwm_n[22]$tr_io' constrained to Bel 'X90/Y11/PIOC'.
+Info: pin 'pwm_n[21]$tr_io' constrained to Bel 'X90/Y11/PIOD'.
+Info: pin 'pwm_n[20]$tr_io' constrained to Bel 'X90/Y17/PIOA'.
+Info: pin 'pwm_n[19]$tr_io' constrained to Bel 'X90/Y14/PIOC'.
+Info: pin 'pwm_n[18]$tr_io' constrained to Bel 'X90/Y17/PIOC'.
+Info: pin 'pwm_n[17]$tr_io' constrained to Bel 'X90/Y14/PIOD'.
+Info: pin 'pwm_n[16]$tr_io' constrained to Bel 'X90/Y17/PIOD'.
+Info: pin 'pwm_n[15]$tr_io' constrained to Bel 'X90/Y17/PIOB'.
+Info: pin 'pwm_n[14]$tr_io' constrained to Bel 'X90/Y20/PIOB'.
+Info: pin 'pwm_n[13]$tr_io' constrained to Bel 'X90/Y20/PIOA'.
+Info: pin 'pwm_n[12]$tr_io' constrained to Bel 'X90/Y20/PIOC'.
+Info: pin 'pwm_n[11]$tr_io' constrained to Bel 'X90/Y29/PIOC'.
+Info: pin 'pwm_n[10]$tr_io' constrained to Bel 'X90/Y20/PIOD'.
+Info: pin 'pwm_n[9]$tr_io' constrained to Bel 'X90/Y44/PIOB'.
+Info: pin 'pwm_n[8]$tr_io' constrained to Bel 'X0/Y44/PIOD'.
+Info: pin 'pwm_n[7]$tr_io' constrained to Bel 'X0/Y44/PIOC'.
+Info: pin 'pwm_n[6]$tr_io' constrained to Bel 'X0/Y59/PIOA'.
+Info: pin 'pwm_n[5]$tr_io' constrained to Bel 'X0/Y59/PIOC'.
+Info: pin 'pwm_n[4]$tr_io' constrained to Bel 'X15/Y71/PIOB'.
+Info: pin 'pwm_n[3]$tr_io' constrained to Bel 'X18/Y71/PIOA'.
+Info: pin 'pwm_n[2]$tr_io' constrained to Bel 'X0/Y62/PIOB'.
+Info: pin 'pwm_n[1]$tr_io' constrained to Bel 'X13/Y71/PIOA'.
+Info: pin 'pwm_n[0]$tr_io' constrained to Bel 'X0/Y62/PIOA'.
+Info: pin 'hw_safe_n_out$tr_io' constrained to Bel 'X90/Y65/PIOD'.
+Info: pin 'fault_in$tr_io' constrained to Bel 'X9/Y71/PIOA'.
+Info: pin 'en_gate_in$tr_io' constrained to Bel 'X90/Y29/PIOD'.
+Info: pin 'dbg_hb_led$tr_io' constrained to Bel 'X0/Y62/PIOD'.
+Info: pin 'commit_busy_out$tr_io' constrained to Bel 'X0/Y65/PIOB'.
+Info: pin 'clk_25m_in$tr_io' constrained to Bel 'X0/Y68/PIOC'.
+Info: pin 'armed_out$tr_io' constrained to Bel 'X90/Y11/PIOA'.
+Info: Packing constants..
+Info: Packing carries...
+Info: Packing LUTs...
+Info: Packing LUT5-7s...
+Info: Packing FFs...
+Info:     1349 FFs paired with LUTs.
+Info: Generating derived timing constraints...
+Info:     Input frequency of PLL 'u_pll.pll_i' is constrained to 25.0 MHz
+Info:     Derived frequency constraint of 100.0 MHz for net clk_100m
+Info: Promoting globals...
+Info:     promoting clock net clk_100m to global network
+Info: Checksum: 0xe6c9f933
+
+Info: Annotating ports with timing budgets for target frequency 100.00 MHz
+Info: Checksum: 0xf995e684
+
+Info: Device utilisation:
+Info: 	          TRELLIS_IO:    86/  245    35%
+Info: 	                DCCA:     1/   56     1%
+Info: 	              DP16KD:     0/  108     0%
+Info: 	          MULT18X18D:     1/   72     1%
+Info: 	              ALU54B:     0/   36     0%
+Info: 	             EHXPLLL:     1/    4    25%
+Info: 	             EXTREFB:     0/    2     0%
+Info: 	                DCUA:     0/    2     0%
+Info: 	           PCSCLKDIV:     0/    2     0%
+Info: 	             IOLOGIC:     0/  160     0%
+Info: 	            SIOLOGIC:     0/   85     0%
+Info: 	                 GSR:     0/    1     0%
+Info: 	               JTAGG:     0/    1     0%
+Info: 	                OSCG:     0/    1     0%
+Info: 	               SEDGA:     0/    1     0%
+Info: 	                 DTR:     0/    1     0%
+Info: 	             USRMCLK:     0/    1     0%
+Info: 	             CLKDIVF:     0/    4     0%
+Info: 	           ECLKSYNCB:     0/   10     0%
+Info: 	             DLLDELD:     0/    8     0%
+Info: 	              DDRDLL:     0/    4     0%
+Info: 	             DQSBUFM:     0/   10     0%
+Info: 	     TRELLIS_ECLKBUF:     0/    8     0%
+Info: 	        ECLKBRIDGECS:     0/    2     0%
+Info: 	                DCSC:     0/    2     0%
+Info: 	          TRELLIS_FF:  3819/43848     8%
+Info: 	        TRELLIS_COMB:  5819/43848    13%
+Info: 	        TRELLIS_RAMW:    96/ 5481     1%
+
+Info: Placed 87 cells based on constraints.
+Info: Creating initial analytic placement for 6767 cells, random placement wirelen = 518843.
+Info:     at initial placer iter 0, wirelen = 8168
+Info:     at initial placer iter 1, wirelen = 6719
+Info:     at initial placer iter 2, wirelen = 6272
+Info:     at initial placer iter 3, wirelen = 6181
+Info: Running main analytical placer, max placement attempts per cell = 12061416.
+Info:     at iteration #1, type ALL: wirelen solved = 6084, spread = 39893, legal = 40950; time = 0.48s
+Info:     at iteration #2, type ALL: wirelen solved = 9130, spread = 29858, legal = 31016; time = 0.40s
+Info:     at iteration #3, type ALL: wirelen solved = 11692, spread = 28737, legal = 29996; time = 0.37s
+Info:     at iteration #4, type ALL: wirelen solved = 13184, spread = 29739, legal = 30566; time = 0.38s
+Info:     at iteration #5, type ALL: wirelen solved = 15015, spread = 28924, legal = 29564; time = 0.38s
+Info:     at iteration #6, type ALL: wirelen solved = 16072, spread = 27826, legal = 28598; time = 0.37s
+Info:     at iteration #7, type ALL: wirelen solved = 16637, spread = 28369, legal = 29129; time = 0.38s
+Info:     at iteration #8, type ALL: wirelen solved = 17793, spread = 27552, legal = 28251; time = 0.34s
+Info:     at iteration #9, type ALL: wirelen solved = 18232, spread = 26996, legal = 27673; time = 0.35s
+Info:     at iteration #10, type ALL: wirelen solved = 18947, spread = 26875, legal = 27644; time = 0.37s
+Info:     at iteration #11, type ALL: wirelen solved = 19248, spread = 26352, legal = 27023; time = 0.36s
+Info:     at iteration #12, type ALL: wirelen solved = 19195, spread = 26573, legal = 27341; time = 0.35s
+Info:     at iteration #13, type ALL: wirelen solved = 19614, spread = 26647, legal = 27525; time = 0.35s
+Info:     at iteration #14, type ALL: wirelen solved = 19808, spread = 26910, legal = 27407; time = 0.38s
+Info:     at iteration #15, type ALL: wirelen solved = 20274, spread = 26996, legal = 27566; time = 0.38s
+Info:     at iteration #16, type ALL: wirelen solved = 20604, spread = 27329, legal = 27835; time = 0.36s
+Info: HeAP Placer Time: 9.29s
+Info:   of which solving equations: 6.33s
+Info:   of which spreading cells: 1.00s
+Info:   of which strict legalisation: 0.22s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 1411, wirelen = 27023
+Info:   at iteration #5: temp = 0.000000, timing cost = 773, wirelen = 24210
+Info:   at iteration #10: temp = 0.000000, timing cost = 866, wirelen = 22951
+Info:   at iteration #10: temp = 0.000000, timing cost = 766, wirelen = 22973 
+Info: SA placement time 11.82s
+
+Info: Max frequency for clock '$glbnet$clk_100m': 99.00 MHz (FAIL at 100.00 MHz)
+
+Info: Max delay <async>                  -> <async>                 : 26.99 ns
+Info: Max delay <async>                  -> posedge $glbnet$clk_100m: 28.62 ns
+Info: Max delay posedge $glbnet$clk_100m -> <async>                 : 15.28 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 33 endpoint(s)
+Info:          + represents [1,33) endpoint(s)
+Info: [-18616, -17223) |+
+Info: [-17223, -15830) |**+
+Info: [-15830, -14437) |**+
+Info: [-14437, -13044) |*+
+Info: [-13044, -11651) |+
+Info: [-11651, -10258) |*****+
+Info: [-10258,  -8865) |*************+
+Info: [ -8865,  -7472) |***********************+
+Info: [ -7472,  -6079) |***************************+
+Info: [ -6079,  -4686) |*************+
+Info: [ -4686,  -3293) |************+
+Info: [ -3293,  -1900) |******+
+Info: [ -1900,   -507) |+
+Info: [  -507,    886) |***+
+Info: [   886,   2279) |********************+
+Info: [  2279,   3672) |********************************************+
+Info: [  3672,   5065) |**************************************+
+Info: [  5065,   6458) |*******************************************+
+Info: [  6458,   7851) |***********************************************************+
+Info: [  7851,   9244) |************************************************************ 
+Info: Checksum: 0xd8ed2523
+Info: Routing globals...
+Info:     routing clock net $glbnet$clk_100m using global 0
+Info: Running router2...
+Info: Setting up routing resources...
+Info: Running main router loop...
+Info:     iter=1 wires=112906 overused=6014 overuse=6940 tmgfail=0 archfail=NA
+Info:     iter=2 wires=115183 overused=3250 overuse=3405 tmgfail=0 archfail=NA
+Info:     iter=3 wires=116112 overused=1822 overuse=1844 tmgfail=0 archfail=NA
+Info:     iter=4 wires=116729 overused=1006 overuse=1009 tmgfail=7 archfail=NA
+Info:     iter=5 wires=117099 overused=577 overuse=579 tmgfail=0 archfail=NA
+Info:     iter=6 wires=117363 overused=315 overuse=315 tmgfail=7 archfail=NA
+Info:     iter=7 wires=117540 overused=198 overuse=198 tmgfail=0 archfail=NA
+Info:     iter=8 wires=117605 overused=146 overuse=146 tmgfail=32 archfail=NA
+Info:     iter=9 wires=117731 overused=114 overuse=115 tmgfail=6 archfail=NA
+Info:     iter=10 wires=117833 overused=72 overuse=72 tmgfail=0 archfail=NA
+Info:     iter=11 wires=117851 overused=49 overuse=49 tmgfail=0 archfail=NA
+Info:     iter=12 wires=117850 overused=36 overuse=36 tmgfail=0 archfail=NA
+Info:     iter=13 wires=117874 overused=25 overuse=25 tmgfail=0 archfail=NA
+Info:     iter=14 wires=117887 overused=16 overuse=16 tmgfail=0 archfail=NA
+Info:     iter=15 wires=117886 overused=11 overuse=11 tmgfail=0 archfail=NA
+Info:     iter=16 wires=117890 overused=12 overuse=12 tmgfail=0 archfail=NA
+Info:     iter=17 wires=117897 overused=7 overuse=7 tmgfail=0 archfail=NA
+Info:     iter=18 wires=117901 overused=6 overuse=6 tmgfail=0 archfail=NA
+Info:     iter=19 wires=117901 overused=3 overuse=3 tmgfail=0 archfail=NA
+Info:     iter=20 wires=117902 overused=2 overuse=2 tmgfail=0 archfail=NA
+Info:     iter=21 wires=117901 overused=2 overuse=2 tmgfail=0 archfail=NA
+Info:     iter=22 wires=117900 overused=2 overuse=2 tmgfail=0 archfail=NA
+Info:     iter=23 wires=117910 overused=2 overuse=2 tmgfail=0 archfail=NA
+Info:     iter=24 wires=117908 overused=0 overuse=0 tmgfail=0 archfail=0
+Info: Router2 time 13.11s
+Info: Running router1 to check that route is legal...
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 0 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:          0 |        0          0 |    0     0 |         0|       0.77       0.77|
+Info: Routing complete.
+Info: Router1 time 0.77s
+Info: Checksum: 0xc69e7fba
+
+Info: Critical path report for clock '$glbnet$clk_100m' (posedge -> posedge):
+Info: curr total
+Info:  0.5  0.5  Source u_spi_top.u_core.s2_mul_prod_q_TRELLIS_FF_Q_7.Q
+Info:  1.7  2.2    Net u_spi_top.u_core.s2_mul_prod_q[14] budget 0.000000 ns (52,21) -> (51,16)
+Info:                Sink u_spi_top.u_core.mul_round_s2_CCU2C_S0_2$CCU2_COMB1.B
+Info:                Defined in:
+Info:                  phonic_aegis_hex37_i9_top.sv:39.7-54.6
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_core.sv:482.18-482.31
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_spi_top.sv:153.7-170.6
+Info:  0.4  2.7  Source u_spi_top.u_core.mul_round_s2_CCU2C_S0_2$CCU2_COMB1.FCO
+Info:  0.0  2.7    Net u_spi_top.u_core.mul_round_s2_CCU2C_S0_4_COUT[4] budget 0.000000 ns (51,16) -> (52,16)
+Info:                Sink u_spi_top.u_core.mul_round_s2_CCU2C_S0_1$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  phonic_aegis_hex37_i9_top.sv:39.7-54.6
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_core.sv:491.27-491.50
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_spi_top.sv:153.7-170.6
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.4  3.1  Source u_spi_top.u_core.mul_round_s2_CCU2C_S0_1$CCU2_COMB0.F
+Info:  1.3  4.5    Net u_spi_top.u_core.mul_round_s2[15] budget 0.000000 ns (52,16) -> (51,15)
+Info:                Sink u_spi_top.u_core.duty_s2_LUT4_Z_D_CCU2C_COUT_S0_CCU2C_S0_2$CCU2_COMB1.B
+Info:                Defined in:
+Info:                  phonic_aegis_hex37_i9_top.sv:39.7-54.6
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_core.sv:484.18-484.30
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_spi_top.sv:153.7-170.6
+Info:  0.4  4.9  Source u_spi_top.u_core.duty_s2_LUT4_Z_D_CCU2C_COUT_S0_CCU2C_S0_2$CCU2_COMB1.FCO
+Info:  0.0  4.9    Net u_spi_top.u_core.duty_s2_LUT4_Z_D[5] budget 0.000000 ns (51,15) -> (52,15)
+Info:                Sink u_spi_top.u_core.duty_s2_LUT4_Z_D_CCU2C_COUT_S0_CCU2C_S0_1$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  phonic_aegis_hex37_i9_top.sv:39.7-54.6
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_core.sv:492.28-492.69
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_spi_top.sv:153.7-170.6
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.0  Source u_spi_top.u_core.duty_s2_LUT4_Z_D_CCU2C_COUT_S0_CCU2C_S0_1$CCU2_COMB0.FCO
+Info:  0.0  5.0    Net u_spi_top.u_core.duty_s2_LUT4_Z_D_CCU2C_COUT_S0_CCU2C_S0_1$CCU2_FCI_INT budget 0.000000 ns (52,15) -> (52,15)
+Info:                Sink u_spi_top.u_core.duty_s2_LUT4_Z_D_CCU2C_COUT_S0_CCU2C_S0_1$CCU2_COMB1.FCI
+Info:  0.0  5.0  Source u_spi_top.u_core.duty_s2_LUT4_Z_D_CCU2C_COUT_S0_CCU2C_S0_1$CCU2_COMB1.FCO
+Info:  0.0  5.0    Net u_spi_top.u_core.duty_s2_LUT4_Z_D[7] budget 0.000000 ns (52,15) -> (52,15)
+Info:                Sink u_spi_top.u_core.duty_s2_LUT4_Z_D_CCU2C_COUT_S0_CCU2C_S0$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  phonic_aegis_hex37_i9_top.sv:39.7-54.6
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_core.sv:492.28-492.69
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_spi_top.sv:153.7-170.6
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.0  Source u_spi_top.u_core.duty_s2_LUT4_Z_D_CCU2C_COUT_S0_CCU2C_S0$CCU2_COMB0.FCO
+Info:  0.0  5.0    Net u_spi_top.u_core.duty_s2_LUT4_Z_D_CCU2C_COUT_S0_CCU2C_S0$CCU2_FCI_INT budget 0.000000 ns (52,15) -> (52,15)
+Info:                Sink u_spi_top.u_core.duty_s2_LUT4_Z_D_CCU2C_COUT_S0_CCU2C_S0$CCU2_COMB1.FCI
+Info:  0.0  5.0  Source u_spi_top.u_core.duty_s2_LUT4_Z_D_CCU2C_COUT_S0_CCU2C_S0$CCU2_COMB1.FCO
+Info:  0.0  5.0    Net u_spi_top.u_core.duty_s2_LUT4_Z_D[9] budget 0.000000 ns (52,15) -> (52,15)
+Info:                Sink u_spi_top.u_core.duty_s2_LUT4_Z_D_CCU2C_COUT$CCU2_COMB0.FCI
+Info:                Defined in:
+Info:                  phonic_aegis_hex37_i9_top.sv:39.7-54.6
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_core.sv:492.28-492.69
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_spi_top.sv:153.7-170.6
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:63.22-63.23
+Info:  0.1  5.1  Source u_spi_top.u_core.duty_s2_LUT4_Z_D_CCU2C_COUT$CCU2_COMB0.FCO
+Info:  0.0  5.1    Net u_spi_top.u_core.duty_s2_LUT4_Z_D_CCU2C_COUT$CCU2_FCI_INT budget 0.000000 ns (52,15) -> (52,15)
+Info:                Sink u_spi_top.u_core.duty_s2_LUT4_Z_D_CCU2C_COUT$CCU2_COMB1.FCI
+Info:  0.0  5.1  Source u_spi_top.u_core.duty_s2_LUT4_Z_D_CCU2C_COUT$CCU2_COMB1.FCO
+Info:  0.0  5.1    Net $nextpnr_CCU2C_111$CIN budget 0.000000 ns (52,15) -> (52,15)
+Info:                Sink $nextpnr_CCU2C_111$CCU2_COMB0.FCI
+Info:  0.4  5.6  Source $nextpnr_CCU2C_111$CCU2_COMB0.F
+Info:  1.0  6.5    Net u_spi_top.u_core.duty_s2_LUT4_Z_D[11] budget 0.000000 ns (52,15) -> (52,14)
+Info:                Sink u_spi_top.u_core.duty_s2_LUT4_Z_4.D
+Info:                Defined in:
+Info:                  phonic_aegis_hex37_i9_top.sv:39.7-54.6
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_core.sv:492.28-492.69
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_spi_top.sv:153.7-170.6
+Info:                  /usr/bin/../share/yosys/ecp5/arith_map.v:38.23-38.25
+Info:  0.2  6.8  Source u_spi_top.u_core.duty_s2_LUT4_Z_4.F
+Info:  1.5  8.2    Net u_spi_top.u_core.duty_s2[6] budget 1.326000 ns (52,14) -> (53,15)
+Info:                Sink u_spi_top.u_core.active_en_s2_LUT4_Z_A_LUT4_Z_1.C
+Info:                Defined in:
+Info:                  phonic_aegis_hex37_i9_top.sv:39.7-54.6
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_core.sv:486.18-486.25
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_spi_top.sv:153.7-170.6
+Info:  0.2  8.4  Source u_spi_top.u_core.active_en_s2_LUT4_Z_A_LUT4_Z_1.F
+Info:  0.9  9.4    Net u_spi_top.u_core.active_en_s2_LUT4_Z_A[1] budget 1.326000 ns (53,15) -> (54,16)
+Info:                Sink u_spi_top.u_core.active_en_s2_LUT4_Z.B
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ecp5/cells_map.v:108.23-108.24
+Info:  0.2  9.6  Source u_spi_top.u_core.active_en_s2_LUT4_Z.F
+Info:  0.1  9.8    Net u_spi_top.u_core.active_en_s2 budget 1.326000 ns (54,16) -> (54,16)
+Info:                Sink u_spi_top.u_core.s3_active_en_q_TRELLIS_FF_Q.DI
+Info:                Defined in:
+Info:                  phonic_aegis_hex37_i9_top.sv:39.7-54.6
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_core.sv:487.18-487.30
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_spi_top.sv:153.7-170.6
+Info:  0.0  9.8  Setup u_spi_top.u_core.s3_active_en_q_TRELLIS_FF_Q.DI
+Info: 3.2 ns logic, 6.5 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> '<async>':
+Info: curr total
+Info:  0.0  0.0  Source en_gate_in$tr_io.O
+Info:  4.8  4.8    Net en_gate_in$TRELLIS_IO_IN budget 3.035000 ns (90,29) -> (35,49)
+Info:                Sink hw_safe_n_out_LUT4_Z.D
+Info:                Defined in:
+Info:                  phonic_aegis_hex37_i9_top.sv:39.7-54.6
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_core.sv:127.29-127.39
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_spi_top.sv:153.7-170.6
+Info:  0.2  5.0  Source hw_safe_n_out_LUT4_Z.F
+Info:  6.8 11.8    Net hw_safe_n_out$TRELLIS_IO_OUT budget 3.176000 ns (35,49) -> (79,26)
+Info:                Sink u_spi_top.u_core.gen_ch[12].u_ch.pwm_n_LUT4_Z.C
+Info:                Defined in:
+Info:                  phonic_aegis_hex37_i9_top.sv:39.7-54.6
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_core.sv:138.29-138.42
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_spi_top.sv:153.7-170.6
+Info:  0.2 12.0  Source u_spi_top.u_core.gen_ch[12].u_ch.pwm_n_LUT4_Z.F
+Info:  2.2 14.2    Net full_pwm_n[12] budget 3.176000 ns (79,26) -> (90,20)
+Info:                Sink pwm_n[12]$tr_io.I
+Info:                Defined in:
+Info:                  phonic_aegis_hex37_i9_top.sv:39.7-54.6
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_core.sv:140.29-140.34
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_spi_top.sv:153.7-170.6
+Info: 0.5 ns logic, 13.7 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge $glbnet$clk_100m':
+Info: curr total
+Info:  0.0  0.0  Source en_gate_in$tr_io.O
+Info:  4.8  4.8    Net en_gate_in$TRELLIS_IO_IN budget 3.035000 ns (90,29) -> (35,49)
+Info:                Sink hw_safe_n_out_LUT4_Z.D
+Info:                Defined in:
+Info:                  phonic_aegis_hex37_i9_top.sv:39.7-54.6
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_core.sv:127.29-127.39
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_spi_top.sv:153.7-170.6
+Info:  0.2  5.0  Source hw_safe_n_out_LUT4_Z.F
+Info:  4.5  9.5    Net hw_safe_n_out$TRELLIS_IO_OUT budget 3.035000 ns (35,49) -> (62,13)
+Info:                Sink u_spi_top.u_core.gen_ch[0].u_ch.dt_cnt_q_TRELLIS_FF_Q_3_LSR_LUT4_Z.D
+Info:                Defined in:
+Info:                  phonic_aegis_hex37_i9_top.sv:39.7-54.6
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_core.sv:138.29-138.42
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_spi_top.sv:153.7-170.6
+Info:  0.2  9.7  Source u_spi_top.u_core.gen_ch[0].u_ch.dt_cnt_q_TRELLIS_FF_Q_3_LSR_LUT4_Z.F
+Info:  4.3 14.1    Net u_spi_top.u_core.armed_q_TRELLIS_FF_Q_LSR budget 3.034000 ns (62,13) -> (87,41)
+Info:                Sink u_spi_top.u_core.gen_ch[8].u_ch.dt_cnt_q_TRELLIS_FF_Q.LSR
+Info:  0.4 14.5  Setup u_spi_top.u_core.gen_ch[8].u_ch.dt_cnt_q_TRELLIS_FF_Q.LSR
+Info: 0.9 ns logic, 13.6 ns routing
+
+Info: Critical path report for cross-domain path 'posedge $glbnet$clk_100m' -> '<async>':
+Info: curr total
+Info:  0.5  0.5  Source u_spi_top.u_core.fsm_q_TRELLIS_FF_Q_1.Q
+Info:  1.0  1.5    Net u_spi_top.u_core.commit_req_pulse_LUT4_A_D_LUT4_Z_A[2] budget 2.275000 ns (55,20) -> (55,20)
+Info:                Sink commit_busy_out_LUT4_Z.D
+Info:                Defined in:
+Info:                  phonic_aegis_hex37_i9_top.sv:39.7-54.6
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_core.sv:419.17-419.22
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_spi_top.sv:153.7-170.6
+Info:  0.2  1.7  Source commit_busy_out_LUT4_Z.F
+Info:  6.3  8.0    Net commit_busy_out$TRELLIS_IO_OUT budget 4.619000 ns (55,20) -> (0,65)
+Info:                Sink commit_busy_out$tr_io.I
+Info:                Defined in:
+Info:                  phonic_aegis_hex37_i9_top.sv:39.7-54.6
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_core.sv:137.29-137.44
+Info:                  ../../01_rtl_fpga_locked/phonic_aegis_hex91_spi_top.sv:153.7-170.6
+Info: 0.8 ns logic, 7.3 ns routing
+
+Info: Max frequency for clock '$glbnet$clk_100m': 102.47 MHz (PASS at 100.00 MHz)
+
+Info: Max delay <async>                  -> <async>                 : 14.21 ns
+Info: Max delay <async>                  -> posedge $glbnet$clk_100m: 14.48 ns
+Info: Max delay posedge $glbnet$clk_100m -> <async>                 : 8.02 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 25 endpoint(s)
+Info:          + represents [1,25) endpoint(s)
+Info: [ -4484,  -3807) |* 
+Info: [ -3807,  -3130) |*+
+Info: [ -3130,  -2453) |****+
+Info: [ -2453,  -1776) |**+
+Info: [ -1776,  -1099) |*+
+Info: [ -1099,   -422) |******+
+Info: [  -422,    255) |************** 
+Info: [   255,    932) |************************+
+Info: [   932,   1609) |************************************+
+Info: [  1609,   2286) |********************************+
+Info: [  2286,   2963) |*************************************+
+Info: [  2963,   3640) |***********************************+
+Info: [  3640,   4317) |*******************************+
+Info: [  4317,   4994) |***************************+
+Info: [  4994,   5671) |*****************************+
+Info: [  5671,   6348) |**********************************+
+Info: [  6348,   7025) |**************************************+
+Info: [  7025,   7702) |************************************************+
+Info: [  7702,   8379) |***************************************+
+Info: [  8379,   9056) |************************************************************ 
+
+Info: Program finished normally.

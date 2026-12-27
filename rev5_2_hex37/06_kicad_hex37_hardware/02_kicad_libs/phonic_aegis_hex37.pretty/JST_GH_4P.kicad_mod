@@ -1,0 +1,13 @@
+(footprint "JST_GH_4P"
+  (version 20241229)
+  (generator "pa_hex37")
+  (layer "F.Cu")
+  (descr "JST_GH_4P")
+  (property "Reference" "REF**" (at 0 -3 0) (layer "F.SilkS") (effects (font (size 0.8 0.8) (thickness 0.12))))
+  (property "Value" "JST_GH_4P" (at 0 3 0) (layer "F.Fab") (effects (font (size 0.8 0.8) (thickness 0.12))))
+  (fp_rect (start -3.500 -2.500) (end 3.500 2.500) (stroke (width 0.05) (type solid)) (fill none) (layer "F.CrtYd"))
+  (pad "1" smd rect (at -1.875 0) (size 0.81 1.80) (layers "F.Cu" "F.Paste" "F.Mask"))
+  (pad "2" smd rect (at -0.625 0) (size 0.81 1.80) (layers "F.Cu" "F.Paste" "F.Mask"))
+  (pad "3" smd rect (at 0.625 0) (size 0.81 1.80) (layers "F.Cu" "F.Paste" "F.Mask"))
+  (pad "4" smd rect (at 1.875 0) (size 0.81 1.80) (layers "F.Cu" "F.Paste" "F.Mask"))
+)

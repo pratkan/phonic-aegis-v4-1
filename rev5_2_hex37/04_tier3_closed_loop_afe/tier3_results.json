@@ -1,0 +1,25 @@
+{
+  "spice_afe": {
+    "gain_1k_db": 19.97,
+    "cmrr_min_db": 54.73,
+    "cmrr_1k_db": 54.73,
+    "rej_40k_dm_db": 40.79,
+    "rej_40k_cm_db": 95.52
+  },
+  "q15_dsp": {
+    "fs_hz": 48000,
+    "nlms_taps": 16,
+    "lookahead_us": 83.33,
+    "erle_db": 60.74,
+    "snr_pre_db": -6.58,
+    "snr_post_db": 54.16,
+    "clamp_atten_db": 93.98
+  },
+  "stability": {
+    "latency_us": 333.3,
+    "uncomp_peak_db": 20.02,
+    "comp_peak_db": -68.09,
+    "gain_margin_db": 68.09,
+    "unconditionally_stable": true
+  }
+}

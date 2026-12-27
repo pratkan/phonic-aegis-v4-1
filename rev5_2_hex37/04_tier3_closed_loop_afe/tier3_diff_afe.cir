@@ -1,0 +1,51 @@
+Phonic Aegis v5.2 Tier 3 Differential Thyroid-Sternum Piezo AFE (1% Mismatch + 3.8kHz LPF)
+** Differential signal source (V_diff = 1V AC) & Common-mode leakage source (V_cm = 1V AC)
+V_dm  dm_src 0 DC 0 AC 1
+V_cm  cm_src 0 DC 0 AC 0
+
+** Piezo source coupling (Thyroid = +0.5*Vdm + Vcm, Sternum = -0.5*Vdm + Vcm)
+E_th  th_raw 0 VALUE = {0.5*v(dm_src) + v(cm_src)}
+E_st  st_raw 0 VALUE = {-0.5*v(dm_src) + v(cm_src)}
+C_th  th_raw th_in 15n
+R_b1  th_in  0     1meg
+C_st  st_raw st_in 15n
+R_b2  st_in  0     1meg
+
+** Unity-gain JFET buffers (high-Z piezo interface, GBW ~ 2 MHz)
+E_b1  buf_th 0 th_in 0 1
+E_b2  buf_st 0 st_in 0 1
+
+** Difference amplifier (Gain = 10x = 20 dB) with worst-case 1% resistor mismatch
+** R1=10k, R2=100k, R3=10.1k (+1%), R4=99k (-1%) -> realistic worst-case CMRR ~ 35 dB
+R1    buf_st inv_n 10k
+R2    inv_n  diff_o 100k
+R3    buf_th non_n 10.1k
+R4    non_n  0     99k
+E_op1 diff_o 0 non_n inv_n 1e5
+
+** 2nd-Order Sallen-Key Butterworth LPF (fc = 3.8 kHz, rejects 40 kHz TX leakage > 40 dB)
+R_sk1 diff_o sk_n1 4.19k
+R_sk2 sk_n1  sk_n2 4.19k
+C_sk1 sk_n1  afe_out 14.14n
+C_sk2 sk_n2  0       7.07n
+E_op2 afe_out 0 sk_n2 afe_out 1e5
+
+.control
+  set noaskquit
+  set wr_singlescale
+  set wr_vecnames
+  ** Run 1: Differential-Mode AC Sweep (10 Hz .. 100 kHz)
+  ac dec 60 10 100k
+  let dm_mag = vm(afe_out)
+  let dm_ph  = vp(afe_out)
+  wrdata afe_dm.dat dm_mag dm_ph
+  ** Run 2: Common-Mode AC Sweep (set V_dm=0, V_cm=1)
+  alter @v_dm[acmag] = 0
+  alter @v_cm[acmag] = 1
+  ac dec 60 10 100k
+  let cm_mag = vm(afe_out)
+  wrdata afe_cm.dat cm_mag
+  echo "NGSPICE_TIER3_AFE_OK"
+  quit
+.endc
+.end

@@ -1,0 +1,27 @@
+# KiCad backups, caches & lockfiles
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.lck
+fp-info-cache
+
+# Parked scratch passes, pre-route archives & unzipped Gerber folders
+_scratch/
+_archive_pre_route/
+06_kicad_hex37_hardware/05_bom_and_fab/gerbers_*_ROUTED/
+06_kicad_hex37_hardware/07_bringup_and_seal/PHONIC_AEGIS_REV5_2_FAB_RELEASE_BUNDLE.zip
+
+# Python / OS noise
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Large third-party binary & intermediate autorouter artifacts
+06_kicad_hex37_hardware/tools/freerouting.jar
+06_kicad_hex37_hardware/04_pcb_layout/*.dsn
+06_kicad_hex37_hardware/04_pcb_layout/*.ses
+06_kicad_hex37_hardware/04_pcb_layout/fr_*.log
+06_kicad_hex37_hardware/04_pcb_layout/_probe.*
+06_kicad_hex37_hardware/04_pcb_layout/_npth_test.*
+06_kicad_hex37_hardware/04_pcb_layout/hex37_carrier_routed.*

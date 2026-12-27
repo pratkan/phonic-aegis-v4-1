@@ -1,0 +1,9 @@
+Board,Designators,Qty,Value,Footprint,Assembly,Manufacturer,MPN,LCSC_Part,Unit_USD,Ext_USD,Ext_INR,Alternate,Description
+Board_A_Emitter,"LS1,LS2,LS3,LS4,LS5,LS6,LS7,LS8,LS9,LS10,LS11,LS12,LS13,LS14,LS15,LS16,LS17,LS18,LS19,LS20,LS21,LS22,LS23,LS24,LS25,LS26,LS27,LS28,LS29,LS30,LS31,LS32,LS33,LS34,LS35,LS36,LS37",37,MA40S4S,MA40S4S_10mm,THT_HAND,Murata Electronics,MA40S4S,THT_INDIA/MOUSER,2.150,79.55,6762,Pro-Wave 400ST100 (10mm 40kHz),10mm 40kHz Ultrasonic Transmitter (37x)
+Board_A_Emitter,J1,1,Mezz_50P_A,Mezz_2x25_P1.27mm,THT_HAND,Samtec / LCSC Generic 1.27mm,SHF-125-01-L-D-SM,C2685143,1.400,1.40,119,2x25P 1.27mm SMD Mezzanine Pair,50-pin 1.27mm Board-to-Board Mezzanine A
+Board_A_Emitter,J2,1,Mezz_50P_B,Mezz_2x25_P1.27mm,THT_HAND,Samtec / LCSC Generic 1.27mm,SHF-125-01-L-D-SM,C2685143,1.400,1.40,119,2x25P 1.27mm SMD Mezzanine Pair,50-pin 1.27mm Board-to-Board Mezzanine B
+Board_B_Carrier,J4,1,BAT_3S_11.1V,Conn_1x02_Power,THT_HAND,Amass / JST,XT30PW-M / JST-VH-2P,THT_HAND,0.450,0.45,38,2-Pin 3.5mm Terminal Block,3S Li-Ion Pack Power Input Header
+Board_B_Carrier,U2,1,Colorlight_i9_v7.2,SODIMM_200_Colorlight_i9,PLUGIN_SOM,Muse Lab / TE 1565917-4,Colorlight-i9-v7.2 + DDR2-200P-Socket,INDIA_MODULE,58.000,58.00,4930,Colorlight i5 v7.0 (LFE5U-25F),"ECP5-45F SOM (~INR 4,929 India) + 200P SODIMM Socket"
+Board_B_Carrier,J5,1,ESTOP_Switch,Conn_1x02_Power,THT_HAND,JST,JST-XH-2P + Tact/E-Stop,THT_HAND,0.600,0.60,51,2-Pin Header to External Collar E-Stop,Hardware Emergency Kill Switch Header
+Board_B_Carrier,J1,1,Mezz_50P_A,Mezz_2x25_P1.27mm,THT_HAND,Samtec / LCSC Generic 1.27mm,SHF-125-01-L-D-SM,C2685143,1.400,1.40,119,2x25P 1.27mm SMD Mezzanine Pair,50-pin 1.27mm Board-to-Board Mezzanine A
+Board_B_Carrier,J2,1,Mezz_50P_B,Mezz_2x25_P1.27mm,THT_HAND,Samtec / LCSC Generic 1.27mm,SHF-125-01-L-D-SM,C2685143,1.400,1.40,119,2x25P 1.27mm SMD Mezzanine Pair,50-pin 1.27mm Board-to-Board Mezzanine B

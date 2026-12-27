@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "filename": "hex37_emitter.kicad_pro",
+    "version": 1
+  },
+  "erc": {
+    "rule_severities": {
+      "pin_not_driven": "error"
+    }
+  }
+}

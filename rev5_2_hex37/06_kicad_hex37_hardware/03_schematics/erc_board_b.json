@@ -1,0 +1,34 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-27T00:55:04+0530",
+    "kicad_version": "9.0.2",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/34fb01a2-5598-4ecc-9675-ad91b8a2a86a",
+            "violations": []
+        },
+        {
+            "path": "/1. Discrete Power Tree/",
+            "uuid_path": "/34fb01a2-5598-4ecc-9675-ad91b8a2a86a/f6733de9-48e6-4976-bb7a-3548ff1cd722",
+            "violations": []
+        },
+        {
+            "path": "/2. Compute + BME680 LGA8/",
+            "uuid_path": "/34fb01a2-5598-4ecc-9675-ad91b8a2a86a/e89117f9-f50f-44f3-b2f3-6739a51ceefd",
+            "violations": []
+        },
+        {
+            "path": "/3. Discrete Safety Interlock/",
+            "uuid_path": "/34fb01a2-5598-4ecc-9675-ad91b8a2a86a/864e6f1b-3d64-4a66-b1bd-f66e284b6dbf",
+            "violations": []
+        },
+        {
+            "path": "/4. Tier-3 Diff Piezo AFE/",
+            "uuid_path": "/34fb01a2-5598-4ecc-9675-ad91b8a2a86a/cc510185-3aa6-4bb6-86eb-30ab9fb9df30",
+            "violations": []
+        }
+    ],
+    "source": "hex37_carrier.kicad_sch"
+}
