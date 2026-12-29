@@ -248,4 +248,48 @@ update();
 </section>
 <!-- REV52_SCHEM_PCB_VIEWER_END -->
 
+<!-- HEX37_VIDEO_SHOWCASE_START -->
+<section id="hex37-video-showcase" style="max-width:1180px;margin:28px auto;padding:20px;border-radius:14px;background:#0f172a;border:1px solid #1e293b;color:#e2e8f0;font-family:system-ui,-apple-system,sans-serif;">
+  <style>
+    #hex37-video-showcase .pa-vtabs { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0 14px; }
+    #hex37-video-showcase .pa-vbtn { background:#1e293b; color:#cbd5e1; border:1px solid #334155; border-radius:8px; padding:8px 14px; cursor:pointer; font-size:13px; font-weight:600; }
+    #hex37-video-showcase .pa-vbtn.active { background:#0284c7; color:#ffffff; border-color:#38bdf8; }
+    #hex37-video-showcase video { width:100%; max-height:620px; border-radius:10px; background:#020617; border:1px solid #334155; }
+    #hex37-video-showcase .pa-vmeta { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-top:10px; font-size:13px; color:#94a3b8; }
+    #hex37-video-showcase a.pa-vdl { color:#38bdf8; text-decoration:none; font-weight:600; }
+  </style>
+  <h2 style="margin:0 0 4px;font-size:20px;color:#f8fafc;">Rev 5.2 (Hex-37) Simulation Videos</h2>
+  <p style="margin:0;font-size:13px;color:#94a3b8;">Physics-grounded Cycles OptiX 3D digital twin &amp; k-Wave validation renders.</p>
+  <div class="pa-vtabs">
+      <button type="button" class="pa-vbtn active" data-idx="0">On-User & By-User Scenario (3D OptiX)</button>
+      <button type="button" class="pa-vbtn" data-idx="1">Hex-37 Hardware & Acoustic Digital Twin (3D OptiX)</button>
+      <button type="button" class="pa-vbtn" data-idx="2">2D Analytical Physics Validation (1080p60)</button>
+  </div>
+  <video id="pa-twin-video" controls playsinline preload="metadata" src="media/phonic_aegis_hex37_USER_SCENARIO_1080p30.mp4"></video>
+  <div class="pa-vmeta">
+    <span id="pa-twin-vdesc">Wearable fit, thyroid/sternum piezo sensing, -15° → +15° beam steering, -30° quiet zone, and 0.35 m proximity async kill.</span>
+    <a id="pa-twin-vdl" class="pa-vdl" href="media/phonic_aegis_hex37_USER_SCENARIO_1080p30.mp4" target="_blank" rel="noopener">Open MP4 directly (10.28 MB) ↗</a>
+  </div>
+  <script>
+    (function() {
+      const vids = [{"id": "user_scenario", "title": "On-User & By-User Scenario (3D OptiX)", "desc": "Wearable fit, thyroid/sternum piezo sensing, -15\u00b0 \u2192 +15\u00b0 beam steering, -30\u00b0 quiet zone, and 0.35 m proximity async kill.", "file": "media/phonic_aegis_hex37_USER_SCENARIO_1080p30.mp4", "name": "phonic_aegis_hex37_USER_SCENARIO_1080p30.mp4", "mb": 10.28}, {"id": "digital_twin", "title": "Hex-37 Hardware & Acoustic Digital Twin (3D OptiX)", "desc": "14.500 mm KiCad stack mating, 354 \u00b5s TC4427 async kill ring-down (-21.69 dB), and 3D k-Wave acoustic field.", "file": "media/phonic_aegis_hex37_DIGITAL_TWIN_1080p30.mp4", "name": "phonic_aegis_hex37_DIGITAL_TWIN_1080p30.mp4", "mb": 9.71}, {"id": "master_val", "title": "2D Analytical Physics Validation (1080p60)", "desc": "k-Wave nonlinear acoustic propagation, Rayleigh-Sommerfeld beam patterns, and Monte Carlo verification.", "file": "media/phonic_aegis_hex37_MASTER_validation_1080p60.mp4", "name": "phonic_aegis_hex37_MASTER_validation_1080p60.mp4", "mb": 7.73}];
+      const player = document.getElementById('pa-twin-video');
+      const desc = document.getElementById('pa-twin-vdesc');
+      const dl = document.getElementById('pa-twin-vdl');
+      const btns = document.querySelectorAll('#hex37-video-showcase .pa-vbtn');
+      btns.forEach(btn => btn.addEventListener('click', () => {
+        const v = vids[Number(btn.dataset.idx)];
+        btns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        player.pause();
+        player.src = v.file;
+        player.load();
+        desc.textContent = v.desc;
+        dl.href = v.file;
+        dl.textContent = 'Open MP4 directly (' + v.mb + ' MB) ↗';
+      }));
+    })();
+  </script>
+</section>
+<!-- HEX37_VIDEO_SHOWCASE_END -->
 </body></html>

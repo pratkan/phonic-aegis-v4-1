@@ -149,3 +149,15 @@ docker run --rm -e HOME=/tmp --user "$(id -u):$(id -g)" -v "$PWD:/work" -w /work
 | **v5.0** *(Audit/Kill)* | Monolithic 2-board concept | 32× `TCT40-16T` + `EE16 N87` | 12 V LC + RCD clamp | **Failed CI (5/6 gates red):** 177 ERC warnings, 178 parity conflicts, 19 unannotated BOM refs |
 | **Rev 5.1 v4 (`D-Hex91`)** | Lattice `LFE5U-45F-6BG381C` FPGA | 91× `MA40S4S` (10.5 mm pitch) | 3-level BTL, `100 MHz` (`0.144°/LSB`), `D=833/1250` | **RTL Locked:** Timing closed @ `105.31 MHz` (`+0.50 ns` slack), `hw_safe_n` `11.714 ns` kill |
 | **Rev 5.2 (`Hex-37`)** *(Fab Freeze)* | Split-Brain: ESP32-S3 + Colorlight i9 SOM | 37× `MA40S4S` (10.2 mm pitch, 90.2 mm 4L PCB) | 37× `TC4427AEOA713` 12 V 3-level BTL (`H3 = -66.3 dBc`) | **RELEASED (`v5.2-hex37-fab-freeze`):** Gates 1–7 PASS, 0 strict KiCad 9.0 DRC, 290/290 BOM (`INR 19,166`), 24/24 SHA-256 sealed |
+
+<!-- HEX37_VIDEOS_README_START -->
+### Rev 5.2 (Hex-37) Simulation Videos
+
+Watch all simulation renders inside the live interactive viewer: [**Open Hex-37 Digital Twin (with Video Player)**](https://pratkan.github.io/phonic-aegis-v4-1/hex37_digital_twin_viewer.html#hex37-video-showcase)
+
+| Video | Scope | Direct Links |
+| --- | --- | --- |
+| **On-User & By-User Scenario (3D OptiX)** | Wearable fit, thyroid/sternum piezo sensing, -15° → +15° beam steering, -30° quiet zone, and 0.35 m proximity async kill. | [Watch MP4 (10.28 MB)](https://pratkan.github.io/phonic-aegis-v4-1/media/phonic_aegis_hex37_USER_SCENARIO_1080p30.mp4) · [Repo File](docs/media/phonic_aegis_hex37_USER_SCENARIO_1080p30.mp4) |
+| **Hex-37 Hardware & Acoustic Digital Twin (3D OptiX)** | 14.500 mm KiCad stack mating, 354 µs TC4427 async kill ring-down (-21.69 dB), and 3D k-Wave acoustic field. | [Watch MP4 (9.71 MB)](https://pratkan.github.io/phonic-aegis-v4-1/media/phonic_aegis_hex37_DIGITAL_TWIN_1080p30.mp4) · [Repo File](docs/media/phonic_aegis_hex37_DIGITAL_TWIN_1080p30.mp4) |
+| **2D Analytical Physics Validation (1080p60)** | k-Wave nonlinear acoustic propagation, Rayleigh-Sommerfeld beam patterns, and Monte Carlo verification. | [Watch MP4 (7.73 MB)](https://pratkan.github.io/phonic-aegis-v4-1/media/phonic_aegis_hex37_MASTER_validation_1080p60.mp4) · [Repo File](docs/media/phonic_aegis_hex37_MASTER_validation_1080p60.mp4) |
+<!-- HEX37_VIDEOS_README_END -->
